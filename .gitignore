@@ -1,0 +1,16 @@
+node_modules
+.next
+.env
+.env.local
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+preview/dist
+
+# Sauvegardes locales et rapports de tests
+backups/
+test-results/
+playwright-report/
+
+# Livres PDF (versés dans Supabase Storage par scripts/import-library.mjs, jamais dans le dépôt)
+/fiqh/

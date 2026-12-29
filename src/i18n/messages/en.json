@@ -1,0 +1,2523 @@
+{
+  "site": {
+    "brand": "Al-Bayan Academy",
+    "slogan": "Learn, understand and pass on knowledge.",
+    "nav": {
+      "home": "Home",
+      "programs": "Programmes",
+      "teachers": "Teachers",
+      "minbar": "Al-Minbar",
+      "library": "Library",
+      "news": "News",
+      "contact": "Contact",
+      "pricing": "Pricing",
+      "login": "Member area",
+      "signup": "Enrol",
+      "admin": "Administration",
+      "logout": "Sign out",
+      "menu": "Menu",
+      "close": "Close",
+      "mySpace": "My space",
+      "teacher": "Teacher space"
+    },
+    "footer": {
+      "academy": "The Academy",
+      "learn": "Learn",
+      "resources": "Resources",
+      "about": "About",
+      "placement": "Placement test",
+      "verify": "Verify a certificate",
+      "app": "The app",
+      "heritage": "Inheritance calculator",
+      "zakat": "Zakat calculator",
+      "fiqh": "Fiqh questions"
+    },
+    "rights": "© 2026 Al-Bayan Academy. All rights reserved.",
+    "secure": "Secure platform · protected data",
+    "demo": "Demo mode: Supabase is not configured yet, the prices shown are the starting grid.",
+    "denied": "Access denied: this page is reserved for another role.",
+    "sample": "Sample content",
+    "back": "Back",
+    "legal": {
+      "kicker": "Legal information",
+      "mentions": "Legal notice",
+      "privacy": "Privacy",
+      "terms": "Terms and conditions",
+      "updated": "Last updated:"
+    }
+  },
+  "common": {
+    "levels": [
+      "Starter",
+      "Foundation",
+      "Intermediate",
+      "Advanced"
+    ],
+    "levelsLabel": "Levels",
+    "formats": {
+      "individual": "One-to-one",
+      "pair": "Pair",
+      "group": "Group"
+    },
+    "ratio": {
+      "individual": "1 / 1",
+      "pair": "1 / 2",
+      "group": "5 – 10"
+    },
+    "languages": {
+      "ar": "Arabic",
+      "fr": "French",
+      "en": "English"
+    },
+    "all": "All",
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "units": [
+      "days",
+      "hours",
+      "min",
+      "sec"
+    ]
+  },
+  "home": {
+    "hero": {
+      "kicker": "Arabic · Qur'an · Islamic sciences",
+      "t": [
+        "Learn,",
+        "understand",
+        "and pass on knowledge."
+      ],
+      "lead": "An online academy that pairs rigorous method with clear teaching: one-to-one or group lessons, specialist teachers and close tracking of your progress, from the first letter to advanced levels.",
+      "cta1": "Take the placement test",
+      "cta2": "Explore programmes",
+      "testCard": "Placement test",
+      "testCardVal": "Free · online",
+      "minbarCard": "Al-Minbar",
+      "in": "in",
+      "days": "days",
+      "facts": [
+        [
+          "3",
+          "platform languages"
+        ],
+        [
+          "1/1 · 1/2 · 5–10",
+          "class formats"
+        ],
+        [
+          "12",
+          "Al-Minbar lectures a year"
+        ]
+      ],
+      "verse": "My Lord, increase me in knowledge"
+    },
+    "about": {
+      "k": "The Academy",
+      "title": "Al-Bayan: the art of making knowledge clear",
+      "body": "In Arabic, al-bayān means clarity of expression — what makes meaning evident. That is our method: explain before asking to memorise, build understanding before assessing, and train learners able to pass knowledge on in turn.",
+      "pillars": [
+        [
+          "Learn",
+          "تعلُّم",
+          "Structured paths by level, from first contact to mastery."
+        ],
+        [
+          "Understand",
+          "فَهْم",
+          "Clear explanations, carefully made materials and personal follow-up."
+        ],
+        [
+          "Transmit",
+          "تبليغ",
+          "Learners trained to share in turn, accurately."
+        ]
+      ]
+    },
+    "programs": {
+      "k": "Learning space",
+      "title": "Three paths to knowledge",
+      "lead": "Each discipline is organised by level, with a placement test, regular assessments and end-of-level exams.",
+      "explore": "View programmes",
+      "count": "programmes"
+    },
+    "formats": {
+      "title": "A format for every learner",
+      "lead": "Live lessons in our virtual classrooms, a personal timetable, attendance tracking and automatic reminders before every session.",
+      "items": {
+        "individual": "A programme and pace shaped entirely around you.",
+        "pair": "Two learners progressing together and practising with each other.",
+        "group": "A small, lively class where everyone is still followed closely.",
+        "virtual": "Shared board, materials and replays available after each session."
+      },
+      "virtual": "Virtual classroom",
+      "plans": "See plans and pricing",
+      "pay": "Secure online payment · invoices and receipts by email"
+    },
+    "teachers": {
+      "k": "Teachers",
+      "title": "Teachers who pass it on",
+      "lead": "Specialists in each discipline, teaching in Arabic, French or English.",
+      "all": "All teachers"
+    },
+    "minbar": {
+      "k": "Al-Minbar space",
+      "title": "One lecture a month, open to all",
+      "lead": "Live broadcast, questions to the speaker, a questionnaire after each lecture and archives available any time.",
+      "next": "Next lecture",
+      "register": "Register for free",
+      "archive": "Latest archives",
+      "all": "All of Al-Minbar"
+    },
+    "library": {
+      "k": "Digital library",
+      "title": "A library that goes wherever you go",
+      "lead": "Books, PDF sheets, course materials, recitation audio and teaching videos, sorted by discipline and level.",
+      "open": "Enter the library"
+    },
+    "news": {
+      "k": "News",
+      "title": "News & announcements",
+      "all": "All news"
+    },
+    "cta": {
+      "title": "Ready to start?",
+      "lead": "Take the free placement test or ask us your questions: we'll guide you to the right programme.",
+      "primary": "See plans",
+      "secondary": "Write to us"
+    }
+  },
+  "programsPage": {
+    "kicker": "Programmes",
+    "title": "Clear programmes, level by level",
+    "lead": "Arabic, Qur'an and Islamic sciences: each programme sets out its objectives, levels and available formats.",
+    "objectives": "Objectives",
+    "rhythm": "Pace",
+    "teachers": "Teachers",
+    "formatsTitle": "Available formats",
+    "pathTitle": "Your path",
+    "path": [
+      "Placement test",
+      "Level & group",
+      "Lessons & tracking",
+      "Exam & certificate"
+    ],
+    "testTitle": "Not sure of your level?",
+    "testLead": "The placement test is free. It guides you to the right level and format.",
+    "ctaTest": "Take the test",
+    "ctaPricing": "See pricing",
+    "other": "Other programmes",
+    "discover": "Discover"
+  },
+  "teachersPage": {
+    "kicker": "Teachers",
+    "title": "Those who pass on knowledge",
+    "lead": "Each teacher works in their own field, with defined formats and levels.",
+    "discipline": "Discipline",
+    "language": "Teaching language",
+    "results": "teachers",
+    "empty": "No teacher matches these filters.",
+    "subjects": "Specialities",
+    "teaches": "Teaches in",
+    "levels": "Levels",
+    "formats": "Formats",
+    "programs": "Programmes",
+    "profile": "View profile",
+    "book": "Choose a plan",
+    "back": "All teachers"
+  },
+  "newsPage": {
+    "kicker": "News",
+    "title": "Announcements & notices",
+    "lead": "Life at the academy: enrolment, teaching news, calendar and Al-Minbar.",
+    "categories": {
+      "announcement": "Announcement",
+      "communique": "Notice",
+      "pedagogy": "Teaching",
+      "minbar": "Al-Minbar"
+    },
+    "pinned": "Featured",
+    "board": "Notice board",
+    "back": "All news",
+    "published": "Published on",
+    "related": "Read also",
+    "empty": "No news in this category."
+  },
+  "contactPage": {
+    "kicker": "Contact",
+    "title": "Let's talk about your path",
+    "lead": "A question about a programme, a plan or a timetable? Write to us and the team will guide you.",
+    "name": "Full name",
+    "email": "Email",
+    "subject": "Subject",
+    "subjects": [
+      "Programmes",
+      "Plans & payment",
+      "Al-Minbar",
+      "Library",
+      "Other"
+    ],
+    "message": "Your message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you, your message has been recorded. We will reply by email.",
+    "error": "The message could not be sent. Check the fields and try again.",
+    "demo": "Demo mode: the form works, but nothing is saved until Supabase is configured.",
+    "privacy": "Your details are only used to reply to you.",
+    "coordinates": "Contact details",
+    "emailL": "Email",
+    "phoneL": "Phone",
+    "addressL": "Address",
+    "hoursL": "Hours",
+    "toConfigure": "to be added",
+    "hours": "Monday – Saturday",
+    "tooMany": "You have sent several messages in a short time. Please try again in a few minutes."
+  },
+  "minbarPage": {
+    "kicker": "Al-Minbar space · المنبر",
+    "title": "One lecture a month, open to all",
+    "lead": "Every month, one of the academy's teachers shares a reflection live. Free registration, live questions, a questionnaire after the lecture and archives.",
+    "next": "Next lecture",
+    "live": "Live now",
+    "watch": "Join the broadcast",
+    "streamSoon": "The broadcast link is sent to registered attendees before the lecture.",
+    "register": "Free registration",
+    "regName": "Your name",
+    "regEmail": "Your email",
+    "regSubmit": "Register me",
+    "regOk": "Registration confirmed. You'll receive the broadcast link by email.",
+    "regAlready": "You're already registered for this lecture.",
+    "regError": "Registration failed: check your name and email.",
+    "regDemo": "Demo mode: registration will be saved once Supabase is configured.",
+    "programme": "Upcoming programme",
+    "speakers": "The speakers",
+    "speakerOf": "lectures",
+    "archives": "Archives",
+    "themes": {
+      "language": "Arabic language",
+      "quran": "Qur'an",
+      "sciences": "Islamic sciences",
+      "society": "Society & family"
+    },
+    "allThemes": "All themes",
+    "year": "Year",
+    "replay": "Replay & questionnaire",
+    "replaySoon": "The replay will be posted after the lecture.",
+    "watchReplay": "Watch the replay",
+    "duration": "Duration",
+    "with": "with",
+    "empty": "No lecture for this filter.",
+    "quiz": {
+      "title": "Post-lecture questionnaire",
+      "lead": "A few questions to retain the essentials and help us improve future lectures.",
+      "submit": "Send my answers",
+      "sending": "Sending…",
+      "thanks": "Thank you for your answers!",
+      "score": "Correct answers",
+      "correct": "Correct",
+      "incorrect": "The correct answer was",
+      "required": "Please answer the multiple-choice questions.",
+      "ratingLabels": [
+        "Disappointing",
+        "Average",
+        "Good",
+        "Very good",
+        "Excellent"
+      ],
+      "placeholder": "Your answer (optional)",
+      "demo": "Demo mode: your answers are not saved."
+    },
+    "back": "Back to Al-Minbar",
+    "quizShort": "Questionnaire",
+    "tooMany": "Too many attempts. Please try again in a few minutes."
+  },
+  "libraryPage": {
+    "kicker": "Digital library · المكتبة",
+    "title": "Read, listen, review",
+    "lead": "Reference books, PDF sheets, course materials, recitation audio and teaching videos. Open-access resources are available to all; course materials are reserved for learners.",
+    "kinds": {
+      "all": "All",
+      "book": "Books",
+      "pdf": "PDF",
+      "course_material": "Course materials",
+      "audio": "Audio",
+      "video": "Video"
+    },
+    "discipline": "Discipline",
+    "level": "Level",
+    "language": "Language",
+    "anyLevel": "All levels",
+    "anyLanguage": "All languages",
+    "allDisciplines": "All disciplines",
+    "search": "Search a title, an author…",
+    "sort": {
+      "recent": "Most recent",
+      "title": "Title A → Z"
+    },
+    "results": "resources",
+    "empty": "No resource matches your search.",
+    "reset": "Clear filters",
+    "access": {
+      "public": "Open access",
+      "members": "Learners"
+    },
+    "open": {
+      "book": "Read",
+      "pdf": "Open PDF",
+      "course_material": "Open material",
+      "audio": "Listen",
+      "video": "Watch"
+    },
+    "pages": "pp.",
+    "author": "Author",
+    "membersOnly": "Reserved for enrolled learners",
+    "signIn": "Sign in",
+    "fileSoon": "The file will be available once uploaded to storage.",
+    "close": "Close",
+    "published": "Added on",
+    "allLevels": "All levels",
+    "sortLabel": "Sort by"
+  },
+  "pricing": {
+    "kicker": "Plans & pricing",
+    "title": "Invest in knowledge, with full clarity",
+    "lead": "Choose the format that suits you. No hidden fees: the placement test and Al-Minbar lectures are always free.",
+    "formats": {
+      "group": "Group",
+      "pair": "Pair",
+      "individual": "One-to-one"
+    },
+    "ratio": {
+      "group": "5 – 10",
+      "pair": "1 / 2",
+      "individual": "1 / 1"
+    },
+    "billing": {
+      "monthly": "/ month",
+      "per_session": "/ session",
+      "one_time": "",
+      "free": ""
+    },
+    "free": "Free",
+    "featured": "Most personalised",
+    "choose": "Choose this plan",
+    "orAlt": "or",
+    "bank": "Pay by bank transfer",
+    "freeKicker": "Always free",
+    "freeCta": "Register for free",
+    "notes": [
+      "Secure card payment with Stripe",
+      "Invoices and receipts emailed automatically",
+      "Monthly subscription, cancel any time from your space",
+      "Bank transfer available: validated by the administration"
+    ]
+  },
+  "admin": {
+    "title": "Administration",
+    "tabs": {
+      "dashboard": "Dashboard",
+      "enrolments": "Enrolments",
+      "messages": "Messages",
+      "pricing": "Pricing",
+      "payments": "Transfers to validate",
+      "groups": "Groups",
+      "agenda": "Calendar",
+      "communication": "Communication",
+      "stats": "Statistics",
+      "accounts": "Accounts",
+      "content": "Content",
+      "system": "System"
+    },
+    "pricing": {
+      "title": "Pricing grid",
+      "lead": "Every change is saved in the database, logged and shown immediately on the Pricing page.",
+      "new": "New plan",
+      "code": "Internal code",
+      "product": "Product",
+      "format": "Format",
+      "billing": "Billing",
+      "amount": "Amount",
+      "currency": "Currency",
+      "labels": "Titles",
+      "description": "Description",
+      "features": "Highlights (one per line)",
+      "active": "Visible",
+      "featured": "Featured",
+      "bankTransfer": "Transfer accepted",
+      "order": "Order",
+      "products": {
+        "course": "Lessons",
+        "minbar": "Al-Minbar",
+        "placement_test": "Placement test"
+      },
+      "billings": {
+        "monthly": "Monthly",
+        "per_session": "Per session",
+        "one_time": "One-time",
+        "free": "Free"
+      },
+      "save": "Save",
+      "saving": "Saving…",
+      "saved": "Plan saved",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "inactive": "Hidden",
+      "preview": "Public preview",
+      "updated": "Updated",
+      "errAmount": "Amount must be greater than 0 (or choose “Free”).",
+      "errCode": "Code: lowercase letters, digits and _ only.",
+      "errLabel": "The French title is required."
+    },
+    "payments": {
+      "title": "Transfers to validate",
+      "lead": "Check the funds have reached the bank account before validating.",
+      "empty": "No pending transfers.",
+      "learner": "Learner",
+      "plan": "Plan",
+      "amount": "Amount",
+      "reference": "Reference",
+      "date": "Date",
+      "validate": "Validate",
+      "reject": "Reject"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "lead": "What needs your attention.",
+      "toValidate": "Enrolments to validate",
+      "awaitingPay": "Awaiting payment",
+      "active": "Active enrolments",
+      "transfers": "Transfers to validate",
+      "messages": "New messages",
+      "open": "Open",
+      "latest": "Latest enrolments"
+    },
+    "enrolments": {
+      "title": "Enrolments",
+      "lead": "Check the test, confirm the level, assign a group if possible, then validate.",
+      "all": "All",
+      "empty": "No enrolments.",
+      "contact": "Contact",
+      "program": "Programme",
+      "requested": "Requested level",
+      "recommended": "Suggested by the test",
+      "noTest": "Test not taken",
+      "confirm": "Confirmed level",
+      "group": "Group",
+      "noGroup": "Assign later",
+      "noGroupHint": "No compatible open group: group management comes in phase 3.",
+      "note": "Note for the learner (optional)",
+      "validate": "Validate enrolment",
+      "reject": "Decline",
+      "payment": "Payment",
+      "slots": "Time slots",
+      "notes": "Learner's details",
+      "created": "Received on",
+      "select": "Select an enrolment from the list.",
+      "notPaid": "Payment not confirmed: validate the transfer first in “Transfers to validate”.",
+      "done": "Enrolment updated",
+      "demo": "Demo mode: actions are not saved.",
+      "paymentStatus": {
+        "succeeded": "Paid",
+        "awaiting_validation": "Transfer expected",
+        "pending": "Pending",
+        "failed": "Failed",
+        "refunded": "Refunded",
+        "rejected": "Rejected"
+      }
+    },
+    "messages": {
+      "title": "Contact messages",
+      "lead": "Messages received through the contact form.",
+      "empty": "No messages.",
+      "markAnswered": "Mark as handled",
+      "archive": "Archive",
+      "reply": "Reply by email",
+      "statuses": {
+        "new": "New",
+        "answered": "Handled",
+        "archived": "Archived",
+        "spam": "Spam"
+      }
+    }
+  },
+  "auth": {
+    "title": "Member area",
+    "lead": "Sign in to reach your lessons, materials and certificates.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "magic": "Email me a sign-in link",
+    "magicSent": "Link sent: check your inbox.",
+    "error": "Incorrect credentials.",
+    "notConfigured": "Sign-in will be available once Supabase is configured.",
+    "forgot": "Forgot your password?",
+    "resetSent": "If an account exists for this address, a reset email has just been sent.",
+    "tooMany": "Too many attempts. Please try again in a few minutes.",
+    "emailInvalid": "Please enter a valid email address first.",
+    "newTitle": "New password",
+    "newLead": "Choose a password you don't use anywhere else.",
+    "newPassword": "New password",
+    "confirm": "Confirm password",
+    "rule": "At least 8 characters.",
+    "save": "Save password",
+    "changed": "Your password has been changed.",
+    "toSpace": "Go to my space",
+    "linkExpired": "This link has expired or was already used. Request a new one from the sign-in page.",
+    "backToLogin": "Back to sign in",
+    "errShort": "The password must be at least 8 characters long.",
+    "errMatch": "The two passwords do not match.",
+    "errSame": "The new password must be different from the old one.",
+    "errGeneric": "The password could not be changed. Please try again."
+  },
+  "payment": {
+    "successTitle": "Thank you, your payment is confirmed",
+    "successLead": "Your receipt has been emailed to you. Your access is now active.",
+    "transferTitle": "Pay by bank transfer",
+    "transferLead": "Make the transfer with the reference below. Your enrolment will be activated once validated by the administration.",
+    "holder": "Account holder",
+    "iban": "IBAN",
+    "bic": "BIC",
+    "reference": "Reference to include",
+    "amount": "Amount",
+    "back": "Back to pricing",
+    "toBeConfigured": "to be configured"
+  },
+  "enrol": {
+    "kicker": "Enrolment",
+    "title": "Your enrolment, step by step",
+    "lead": "Create your account, take the free placement test, choose your format and plan. The teaching team then confirms your level and group.",
+    "steps": [
+      "Account",
+      "Programme",
+      "Test",
+      "Format & times",
+      "Plan",
+      "Summary"
+    ],
+    "next": "Continue",
+    "back": "Back",
+    "stepOf": "Step",
+    "resumed": "We picked up your enrolment where you left off.",
+    "account": {
+      "title": "Create your account",
+      "lead": "This account gives you access to your learner space, materials and certificates.",
+      "fullName": "Full name",
+      "email": "Email",
+      "password": "Password (at least 8 characters)",
+      "phone": "Phone (optional)",
+      "consent": "I accept the terms and conditions and the processing of my data to manage my enrolment:",
+      "create": "Create my account",
+      "creating": "Creating…",
+      "have": "Already have an account?",
+      "signIn": "Sign in",
+      "connectedAs": "Signed in as",
+      "confirm": "A confirmation email has just been sent. Click the link: you'll come back here and your enrolment will resume where you left off.",
+      "exists": "An account already exists with this email. Sign in to continue.",
+      "error": "Check the fields: name, valid email, password of at least 8 characters and consent.",
+      "demo": "Demo mode: account creation will be active once Supabase is configured. You can browse the next steps.",
+      "tooMany": "Too many accounts created from this connection. Please try again in an hour.",
+      "termsLink": "terms and conditions",
+      "privacyLink": "privacy"
+    },
+    "program": {
+      "title": "Which programme would you like to follow?",
+      "lead": "Choose a discipline, then a programme.",
+      "forOther": "I'm enrolling someone else (my child, a relative)",
+      "learnerName": "Learner's name"
+    },
+    "test": {
+      "title": "Placement test",
+      "lead": "8 questions, about 5 minutes. Answer without looking things up: the test only guides you.",
+      "start": "Start the test",
+      "skip": "I'm a complete beginner: skip the test",
+      "question": "Question",
+      "of": "of",
+      "grading": "Marking…",
+      "resultTitle": "Your suggested level",
+      "score": "Correct answers",
+      "byLevel": "Breakdown by level",
+      "choose": "Chosen level",
+      "chooseHint": "You may pick another level offered by the programme: the teacher will confirm it.",
+      "quranNote": "For the Qur'an, a short oral assessment of your recitation completes this test during the first lesson.",
+      "retake": "Retake the test",
+      "skipped": "Test skipped: Starter level selected.",
+      "error": "Marking failed, please try again."
+    },
+    "format": {
+      "title": "Format & availability",
+      "lead": "Choose your lesson format and preferred time slots.",
+      "formatTitle": "Format",
+      "slotsTitle": "Preferred time slots",
+      "slots": {
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening",
+        "weekend": "Weekend"
+      },
+      "timezone": "Time zone",
+      "notes": "Details (optional)",
+      "notesPh": "E.g. available Tuesday and Thursday after 7 pm",
+      "needSlot": "Choose at least one time slot."
+    },
+    "plan": {
+      "title": "Choose your plan",
+      "lead": "Plans available for the chosen format, straight from the pricing grid.",
+      "method": "Payment method",
+      "stripe": "Card",
+      "stripeHint": "Immediate secure payment with Stripe, receipt by email.",
+      "bank": "Bank transfer",
+      "bankHint": "Your enrolment moves forward once the transfer arrives.",
+      "none": "No plan is available for this format yet.",
+      "needPlan": "Choose a plan."
+    },
+    "summary": {
+      "title": "Summary",
+      "lead": "Check your choices before paying.",
+      "learner": "Learner",
+      "program": "Programme",
+      "level": "Level",
+      "format": "Format",
+      "slots": "Time slots",
+      "plan": "Plan",
+      "method": "Payment",
+      "edit": "Edit",
+      "pay": "Confirm and pay",
+      "payBank": "Confirm and get transfer details",
+      "processing": "Preparing payment…",
+      "after": "After payment, the teaching team confirms your level and group; you can follow progress in your space.",
+      "demoTitle": "Simulated enrolment (demo mode)",
+      "demoLead": "The whole journey works. Once Supabase and Stripe are configured, this button creates the enrolment and opens payment.",
+      "restart": "Start again"
+    },
+    "errors": {
+      "auth": "Your session has expired: sign in again to finish.",
+      "generic": "The enrolment couldn't be completed. Check your choices and try again.",
+      "payment": "Payment couldn't be started. Try again or choose bank transfer."
+    }
+  },
+  "mySpace": {
+    "kicker": "My space",
+    "title": "My enrolments",
+    "lead": "Follow the progress of your enrolments.",
+    "empty": "You have no enrolment yet.",
+    "start": "Start an enrolment",
+    "status": {
+      "pending_payment": "Awaiting payment",
+      "awaiting_validation": "Being validated",
+      "active": "Active",
+      "rejected": "Declined",
+      "cancelled": "Cancelled"
+    },
+    "timeline": [
+      "Enrolment",
+      "Payment",
+      "Validation",
+      "Lessons"
+    ],
+    "level": "Level",
+    "group": "Group",
+    "transferRef": "Transfer reference",
+    "payNow": "See transfer details",
+    "note": "Message from the team",
+    "demo": "Sample enrolment (demo mode)",
+    "new": "New enrolment"
+  },
+  "sched": {
+    "weekdays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "weekdaysShort": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "attendance": {
+      "present": "Present",
+      "late": "Late",
+      "absent": "Absent",
+      "excused": "Excused"
+    },
+    "sessionStatus": {
+      "scheduled": "Scheduled",
+      "live": "Live",
+      "done": "Done",
+      "cancelled": "Cancelled"
+    },
+    "week": "Week of",
+    "prev": "Previous week",
+    "next": "Next week",
+    "today": "Today",
+    "noSession": "No sessions this week.",
+    "join": "Join the class",
+    "joinHost": "Open the class (teacher)",
+    "joinSoon": "Opens 10 min before",
+    "makeup": "Make-up",
+    "cancelled": "Cancelled",
+    "timezone": "Times shown in",
+    "rate": "Attendance",
+    "sessions": "sessions",
+    "minutes": "min",
+    "closures": "Academy closures",
+    "demo": "Sample data (demo mode): actions are not saved."
+  },
+  "adminGroups": {
+    "title": "Groups",
+    "lead": "Create one-to-one, pair and 5–10 groups, assign a teacher, time slots and learners.",
+    "new": "New group",
+    "name": "Group name",
+    "program": "Programme",
+    "level": "Level",
+    "format": "Format",
+    "teacher": "Teacher",
+    "noTeacher": "To be assigned",
+    "timezone": "Group time zone",
+    "video": "Virtual classroom link (Zoom)",
+    "videoHint": "Recurring group link; each session can have its own.",
+    "open": "Open to new enrolments",
+    "create": "Create group",
+    "capacity": "Seats",
+    "members": "Learners",
+    "schedules": "Time slots",
+    "none": "No groups yet.",
+    "full": "Full",
+    "free": "seats left",
+    "detail": {
+      "back": "All groups",
+      "addMember": "Add a learner",
+      "noAssignable": "No compatible enrolment waiting for a group.",
+      "add": "Add",
+      "remove": "Remove",
+      "addSlot": "Add a time slot",
+      "weekday": "Day",
+      "time": "Time",
+      "duration": "Duration (min)",
+      "from": "From",
+      "to": "To",
+      "save": "Save",
+      "delete": "Delete",
+      "generate": "Generate sessions",
+      "generateHint": "Creates the next 8 weeks of sessions from the time slots, skipping closures. Existing sessions are kept.",
+      "upcoming": "Upcoming sessions",
+      "cancel": "Cancel session",
+      "reason": "Reason",
+      "settings": "Settings",
+      "update": "Update",
+      "done": "Change saved",
+      "generated": "sessions created",
+      "error": "Action failed: check the fields."
+    },
+    "agenda": {
+      "title": "Academy calendar",
+      "lead": "Every session of the week, across all groups.",
+      "closureFrom": "From",
+      "closureTo": "To",
+      "closureLabel": "Label",
+      "addClosure": "Add a closure"
+    }
+  },
+  "teacherSpace": {
+    "kicker": "Teacher space",
+    "title": "My lessons",
+    "lead": "Your sessions this week, roll call and your groups.",
+    "groups": "My groups",
+    "rollcall": "Take the register",
+    "rollTitle": "Session register",
+    "topic": "Session topic",
+    "note": "Note",
+    "notices": "Reported absences",
+    "save": "Save register",
+    "saved": "Register saved",
+    "joined": "Joined the class",
+    "allPresent": "All present",
+    "back": "My lessons",
+    "notTeacher": "This space is reserved for teachers."
+  },
+  "learnerSchedule": {
+    "kicker": "My space",
+    "title": "My timetable",
+    "lead": "Your upcoming sessions, access to the virtual classroom and your attendance.",
+    "tabs": {
+      "enrolments": "My enrolments",
+      "schedule": "Timetable",
+      "courses": "My courses",
+      "dashboard": "Dashboard",
+      "exams": "Exams",
+      "certificates": "Certificates",
+      "profile": "Profile"
+    },
+    "notify": "Report an absence",
+    "reason": "Reason (seen by the teacher)",
+    "send": "Send",
+    "sent": "Absence reported",
+    "history": "My attendance",
+    "noGroup": "You're not in a group yet: the team will assign you one once your enrolment is validated.",
+    "with": "with"
+  },
+  "teach": {
+    "tabs": {
+      "week": "My week",
+      "groups": "My groups",
+      "copies": "To grade"
+    },
+    "summary": {
+      "toGrade": "papers to grade",
+      "sessions": "sessions this week",
+      "groups": "groups",
+      "learners": "learners"
+    },
+    "groupsTitle": "My groups",
+    "groupsLead": "Materials, homework, each learner's progress and announcements, group by group.",
+    "open": "Open group space",
+    "back": "Back",
+    "groupTabs": {
+      "learners": "Learners",
+      "materials": "Materials",
+      "homework": "Homework",
+      "news": "Announcements"
+    },
+    "materials": {
+      "title": "Course materials",
+      "empty": "No materials yet.",
+      "add": "Add material",
+      "titleLabel": "Title",
+      "description": "Description (optional)",
+      "file": "File",
+      "or": "or",
+      "link": "Link (https://…)",
+      "linkKind": "Link type",
+      "published": "Visible to learners",
+      "publish": "Make visible",
+      "unpublish": "Hide",
+      "draft": "Hidden",
+      "delete": "Delete",
+      "open": "Open",
+      "kinds": {
+        "pdf": "PDF",
+        "document": "Document",
+        "audio": "Audio",
+        "video": "Video",
+        "image": "Image",
+        "link": "Link"
+      }
+    },
+    "homework": {
+      "title": "Homework",
+      "empty": "No homework yet.",
+      "add": "New homework",
+      "titleLabel": "Title",
+      "instructions": "Instructions",
+      "due": "Due on",
+      "dueTime": "Deadline time",
+      "maxScore": "Out of",
+      "allowFiles": "Allow a file upload",
+      "attach": "Attached material",
+      "none": "None",
+      "published": "Publish now",
+      "submitted": "submitted",
+      "graded": "graded",
+      "open": "Grade",
+      "delete": "Delete",
+      "late": "Past due",
+      "closed": "Closed",
+      "dueOn": "Due",
+      "points": "points"
+    },
+    "grading": {
+      "title": "Papers",
+      "noSubmission": "Not submitted yet",
+      "score": "Score",
+      "feedback": "Feedback",
+      "save": "Save score",
+      "return": "Ask for a redo",
+      "status": {
+        "submitted": "Submitted",
+        "graded": "Graded",
+        "returned": "Redo",
+        "missing": "Missing"
+      },
+      "submittedOn": "Submitted on",
+      "file": "Attached file",
+      "text": "Written answer",
+      "all": "All papers"
+    },
+    "copiesLead": "Submitted papers waiting for your feedback, across all your groups.",
+    "noCopies": "Nothing waiting. Well done!",
+    "learners": {
+      "attendance": "Attendance",
+      "average": "Average",
+      "lastReport": "Last report",
+      "never": "No report",
+      "follow": "Progress",
+      "lastRecitation": "Last recitation",
+      "on20": "/20"
+    },
+    "report": {
+      "title": "New report",
+      "history": "Reports",
+      "skillsTitle": "Skills (1 to 5)",
+      "strengths": "Strengths",
+      "to_improve": "To work on",
+      "next_goals": "Next goals",
+      "advice": "Recommendation",
+      "adviceOpts": {
+        "continue": "Continue at current level",
+        "advance": "Ready for the next level",
+        "consolidate": "Consolidate before moving on"
+      },
+      "shared": "Visible to the learner (and parents)",
+      "private": "Internal note",
+      "save": "Save report",
+      "empty": "No report yet.",
+      "by": "by"
+    },
+    "skills": {
+      "reading": "Reading",
+      "writing": "Writing",
+      "comprehension": "Comprehension",
+      "oral": "Speaking",
+      "grammar": "Grammar",
+      "tajwid": "Tajwid",
+      "makharij": "Articulation (makhārij)",
+      "fluency": "Fluency",
+      "memorization": "Memorisation",
+      "knowledge": "Knowledge",
+      "understanding": "Understanding",
+      "expression": "Expression",
+      "involvement": "Involvement"
+    },
+    "recitation": {
+      "title": "Recitation log",
+      "surah": "Surah",
+      "from": "From verse",
+      "to": "to verse",
+      "kind": "Type",
+      "kinds": {
+        "memorization": "Memorisation",
+        "revision": "Revision",
+        "reading": "Reading"
+      },
+      "grade": "Assessment",
+      "grades": {
+        "excellent": "Excellent",
+        "good": "Good",
+        "review": "To review"
+      },
+      "note": "Note",
+      "add": "Add",
+      "empty": "No recitation recorded.",
+      "verses": "verses",
+      "memorized": "verses memorised",
+      "delete": "Delete"
+    },
+    "news": {
+      "title": "Group announcements",
+      "placeholder": "Message to the whole group…",
+      "pinned": "Pin to top",
+      "post": "Post announcement",
+      "pin": "Pin",
+      "unpin": "Unpin",
+      "delete": "Delete",
+      "empty": "No announcements.",
+      "pinnedBadge": "Pinned"
+    },
+    "flash": {
+      "ok": "Saved.",
+      "sent": "Your paper has been submitted.",
+      "errors": {
+        "title": "The title is too short.",
+        "file": "The file is missing or was not accepted.",
+        "save": "Saving failed. Please try again.",
+        "fields": "Please check the form fields.",
+        "score": "The score must be between 0 and the maximum.",
+        "range": "The verses don't match the selected surah.",
+        "empty": "Write an answer or attach a file.",
+        "closed": "This homework no longer accepts papers (closed or already graded).",
+        "auth": "Please sign in to continue.",
+        "noQuestion": "Add at least one question before publishing.",
+        "options": "A choice question needs at least two options.",
+        "correct": "Tick the correct answer (only one for single choice)."
+      }
+    },
+    "upload": {
+      "choose": "Choose a file",
+      "uploading": "Uploading…",
+      "uploaded": "Uploaded",
+      "demo": "Demo mode: not uploaded",
+      "remove": "Remove file",
+      "errors": {
+        "auth": "You don't have access to this group.",
+        "type": "Unsupported format (PDF, Word, audio, video, image).",
+        "size": "File too large.",
+        "closed": "This homework is closed.",
+        "server": "Upload failed. Please try again."
+      }
+    },
+    "learner": {
+      "title": "My courses",
+      "lead": "Announcements, materials, homework and progress for each of your courses.",
+      "open": "Enter course",
+      "tabs": {
+        "news": "Announcements",
+        "materials": "Materials",
+        "homework": "Homework",
+        "progress": "My progress"
+      },
+      "toDo": "homework due",
+      "newMaterials": "materials",
+      "yourAnswer": "Your answer",
+      "send": "Submit my paper",
+      "resend": "Update my paper",
+      "locked": "Your paper has been graded.",
+      "feedback": "Feedback",
+      "returned": "Your teacher asks you to redo this paper.",
+      "grades": "My grades",
+      "teacher": "Teacher",
+      "yourFile": "Your file"
+    }
+  },
+  "exams": {
+    "title": "Exams",
+    "lead": "Quizzes and level exams for your courses.",
+    "kind": {
+      "quiz": "Quiz",
+      "level": "Level exam"
+    },
+    "window": {
+      "upcoming": "Upcoming",
+      "open": "Open",
+      "closed": "Closed"
+    },
+    "opens": "Opens",
+    "closes": "Closes",
+    "duration": "Duration",
+    "minutes": "min",
+    "passMark": "Pass mark",
+    "attempts": "Attempts",
+    "attemptsLeft": "attempt(s) left",
+    "questions": "questions",
+    "points": "points",
+    "start": "Start",
+    "resume": "Resume",
+    "seeResult": "See result",
+    "none": "No exams for now.",
+    "back": "My exams",
+    "rules": {
+      "title": "Before you start",
+      "timer": "The timer starts as soon as you click “Start” and keeps running if you leave the page.",
+      "autosave": "Your answers are saved automatically.",
+      "end": "When time is up, your paper is submitted automatically with the saved answers.",
+      "certificate": "If you pass, your certificate is issued automatically."
+    },
+    "runner": {
+      "remaining": "Time left",
+      "saved": "Saved",
+      "saving": "Saving…",
+      "unsaved": "Not saved",
+      "submit": "Submit my paper",
+      "confirm": "Submit your paper? You won't be able to change it.",
+      "answered": "answered",
+      "single": "One answer",
+      "multiple": "Several answers possible",
+      "text": "Written answer",
+      "textPlaceholder": "Your answer…",
+      "timeUp": "Time is up: your paper has been submitted.",
+      "question": "Question",
+      "demoResult": "Demo mode: result computed, nothing is saved."
+    },
+    "result": {
+      "title": "Result",
+      "passed": "Passed",
+      "failed": "Not passed",
+      "pending": "Awaiting grading",
+      "pendingLead": "Written answers are graded by your teacher. Your result will appear here.",
+      "score": "Score",
+      "correction": "Correction",
+      "yourAnswer": "Your answer",
+      "correctAnswer": "Correct answer",
+      "noAnswer": "No answer",
+      "certIssued": "Your certificate has been issued.",
+      "seeCert": "See my certificates",
+      "feedback": "Feedback",
+      "hidden": "Detailed corrections are not shown for this exam.",
+      "attempt": "Attempt"
+    },
+    "errors": {
+      "closed": "This exam is not open.",
+      "attempts": "You have used all your attempts.",
+      "generic": "Something went wrong. Please try again.",
+      "empty": "This exam has no questions yet.",
+      "fields": "Please check the form fields.",
+      "options": "A choice question needs at least two options.",
+      "correct": "Tick the correct answer (only one for single choice)."
+    },
+    "teacher": {
+      "tab": "Exams",
+      "create": "New exam",
+      "titleLabel": "Title",
+      "description": "Instructions (optional)",
+      "kindLabel": "Type",
+      "opensDay": "Opens",
+      "closesDay": "Closes",
+      "time": "Time",
+      "duration": "Duration (min)",
+      "passMark": "Pass mark (%)",
+      "maxAttempts": "Attempts",
+      "showCorrection": "Show correction once graded",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "published": "Published",
+      "draft": "Draft",
+      "builder": "Questions",
+      "addQuestion": "Add question",
+      "type": {
+        "single": "Single choice",
+        "multiple": "Multiple choice",
+        "text": "Written answer"
+      },
+      "prompt": "Question",
+      "options": "Options",
+      "correctHint": "Tick the correct answer(s) (leave unused options empty).",
+      "pointsLabel": "Points",
+      "explanation": "Explanation (shown after grading)",
+      "delete": "Delete",
+      "results": "Results",
+      "noAttempt": "No papers yet.",
+      "grade": "Grade",
+      "view": "View",
+      "average": "Average",
+      "passRate": "Pass rate",
+      "toGrade": "to grade",
+      "saveGrades": "Confirm grading",
+      "empty": "No questions yet. Add the first one below.",
+      "tooFew": "Add at least one question before publishing.",
+      "manage": "Manage",
+      "attemptsCount": "papers",
+      "back": "Group exams",
+      "learner": "Learner"
+    }
+  },
+  "certs": {
+    "title": "My certificates",
+    "lead": "Your numbered certificates, downloadable as PDF and verifiable online.",
+    "kind": {
+      "level": "Level completion certificate",
+      "course": "Course completion certificate",
+      "participation": "Certificate of participation"
+    },
+    "mention": {
+      "excellent": "Excellent",
+      "very_good": "Very good",
+      "good": "Good",
+      "fairly_good": "Fairly good",
+      "pass": "Pass"
+    },
+    "mentionLabel": "Grade",
+    "level": "Level",
+    "serial": "No.",
+    "issued": "Issued on",
+    "download": "Download PDF",
+    "verifyLink": "Verification link",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "none": "No certificates yet. One is issued automatically when you pass a level exam.",
+    "revoked": "Revoked",
+    "issueTitle": "Issue a certificate",
+    "issueLead": "Course completion or participation, in the learner's name.",
+    "issue": "Issue",
+    "note": "Detail (optional)",
+    "pdf": {
+      "heading": "Certificate",
+      "certify": "Al-Bayan Academy certifies that",
+      "completed": {
+        "level": "has successfully completed the level",
+        "course": "has diligently attended the course",
+        "participation": "has taken part in the course"
+      },
+      "withMention": "with the grade",
+      "on": "Issued on",
+      "director": "Academic direction",
+      "verify": "Verify authenticity",
+      "code": "Code",
+      "sub": {
+        "level": "of level completion",
+        "course": "of course completion",
+        "participation": "of participation"
+      }
+    },
+    "verify": {
+      "title": "Verify a certificate",
+      "lead": "Enter the code printed at the bottom of the certificate or scan its QR code.",
+      "placeholder": "10-character code",
+      "submit": "Verify",
+      "valid": "Authentic certificate",
+      "invalid": "No certificate matches this code.",
+      "revoked": "This certificate has been revoked.",
+      "holder": "Holder",
+      "sample": "Example (demo mode)",
+      "tooMany": "Too many checks: try again in a few minutes"
+    }
+  },
+  "dash": {
+    "title": "Dashboard",
+    "greeting": "Hello",
+    "lead": "Your week, homework and progress at a glance.",
+    "next": "Next class",
+    "noNext": "No upcoming class.",
+    "todo": "To do",
+    "noTodo": "Nothing due right now.",
+    "homework": "Homework",
+    "exam": "Exam",
+    "due": "Due",
+    "grades": "Latest grades",
+    "noGrades": "No grades yet.",
+    "progress": "My progress",
+    "news": "Latest announcements",
+    "seeAll": "See all",
+    "certificates": "certificates"
+  },
+  "profile": {
+    "title": "My profile",
+    "lead": "Your details and preferences.",
+    "name": "Full name",
+    "phone": "Phone",
+    "language": "Interface and email language",
+    "timezone": "Time zone (class times)",
+    "email": "Email address",
+    "save": "Save",
+    "saved": "Profile updated.",
+    "security": "Password",
+    "password": "Change your password at any time; if you forget it, use “Forgot your password?” on the sign-in page.",
+    "error": "Please check the details entered.",
+    "changePassword": "Change my password",
+    "gdpr": {
+      "title": "My data",
+      "lead": "Download a copy of all your personal data, or ask for your account to be deleted.",
+      "export": "Download my data",
+      "exportHint": "JSON file: account, enrolments, classes, grades, payments, messages.",
+      "deleteLead": "Deletion erases your identity and your messages. Accounting records are kept for 10 years with no link to your name; your certificates remain verifiable.",
+      "reason": "Reason (optional)",
+      "delete": "Request deletion",
+      "confirm": "Do you confirm the request to delete your account? The administration will process it within 30 days.",
+      "pending": "Your deletion request is being processed.",
+      "cancel": "Cancel the request",
+      "requested": "Request sent: the administration will process it within 30 days.",
+      "cancelled": "Deletion request cancelled.",
+      "policy": "Privacy policy"
+    }
+  },
+  "comm": {
+    "bell": "Notifications",
+    "inbox": "Messages",
+    "kinds": {
+      "message": {
+        "title": "New message from {from}",
+        "body": "{excerpt}"
+      },
+      "homework_new": {
+        "title": "New homework: {title}",
+        "body": "{group} · due {due}"
+      },
+      "homework_graded": {
+        "title": "Homework graded: {title}",
+        "body": "Your score: {score}/{max}"
+      },
+      "homework_returned": {
+        "title": "Homework to redo: {title}",
+        "body": "Your teacher asks you to redo your paper."
+      },
+      "homework_due": {
+        "title": "Reminder: {title}",
+        "body": "Due before {due}."
+      },
+      "material_new": {
+        "title": "New material: {title}",
+        "body": "{group}"
+      },
+      "exam_published": {
+        "title": "Exam open: {title}",
+        "body": "{group} · until {closes}"
+      },
+      "exam_closing": {
+        "title": "“{title}” closes soon",
+        "body": "Deadline: {closes}."
+      },
+      "exam_graded": {
+        "title": "Result available: {title}",
+        "body": "Your score: {score}/{max}"
+      },
+      "certificate": {
+        "title": "New certificate",
+        "body": "Your certificate no. {serial} is available as PDF."
+      },
+      "announcement": {
+        "title": "Announcement · {group}",
+        "body": "{excerpt}"
+      },
+      "session_cancelled": {
+        "title": "Class cancelled · {group}",
+        "body": "The class on {date} is cancelled. {reason}"
+      },
+      "session_day": {
+        "title": "Class tomorrow · {group}",
+        "body": "See you on {date}."
+      },
+      "session_hour": {
+        "title": "Your class starts soon · {group}",
+        "body": "Starts at {time}. The link opens 10 minutes before."
+      },
+      "enrolment_active": {
+        "title": "Enrolment confirmed",
+        "body": "{learner}'s enrolment is confirmed. Welcome to Al-Bayan Academy!"
+      },
+      "enrolment_rejected": {
+        "title": "Enrolment not accepted",
+        "body": "{learner}'s enrolment could not be confirmed. {note}"
+      },
+      "communique": {
+        "title": "{subject}",
+        "body": "{excerpt}"
+      },
+      "minbar_reminder": {
+        "title": "Al-Minbar tomorrow: {title}",
+        "body": "The lecture starts on {date}."
+      },
+      "account_request": {
+        "title": "Account deletion request",
+        "body": "{name} has asked for their account to be deleted."
+      }
+    },
+    "center": {
+      "title": "Notifications",
+      "lead": "Everything happening in your courses, your messages and academy life.",
+      "markAll": "Mark all as read",
+      "empty": "No notifications for now.",
+      "unread": "unread",
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "earlier": "Earlier",
+      "open": "Open",
+      "seeAll": "See all notifications",
+      "count": "{n} new messages"
+    },
+    "prefs": {
+      "title": "What you receive",
+      "lead": "Notifications always stay visible here. Choose what is also sent to you by email and to your phone.",
+      "messages": "Messages received",
+      "courses": "Course life (homework, grades, exams, announcements, cancellations)",
+      "reminders": "Reminders (class the day before, deadlines, lectures)",
+      "news": "Academy announcements",
+      "account": "Emails about your account and enrolments are always sent.",
+      "save": "Save",
+      "saved": "Preferences saved."
+    },
+    "msg": {
+      "title": "Messages",
+      "lead": "Talk with your teachers and the academy's administration.",
+      "new": "New message",
+      "to": "To",
+      "toAdmin": "Academy administration",
+      "toGroup": "The whole group",
+      "subject": "Subject",
+      "body": "Your message",
+      "send": "Send",
+      "reply": "Reply",
+      "placeholder": "Write a message…",
+      "empty": "No conversations yet.",
+      "choose": "Choose a conversation.",
+      "you": "You",
+      "kinds": {
+        "direct": "Conversation",
+        "group": "Group",
+        "support": "Administration"
+      },
+      "members": "Participants",
+      "noContacts": "You'll be able to write to your teachers once you join a group.",
+      "rules": "Messages are only visible to participants. Please stay courteous: the team may step in if needed.",
+      "errors": {
+        "empty": "The message is empty.",
+        "notAllowed": "You can't write to this person.",
+        "generic": "Sending failed. Please try again."
+      },
+      "sent": "Message sent.",
+      "writeTeacher": "Message the teacher",
+      "writeLearner": "Send a message",
+      "writeGroup": "Message the group",
+      "back": "Conversations",
+      "live": "Live updates"
+    },
+    "admin": {
+      "tab": "Communication",
+      "communiques": "Announcements",
+      "board": "Notice board",
+      "outbox": "Email delivery",
+      "compose": "New announcement",
+      "audience": "Recipients",
+      "audiences": {
+        "all": "Everyone",
+        "learners": "Learners",
+        "teachers": "Teachers",
+        "parents": "Parents",
+        "group": "A group"
+      },
+      "group": "Group",
+      "subjectFr": "Subject (French)",
+      "subjectAr": "Subject (Arabic, optional)",
+      "subjectEn": "Subject (English, optional)",
+      "bodyFr": "Message (French)",
+      "bodyAr": "Message (Arabic, optional)",
+      "bodyEn": "Message (English, optional)",
+      "sendEmail": "Also send by email (according to each person's preferences)",
+      "send": "Send announcement",
+      "confirm": "Send this announcement now? It can't be edited afterwards.",
+      "sentTo": "sent to {n} people",
+      "draft": "Draft",
+      "none": "No announcements sent.",
+      "boardLead": "Short messages shown on the home page and in the news.",
+      "boardText": "Text",
+      "starts": "Start",
+      "ends": "End (optional)",
+      "addNotice": "Add to board",
+      "active": "Live",
+      "scheduled": "Scheduled",
+      "expired": "Ended",
+      "delete": "Delete",
+      "pending": "Pending",
+      "sentLabel": "Sent (7 days)",
+      "failed": "Failed",
+      "retry": "Retry failed emails",
+      "lastErrors": "Latest failures",
+      "provider": "Email provider",
+      "notConfigured": "No provider configured: emails stay queued without being sent (RESEND_API_KEY and EMAIL_FROM variables).",
+      "configured": "Sending active via Resend.",
+      "cron": "Reminders and the email queue are processed every 15 minutes by the scheduled job /api/cron/dispatch.",
+      "runNow": "Process now"
+    },
+    "email": {
+      "greeting": "Hello,",
+      "open": "Open on the platform",
+      "footer": "You're receiving this email because you are registered with Al-Bayan Academy.",
+      "prefs": "Manage my notification preferences",
+      "signature": "The Al-Bayan Academy team"
+    }
+  },
+  "adm": {
+    "nav": {
+      "stats": "Statistics",
+      "accounts": "Accounts",
+      "content": "Content"
+    },
+    "stats": {
+      "title": "Statistics",
+      "lead": "An overview of the academy's activity.",
+      "period": "Period",
+      "months": "{n} months",
+      "export": "Export (CSV)",
+      "exports": {
+        "enrolments": "Enrolments",
+        "payments": "Payments",
+        "attendance": "Attendance",
+        "accounts": "Accounts"
+      },
+      "kpi": {
+        "learners": "Active learners",
+        "teachers": "Teachers",
+        "groups": "Groups",
+        "revenue": "Collected over the period",
+        "pending": "pending",
+        "attendance": "Attendance (90 days)",
+        "passRate": "Exam pass rate",
+        "certificates": "Certificates issued",
+        "homework": "Homework submitted (90 days)",
+        "minbar": "Al-Minbar registrations",
+        "sessions": "Classes held (30 days)",
+        "cancelled": "cancelled"
+      },
+      "charts": {
+        "enrolments": "Enrolments per month",
+        "revenue": "Revenue per month",
+        "attendance": "Attendance per month",
+        "status": "Enrolments by status",
+        "format": "Active enrolments by format",
+        "discipline": "Active enrolments by subject",
+        "fill": "Group occupancy",
+        "minbar": "Latest Al-Minbar lectures",
+        "teachers": "Teacher activity",
+        "method": "Revenue by payment method"
+      },
+      "cols": {
+        "conference": "Lecture",
+        "registrations": "Registered",
+        "responses": "Questionnaires",
+        "teacher": "Teacher",
+        "groups": "Groups",
+        "learners": "Learners",
+        "sessions": "Classes (30 d)"
+      },
+      "places": "seats taken",
+      "none": "No data yet.",
+      "methods": {
+        "stripe": "Card (Stripe)",
+        "bank_transfer": "Bank transfer"
+      }
+    },
+    "accounts": {
+      "title": "Accounts",
+      "lead": "Learners, parents, teachers and administrators: roles, links and access.",
+      "search": "Search a name or email",
+      "allRoles": "All roles",
+      "filter": "Filter",
+      "roles": {
+        "learner": "Learner",
+        "parent": "Parent",
+        "teacher": "Teacher",
+        "admin": "Administrator"
+      },
+      "cols": {
+        "name": "Account",
+        "role": "Role",
+        "activity": "Activity",
+        "created": "Created"
+      },
+      "lastSeen": "Last sign-in",
+      "never": "Never signed in",
+      "suspended": "Suspended",
+      "suspend": "Suspend",
+      "reactivate": "Reactivate",
+      "apply": "Apply",
+      "teacherCard": "Teacher profile",
+      "noCard": "No profile",
+      "link": "Link",
+      "children": "Children",
+      "addChild": "Email of the child to link",
+      "manage": "Manage",
+      "invite": "Invite someone",
+      "inviteLead": "An invitation email is sent; the chosen role is applied when the account is created.",
+      "email": "Email address",
+      "name": "Full name",
+      "send": "Send invitation",
+      "groups": "groups",
+      "enrolments": "enrolments",
+      "journal": "Admin log",
+      "journalLead": "Latest sensitive actions: roles, links, accounts, content.",
+      "actions": {
+        "role_change": "Role changed",
+        "link_teacher": "Teacher profile linked",
+        "link_parent": "Child linked",
+        "unlink_parent": "Child unlinked",
+        "content_save": "Content saved",
+        "content_delete": "Content deleted",
+        "suspend": "Account suspended",
+        "reactivate": "Account reactivated",
+        "invite": "Invitation sent",
+        "anonymize": "Account anonymised",
+        "purge_sample": "Sample content deleted"
+      },
+      "errors": {
+        "self": "You can't remove your own administrator rights.",
+        "last": "At least one administrator must remain.",
+        "notFound": "No account with this email.",
+        "generic": "Action not possible.",
+        "service": "The Supabase service key (SUPABASE_SERVICE_ROLE_KEY) is required for this action.",
+        "adminTarget": "Remove the administrator role from this account first.",
+        "authDelete": "Profile anonymised, but deleting the sign-in account failed: please try again."
+      },
+      "done": "Change saved.",
+      "invited": "Invitation sent.",
+      "count": "{n} accounts",
+      "anonymized": "Account deleted and anonymised.",
+      "erase": "Erasure (GDPR)",
+      "eraseLead": "anonymises the profile and messages, keeps accounting records, deletes the sign-in.",
+      "eraseConfirm": "Delete and anonymise this account? This cannot be undone.",
+      "eraseBtn": "Delete account",
+      "requests": "Deletion requests",
+      "requestsLead": "To be handled within 30 days (GDPR)."
+    },
+    "content": {
+      "title": "Content",
+      "lead": "Everything shown on the public website: teachers, programmes, news, Al-Minbar and library.",
+      "entities": {
+        "teachers": "Teachers",
+        "programs": "Programmes",
+        "news": "News",
+        "speakers": "Speakers",
+        "conferences": "Lectures",
+        "questions": "Questionnaires",
+        "library": "Library"
+      },
+      "new": "Add",
+      "edit": "Edit",
+      "save": "Save",
+      "saved": "Saved. The public website is up to date.",
+      "delete": "Delete",
+      "confirmDelete": "Permanently delete this item?",
+      "published": "Published",
+      "hidden": "Hidden",
+      "search": "Search",
+      "back": "Back to list",
+      "view": "View on site",
+      "empty": "No items.",
+      "count": "{n} items",
+      "filterAll": "All lectures",
+      "teachersRel": "Programme teachers",
+      "current": "Current file",
+      "removeFile": "Remove file",
+      "sample": "Sample content: in demo mode, changes are not saved.",
+      "errors": {
+        "required": "Missing required field: {field}.",
+        "slug": "The URL identifier may only contain lowercase letters, digits and hyphens.",
+        "duplicate": "This URL identifier is already used.",
+        "generic": "Could not save.",
+        "file": "The file was not found in storage."
+      }
+    },
+    "fields": {
+      "name": "Name",
+      "name_ar": "Name in Arabic",
+      "slug": "URL identifier",
+      "honorific": "Title (Oustaz, Cheikh…)",
+      "monogram": "Arch letter",
+      "photo_path": "Photo",
+      "bio": "Biography",
+      "subjects": "Subjects taught",
+      "specialties": "Disciplines",
+      "teaching_languages": "Teaching languages",
+      "levels": "Levels",
+      "formats": "Formats",
+      "sort_order": "Display order",
+      "is_published": "Published on the site",
+      "title": "Title",
+      "discipline_id": "Discipline",
+      "summary": "Summary",
+      "objectives": "Objectives",
+      "rhythm": "Pace",
+      "category": "Category",
+      "published_at": "Publication date",
+      "excerpt": "Standfirst",
+      "body": "Text",
+      "cover_path": "Cover image",
+      "is_pinned": "Pinned to top",
+      "teacher_id": "Linked teacher profile",
+      "topics": "Topics",
+      "speaker_id": "Speaker",
+      "theme": "Theme",
+      "starts_at": "Date and time",
+      "duration_min": "Duration (min)",
+      "stream_url": "Stream link",
+      "replay_url": "Replay link",
+      "conference_id": "Lecture",
+      "position": "Position",
+      "kind": "Type",
+      "prompt": "Question",
+      "options": "Options",
+      "correct_index": "Correct answer (no.)",
+      "level_rank": "Level",
+      "language": "Language",
+      "access": "Access",
+      "author": "Author",
+      "description": "Description",
+      "pages": "Pages",
+      "file_path": "File",
+      "external_url": "External link"
+    },
+    "help": {
+      "body": "Separate paragraphs with a blank line.",
+      "list": "One item per line; line n matches across languages.",
+      "options": "Choice questions: one option per line.",
+      "correct_index": "Number of the correct option, starting at 1 (optional).",
+      "datetime": "Paris time."
+    },
+    "values": {
+      "announcement": "Announcement",
+      "communique": "Press release",
+      "pedagogy": "Teaching",
+      "minbar": "Al-Minbar",
+      "language": "Language",
+      "quran": "Qur'an",
+      "sciences": "Sciences",
+      "society": "Society",
+      "rating": "Rating",
+      "choice": "Choice",
+      "text": "Free text",
+      "book": "Book",
+      "pdf": "PDF",
+      "course_material": "Course material",
+      "audio": "Audio",
+      "video": "Video",
+      "public": "Public",
+      "members": "Members",
+      "fr": "French",
+      "ar": "Arabic",
+      "en": "English"
+    },
+    "langs": {
+      "fr": "Français",
+      "ar": "العربية",
+      "en": "English"
+    },
+    "system": {
+      "title": "System and launch",
+      "lead": "Configuration checklist, scheduled jobs, error log and sample content. No secret value is ever shown.",
+      "readiness": "Configuration ready",
+      "cronLast": "Scheduled job",
+      "never": "Never",
+      "cronOk": "{sent} email(s), {rem} reminder(s)",
+      "cronFail": "Last run failed: see the log",
+      "cronNever": "Not run yet",
+      "webhookLast": "Last Stripe event",
+      "live": "live mode",
+      "test": "test mode",
+      "webhookNever": "No event received",
+      "outbox": "Pending emails",
+      "outboxSub": "{n} permanently failed",
+      "groups": {
+        "core": "Foundations",
+        "payments": "Payments",
+        "comm": "Communication",
+        "content": "Content and legal"
+      },
+      "states": {
+        "ok": "Ready",
+        "warn": "Check",
+        "missing": "Missing"
+      },
+      "checks": {
+        "siteUrl": {
+          "label": "Site address",
+          "ok": "Public HTTPS address.",
+          "todo": "Set the final https address (e.g. https://academie-albayan.com)."
+        },
+        "supabase": {
+          "label": "Supabase database",
+          "ok": "Connected.",
+          "todo": "Set the Supabase project URL and public key."
+        },
+        "serviceKey": {
+          "label": "Supabase service key",
+          "ok": "Present (server only).",
+          "todo": "Needed for emails, webhooks, invitations and rate limiting."
+        },
+        "cron": {
+          "label": "Scheduled job",
+          "ok": "Running regularly.",
+          "todo": "Set CRON_SECRET and check the Vercel job every 15 min (last run missing or too old)."
+        },
+        "stripe": {
+          "label": "Stripe",
+          "ok": "Live mode key.",
+          "todo": "Key missing or in test mode: switch to the “sk_live_” key to take real payments."
+        },
+        "webhook": {
+          "label": "Stripe webhook",
+          "ok": "Secret set, events received.",
+          "todo": "Create the /api/stripe/webhook endpoint in Stripe and copy its secret."
+        },
+        "bank": {
+          "label": "Bank details",
+          "ok": "IBAN and BIC shown for transfers.",
+          "todo": "Set the IBAN and BIC to offer bank transfer."
+        },
+        "email": {
+          "label": "Emails (Resend)",
+          "ok": "Sending is active.",
+          "todo": "Create a Resend account, verify the domain (DNS) and set the key and sender."
+        },
+        "contact": {
+          "label": "Public contact details",
+          "ok": "Shown on the Contact page.",
+          "todo": "Set the public email, phone and address."
+        },
+        "zoom": {
+          "label": "Zoom (automatic meetings)",
+          "ok": "API configured.",
+          "todo": "Optional: without the API, paste Zoom links in each group."
+        },
+        "legal": {
+          "label": "Legal notice",
+          "ok": "Publisher information complete.",
+          "todo": "Set the publisher, address and publication director (legal pages)."
+        },
+        "sample": {
+          "label": "Sample content",
+          "ok": "No sample content published.",
+          "todo": "Replace, then delete the sample content before opening."
+        },
+        "push": {
+          "label": "Phone notifications",
+          "ok": "Keys set, instant delivery through the webhook.",
+          "todo": "Generate VAPID keys (npx web-push generate-vapid-keys) and create the Supabase webhook to /api/push/hook."
+        }
+      },
+      "sample": "Sample content",
+      "sampleLead": "Entries created for the demonstration. Programmes already chosen by learners are unpublished instead of deleted.",
+      "sampleKinds": {
+        "teachers": "Teachers",
+        "programs": "Programmes",
+        "news": "News",
+        "notices": "Notice board",
+        "speakers": "Speakers",
+        "conferences": "Talks",
+        "library": "Library",
+        "placement_questions": "Test questions"
+      },
+      "includePlacement": "Also delete the sample placement test questions (the test will stop working until you add new ones).",
+      "purge": "Delete sample content ({n})",
+      "purgeConfirm": "Permanently delete the sample content?",
+      "purged": "Sample content deleted.",
+      "errors": "Error log",
+      "errorsLead": "{n} error(s) in the last 24 h. Kept for 90 days.",
+      "clear": "Clear",
+      "clearConfirm": "Clear the error log?",
+      "cleared": "Log cleared.",
+      "noErrors": "No errors recorded.",
+      "sources": {
+        "server": "Server",
+        "client": "Browser",
+        "cron": "Scheduled job",
+        "webhook": "Stripe"
+      },
+      "health": "Uptime probe:",
+      "error": "Action not possible."
+    }
+  },
+  "app": {
+    "manifest": {
+      "shortName": "Al-Bayan",
+      "schedule": "Timetable",
+      "courses": "My classes",
+      "messages": "Messages",
+      "minbar": "Al-Minbar"
+    },
+    "update": {
+      "update": "A new version of the app is available.",
+      "reload": "Update",
+      "close": "Close"
+    },
+    "tabs": {
+      "space": "Home",
+      "courses": "Classes",
+      "schedule": "Calendar",
+      "messages": "Messages",
+      "alerts": "Alerts",
+      "week": "Week",
+      "groups": "Groups",
+      "copies": "Marking",
+      "nav": "App navigation"
+    },
+    "offline": {
+      "title": "You are offline",
+      "lead": "The connection is temporarily lost. Pages you have already opened, including your timetable, are still available.",
+      "retry": "Try again",
+      "schedule": "My timetable",
+      "hint": "As soon as the network is back, the app refreshes itself."
+    },
+    "install": {
+      "title": "Install the app",
+      "lead": "Add Al-Bayan to your home screen: it opens full screen, like an app, and can send you notifications.",
+      "install": "Install",
+      "installed": "The app is installed on this device.",
+      "done": "Installed",
+      "later": "Later",
+      "ios": {
+        "title": "On iPhone or iPad",
+        "steps": [
+          "Open the site in Safari.",
+          "Tap the Share button at the bottom of the screen.",
+          "Choose “Add to Home Screen”, then “Add”."
+        ]
+      },
+      "android": {
+        "title": "On Android",
+        "steps": [
+          "Open the site in Chrome.",
+          "Tap the ⋮ menu at the top right.",
+          "Choose “Install app” (or “Add to Home screen”)."
+        ]
+      },
+      "desktop": {
+        "title": "On a computer",
+        "steps": [
+          "Open the site in Chrome or Edge.",
+          "Click the install icon on the right of the address bar.",
+          "Confirm “Install”. Or scan the code with your phone."
+        ]
+      },
+      "scan": "Scan to open on your phone",
+      "bannerTitle": "Al-Bayan on your phone",
+      "bannerLead": "Install the app in two taps."
+    },
+    "push": {
+      "title": "Notifications on this device",
+      "lead": "Get messages, homework and class reminders straight on your phone, even when the app is closed.",
+      "enable": "Turn on notifications",
+      "disable": "Turn off",
+      "on": "On for this device",
+      "test": "Test",
+      "testSent": "Test notification sent.",
+      "unsupported": "This browser does not support notifications. Try Chrome, Edge, Firefox or Safari.",
+      "iosInstall": "On iPhone, first install the app (Share › Add to Home Screen), then open it from the home screen to turn on notifications.",
+      "denied": "Notifications are blocked for this site. Allow them in your browser settings, then come back here.",
+      "error": "Notifications could not be turned on. Please try again in a moment.",
+      "demo": "Available once the platform is live (demo mode).",
+      "notConfigured": "Phone notifications will be available soon.",
+      "colEmail": "Email",
+      "colPhone": "Phone",
+      "testTitle": "Al-Bayan Academy",
+      "testBody": "Notifications work on this device."
+    },
+    "page": {
+      "metaTitle": "The app",
+      "kicker": "App",
+      "title": "Al-Bayan, in your pocket",
+      "lead": "Your classes, timetable, messages and Al-Minbar talks, always at hand. The app installs in seconds from the website, without going through an app store.",
+      "cta": "Install the app",
+      "open": "Open my space",
+      "badges": [
+        "Free",
+        "No app store",
+        "Automatic updates",
+        "Français · العربية · English"
+      ],
+      "shotAlt": "Preview of the learner space on a phone",
+      "homeScreen": "On the home screen",
+      "featuresTitle": "All your learning in one place",
+      "features": [
+        {
+          "title": "Join your class in one tap",
+          "text": "Your next class shows with a countdown; the virtual classroom opens ten minutes before it starts."
+        },
+        {
+          "title": "Your timetable, in your time",
+          "text": "Sessions are shown in your own time zone and remain available offline."
+        },
+        {
+          "title": "Useful notifications",
+          "text": "A message from your teacher, new homework, a grade, a reminder the day before and an hour before: you choose what you receive."
+        },
+        {
+          "title": "Homework, grades and exams",
+          "text": "Hand in work, sit a timed exam, download your certificates."
+        },
+        {
+          "title": "Al-Minbar and the library",
+          "text": "Register for the monthly talks, watch the replays, browse the resources."
+        },
+        {
+          "title": "Built for mobile",
+          "text": "Light, full screen, right-to-left in Arabic as well as in French and English."
+        }
+      ],
+      "installTitle": "Install in seconds",
+      "installLead": "Installation happens in your browser. Nothing to download from a store: the app then updates itself.",
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        {
+          "q": "Is the app free?",
+          "a": "Yes. It gives access to your space and classes; only the courses themselves are paid, according to the plan you choose."
+        },
+        {
+          "q": "Why isn't it on the App Store or Google Play?",
+          "a": "It is an installable web app: it installs straight from the website, takes very little space and gets new features without manual updates."
+        },
+        {
+          "q": "Do notifications work on iPhone?",
+          "a": "Yes, from iOS 16.4, once the app is added to the home screen and opened from there. Then turn them on under Notifications."
+        },
+        {
+          "q": "Can I use it offline?",
+          "a": "Pages you have already opened, including your timetable, stay readable offline. Live classes, messages and exams need a connection."
+        },
+        {
+          "q": "How do I uninstall it?",
+          "a": "Like any app: long-press the icon, then “Remove”. Your account and data stay intact."
+        }
+      ],
+      "closing": "Learn, understand and pass on knowledge — anywhere."
+    }
+  },
+  "mawarith": {
+    "metaTitle": "Islamic inheritance calculator (4 schools) — Al-Bayan Academy",
+    "metaDescription": "Calculate inheritance shares under the Hanafi, Maliki, Shafi'i and Hanbali schools: fixed shares, residuaries, exclusions, ʿawl and radd, with the evidence.",
+    "kicker": "Science of inheritance · ʿIlm al-farāʾiḍ",
+    "title": "Inheritance calculator",
+    "lead": "Enter the deceased's surviving relatives: the calculator applies the rules of the four Sunni schools and explains each share with its evidence from the Qur'an and Sunnah.",
+    "disclaimerTitle": "Learning tool",
+    "disclaimer": "This calculation is for learning and checking. It is neither a fatwa nor a legal document. For an actual division, consult a qualified scholar and a notary or lawyer. In many countries, including France, civil law governs inheritance.",
+    "step1": "School and deceased",
+    "madhhab": "School of law",
+    "schools": {
+      "hanafi": "Hanafi",
+      "maliki": "Maliki",
+      "shafii": "Shafi'i",
+      "hanbali": "Hanbali"
+    },
+    "schoolsNote": {
+      "hanafi": "The grandfather excludes the siblings. Any surplus returns to the heirs (radd).",
+      "maliki": "Reference: al-Kawkab al-Munīr by Seydi El Hadji Malick Sy (RTA). Grandfather with siblings per Zayd; surplus returns to the heirs when there is no just public treasury.",
+      "shafii": "Grandfather with siblings per Zayd ibn Thābit. Surplus goes to the public treasury unless you choose otherwise.",
+      "hanbali": "Grandfather with siblings per Zayd. The paternal grandmother inherits alongside the father. Radd applies."
+    },
+    "deceased": "The deceased is",
+    "male": "a man",
+    "female": "a woman",
+    "lateRadd": "Apply radd (view of the school's later scholars, where there is no organised public treasury)",
+    "step2": "Surviving heirs",
+    "heirsHint": "Only count people alive at the time of death.",
+    "groups": {
+      "spouse": "Spouse",
+      "descendants": "Children and grandchildren",
+      "ascendants": "Parents and grandparents",
+      "siblings": "Brothers and sisters",
+      "distant": "Nephews, uncles and cousins (paternal)"
+    },
+    "heirs": {
+      "husband": "Husband",
+      "wife": "Wife / wives",
+      "son": "Sons",
+      "daughter": "Daughters",
+      "sonsSon": "Son's sons",
+      "sonsDaughter": "Son's daughters",
+      "father": "Father",
+      "mother": "Mother",
+      "grandfather": "Paternal grandfather",
+      "paternalGrandmother": "Paternal grandmother",
+      "maternalGrandmother": "Maternal grandmother",
+      "fullBrother": "Full brothers",
+      "fullSister": "Full sisters",
+      "patBrother": "Paternal half-brothers",
+      "patSister": "Paternal half-sisters",
+      "uterineBrother": "Maternal half-brothers",
+      "uterineSister": "Maternal half-sisters",
+      "fullNephew": "Full brother's sons",
+      "patNephew": "Paternal half-brother's sons",
+      "fullUncle": "Full paternal uncles",
+      "patUncle": "Half paternal uncles",
+      "fullCousin": "Full uncle's sons",
+      "patCousin": "Half uncle's sons"
+    },
+    "heirsHelp": {
+      "fullBrother": "same father and mother",
+      "patBrother": "same father only",
+      "uterineBrother": "same mother only",
+      "grandfather": "the father's father",
+      "sonsSon": "and male-line descendants"
+    },
+    "decrease": "Remove: {heir}",
+    "increase": "Add: {heir}",
+    "reset": "Clear all",
+    "step3": "Estate amount (optional)",
+    "estate": "Assets left",
+    "funeral": "Funeral costs",
+    "debts": "Debts",
+    "bequest": "Bequest (waṣiyya)",
+    "currency": "Currency",
+    "bequestCapped": "The bequest is capped at one third after debts: {amount} applied.",
+    "netLine": "To divide among the heirs",
+    "resultTitle": "Result",
+    "empty": "Add at least one heir to see the division.",
+    "colHeir": "Heir",
+    "colShare": "Share",
+    "colPercent": "%",
+    "colAmount": "Amount",
+    "colEach": "Each",
+    "perHead": "{share} each",
+    "base": "Base of the case: {base}",
+    "baseAwl": "Base {from} raised to {to} (ʿawl)",
+    "baseCorrected": "Corrected base for whole shares: {base}",
+    "badgeAwl": "ʿAwl",
+    "badgeRadd": "Radd",
+    "treasury": "Unallocated remainder",
+    "treasuryBayt": "Under the school's early view, this remainder goes to the public treasury (bayt al-māl). Tick the radd option to follow the later scholars.",
+    "treasuryDistant": "No heir here can receive this remainder: it goes to distant kin (dhawū al-arḥām, not covered here) or the public treasury.",
+    "excludedTitle": "Excluded from inheritance (ḥajb)",
+    "excluded": {
+      "blocked": "excluded by: {by}",
+      "two_daughters": "the two daughters already take two thirds",
+      "two_full_sisters": "the full sisters already take two thirds",
+      "sister_residuary": "the sister, residuary with the daughters, comes first",
+      "residue_empty": "nothing remains after the fixed shares",
+      "muadda": "counted against the grandfather, then set aside by the full siblings (muʿādda)",
+      "malikiyya": "the grandfather takes the maternal siblings' third (Mālikiyya)"
+    },
+    "explainTitle": "Why these shares?",
+    "reasons": {
+      "husband_half": "Half, because the deceased has no descendant. (Qur'an 4:12)",
+      "husband_quarter": "A quarter, because the deceased has a descendant. (Qur'an 4:12)",
+      "wife_quarter": "A quarter, shared among the wives, because the deceased has no descendant. (Qur'an 4:12)",
+      "wife_eighth": "An eighth, shared among the wives, because the deceased has a descendant. (Qur'an 4:12)",
+      "mother_third": "One third: no descendant and no group of siblings. (Qur'an 4:11)",
+      "mother_sixth": "One sixth: there is a descendant, or at least two siblings (even excluded ones). (Qur'an 4:11)",
+      "mother_umariyya": "One third of what remains after the spouse's share (the ʿUmariyyatān, decided by ʿUmar and followed by all four schools), so the father receives twice the mother's share.",
+      "father_sixth": "One sixth, because the deceased has a male descendant. (Qur'an 4:11)",
+      "father_sixth_residue": "One sixth (Qur'an 4:11), plus the remainder as nearest male relative, because there are only daughters.",
+      "father_residue": "The remainder, as nearest male relative (ʿaṣaba). \"Give the shares to those entitled; what remains goes to the nearest male relative.\" (Bukhārī, Muslim)",
+      "grandfather_sixth": "One sixth, in place of the absent father, because there is a male descendant.",
+      "grandfather_sixth_residue": "One sixth plus the remainder, in place of the absent father, because there are only daughters.",
+      "grandfather_residue": "The remainder, as nearest male relative, in place of the father.",
+      "grandfather_muqasama": "He shares with the siblings as a brother (muqāsama), the best option for him (view of Zayd ibn Thābit).",
+      "grandfather_third": "One third of the estate, better for him than sharing with the siblings (view of Zayd ibn Thābit).",
+      "grandfather_third_rest": "One third of what remains after the fixed shares, better than sharing (view of Zayd ibn Thābit).",
+      "grandfather_min_sixth": "One sixth of the estate: the grandfather never receives less (view of Zayd ibn Thābit).",
+      "grandmother_sixth": "One sixth, shared among the grandmothers. The Prophet (peace be upon him) gave the grandmother one sixth (reported by al-Mughīra and Muḥammad ibn Maslama, Abū Dāwūd, Tirmidhī).",
+      "daughter_half": "Half, for a single daughter with no brother. (Qur'an 4:11)",
+      "daughters_two_thirds": "Two thirds, shared among daughters with no brother. (Qur'an 4:11)",
+      "with_brother": "With a brother of the same degree she inherits the remainder: the male receives the share of two females. (Qur'an 4:11; 4:176)",
+      "sonsDaughter_half": "Half, like a daughter, when there is no direct child.",
+      "sonsDaughters_two_thirds": "Two thirds, like daughters, when there is no direct child.",
+      "sonsDaughter_sixth": "One sixth, completing two thirds with the daughter. Ibn Masʿūd reports the Prophet (peace be upon him) judged so (Bukhārī).",
+      "sister_half": "Half, for a single sister. (Qur'an 4:176)",
+      "sisters_two_thirds": "Two thirds, shared among the sisters. (Qur'an 4:176)",
+      "patSister_sixth": "One sixth, completing two thirds with the full sister (by analogy with the son's daughter).",
+      "sisters_with_daughters": "Residuary with the daughters (ʿaṣaba maʿa al-ghayr): she takes the remainder. The judgement of the Prophet (peace be upon him) reported by Ibn Masʿūd (Bukhārī).",
+      "uterine_sixth": "One sixth, for a single maternal half-sibling. (Qur'an 4:12)",
+      "uterine_third": "One third, shared equally among maternal half-siblings, male and female alike. (Qur'an 4:12)",
+      "residue": "The remainder, as nearest male relative (ʿaṣaba). Hadith of Ibn ʿAbbās (Bukhārī, Muslim).",
+      "with_grandfather": "The remainder after the grandfather's share, the male receiving twice the female (method of Zayd ibn Thābit).",
+      "muadda": "The full sisters recover their full share (½ or ⅔) from what the paternal half-siblings obtained against the grandfather (muʿādda, Zayd ibn Thābit).",
+      "mushtaraka": "The mushtaraka (ḥimāriyya): the full brothers share the maternal siblings' third equally, as they share the same mother. ʿUmar's judgement, followed by the Malikis and Shafi'is.",
+      "akdariyya": "The akdariyya: the sister first receives half, then her share and the grandfather's are pooled and split two parts to him, one to her (Zayd ibn Thābit).",
+      "malikiyya": "Mālikiyya: the grandfather takes the third that would have gone to the maternal siblings, since he excludes them (Imam Mālik's view)."
+    },
+    "fixedWas": "initial fixed share: {share}",
+    "special": {
+      "umariyya": "The ʿUmariyyatān: the mother takes one third of the remainder, not of the whole.",
+      "mushtaraka": "The mushtaraka. Hanafis and Hanbalis: the full brothers get nothing, as nothing remains. Malikis and Shafi'is: they share the third with the maternal siblings.",
+      "akdariyya": "The akdariyya (base 6 raised to 9, then corrected to 27). The Hanafis, for whom the grandfather excludes the sister, do not have this case.",
+      "grandfather_siblings": "Grandfather with siblings: computed per Zayd ibn Thābit, followed by the Malikis, Shafi'is and Hanbalis.",
+      "hanbali_grandmother": "Hanbali view: the paternal grandmother inherits even when her son, the father, is alive.",
+      "hanafi_grandfather": "Abū Ḥanīfa's view: the grandfather is treated like the father and excludes all siblings.",
+      "malikiyya": "The Mālikiyya, Imam Mālik's own view: the grandfather excludes the maternal siblings and takes their third; the paternal half-brother, who would have got nothing against them, gets nothing. Shafi'is and Hanbalis follow Zayd here."
+    },
+    "awlNote": "The fixed shares exceed the estate, so each is reduced in the same proportion (ʿawl), as ʿUmar decided with the Companions' agreement.",
+    "raddNote": "Part of the estate remains with no residuary heir: it returns to the fixed-share heirs in proportion to their shares, except the spouse (radd).",
+    "compareTitle": "Compare the four schools",
+    "compareLead": "Highlighted cells show where the schools differ for this case.",
+    "compareSame": "All four schools give the same result for this case.",
+    "compareTreasury": "Remainder",
+    "compareExcluded": "excluded",
+    "print": "Print",
+    "notCovered": "Not covered: distant kin (dhawū al-arḥām), great-grandchildren, unborn child, missing person, simultaneous deaths, obligatory bequest.",
+    "learnMore": "Study inheritance with our teachers",
+    "errors": {
+      "husband_of_male": "A man cannot leave a husband.",
+      "wife_of_female": "A woman cannot leave a wife.",
+      "count": "Invalid number."
+    },
+    "justTreasury": "A regular public treasury run by a just ruler exists (the surplus then goes to it)",
+    "treasuryBaytMaliki": "A just public treasury exists: per al-Ṭurṭūshī, followed by Seydi El Hadji Malick Sy, the surplus goes to it.",
+    "raddNoteMaliki": "Part of the estate remains with no residuary heir. With no just public treasury, it returns to the fixed-share heirs (except the spouse) in proportion to their shares, as Seydi El Hadji Malick Sy teaches following al-Ṭurṭūshī.",
+    "reference": {
+      "badge": "Maliki reference",
+      "author": "Seydi El Hadji Malick Sy (RTA)",
+      "work": "al-Kawkab al-Munīr li-layl al-farāʾiḍ",
+      "short": "Per Seydi El Hadji Malick Sy (RTA), al-Kawkab al-Munīr",
+      "hero": "For the Maliki school, this calculator follows al-Kawkab al-Munīr by Seydi El Hadji Malick Sy (RTA).",
+      "verseLabel": "In al-Kawkab al-Munīr, Seydi El Hadji Malick Sy says:",
+      "title": "Our reference: al-Kawkab al-Munīr",
+      "body": "Seydi El Hadji Malick Sy (1855–1922), Maliki scholar of Tivaouane, put the whole science of inheritance into verse in al-Kawkab al-Munīr li-layl al-farāʾiḍ (\"The shining star in the night of inheritance\"): 149 rajaz verses, printed in Tunis in 1908. It covers fixed shares, residuaries, exclusions, the grandfather with siblings, ʿawl and correction of the base. When you choose the Maliki school, each share comes with the Shaykh's verse that grounds it.",
+      "opening": "The poem opens:"
+    }
+  },
+  "zakat": {
+    "metaTitle": "Zakat calculator (4 schools) — Al-Bayan Academy",
+    "metaDescription": "Calculate your zakat under the Hanafi, Maliki, Shafi'i and Hanbali schools: cash, gold, jewellery, trade goods, debts, crops, livestock and zakat al-fitr, with the evidence.",
+    "kicker": "The third pillar · Az-zakāt",
+    "title": "Zakat calculator",
+    "lead": "Enter what you own: the calculator checks the nisab, applies the rates and flags where the four schools differ, with evidence from the Qur'an and Sunnah.",
+    "verse": "\"Take from their wealth a charity by which you purify them and cause them to grow.\" (Qur'an 9:103)",
+    "disclaimerTitle": "Learning tool",
+    "disclaimer": "This calculation is for learning and checking. For a particular situation (business, pension savings, property, large debts), consult a qualified scholar.",
+    "madhhab": "School of law",
+    "schools": {
+      "hanafi": "Hanafi",
+      "maliki": "Maliki",
+      "shafii": "Shafi'i",
+      "hanbali": "Hanbali",
+      "qaradawi": "al‑Qaraḍāwī"
+    },
+    "currency": "Currency",
+    "tabs": {
+      "wealth": "Money and assets",
+      "crops": "Crops",
+      "livestock": "Livestock",
+      "fitr": "Zakat al-fitr",
+      "income": "Income"
+    },
+    "prices": "Today's prices",
+    "pricesHint": "Prices change daily: check them with your bank or a gold dealer.",
+    "goldPrice": "Price of one gram of 24-carat gold",
+    "silverPrice": "Price of one gram of pure silver",
+    "nisabBasis": "Nisab standard",
+    "nisabGold": "Gold (85 g)",
+    "nisabSilver": "Silver (595 g)",
+    "nisabHint": {
+      "hanafi": "For cash, the Hanafis use the nisab most favourable to the poor, in practice the silver one.",
+      "other": "The gold nisab is the most widely used today; the lower silver nisab is more cautious.",
+      "qaradawi": "Al-Qaraḍāwī uses the gold nisab: it is the one that matches the other nisabs today (five camels, forty sheep)."
+    },
+    "assets": "What you own",
+    "cash": "Cash and bank accounts",
+    "goldGrams": "Saved gold (grams)",
+    "goldHelp": "bars, coins, jewellery not worn",
+    "jewelryGrams": "Gold jewellery worn (grams)",
+    "karat": "Carats",
+    "silverGrams": "Silver (grams)",
+    "tradeGoods": "Goods held for sale",
+    "receivables": "Money owed to you that will be repaid",
+    "shares": "Shares and investments",
+    "debts": "Debts due now",
+    "hawl": "A lunar year has passed since I reached the nisab",
+    "cropsKg": "Harvest (kg)",
+    "watering": "Watering",
+    "wateringOptions": {
+      "rain": "Rain, springs, rivers (no cost)",
+      "irrigated": "Irrigation at a cost",
+      "mixed": "Half and half"
+    },
+    "pricePerKg": "Price per kilo (optional)",
+    "camels": "Camels",
+    "cattle": "Cattle",
+    "sheep": "Sheep and goats",
+    "fed": "The animals are stall-fed or used for work most of the year",
+    "persons": "People you provide for, including yourself",
+    "fitrPrice": "Price per kilo of the staple food (optional)",
+    "resultTitle": "Zakat due",
+    "nothing": "Nothing is due for now.",
+    "missingPrice": "Enter the gold and silver prices to check the nisab.",
+    "gross": "Total assets",
+    "deducted": "Debts deducted",
+    "net": "Zakatable amount",
+    "nisab": "Nisab",
+    "reached": "Nisab reached",
+    "notReached": "Nisab not reached",
+    "dueWealth": "Zakat on assets (2.5%)",
+    "separate": {
+      "gold": "on gold",
+      "silver": "on silver",
+      "cash": "on cash and goods"
+    },
+    "notes": {
+      "jewelry_hanafi": "Worn jewellery counted: the Hanafis make it zakatable (hadith of the woman with two bracelets, Abū Dāwūd).",
+      "jewelry_exempt": "Worn jewellery not counted: Malikis, Shafi'is and Hanbalis exempt it when worn lawfully (practice of ʿĀʾisha and Ibn ʿUmar, Muwaṭṭaʾ). Jewellery kept as savings goes under \"saved gold\".",
+      "debts_deducted": "Debts due are deducted before checking the nisab.",
+      "debts_not_deducted": "Shafi'is (the Imam's later view): debts do not reduce zakat.",
+      "hawl": "Nothing is due until a lunar year has passed: \"There is no zakat on wealth until a year has passed over it.\" (Abū Dāwūd, Ibn Mājah)",
+      "combined": "Gold, silver and cash are added together to reach the nisab.",
+      "separate": "Shafi'is: gold and silver are not added together; each must reach its own nisab."
+    },
+    "dueCrops": "Zakat on crops",
+    "cropsRate": "Rate: {rate}%",
+    "cropsNisab": "Nisab: 5 awsuq, about {kg} kg",
+    "cropsNoNisab": "Hanafis: no nisab, zakat applies to any harvest.",
+    "dueLivestock": "Zakat on livestock",
+    "animals": {
+      "sheep": "sheep or goat",
+      "bintMakhad": "one-year-old she-camel (bint makhāḍ)",
+      "bintLabun": "two-year-old she-camel (bint labūn)",
+      "hiqqa": "three-year-old she-camel (ḥiqqa)",
+      "jadhaa": "four-year-old she-camel (jadhaʿa)",
+      "tabi": "one-year-old calf (tabīʿ)",
+      "musinna": "two-year-old heifer (musinna)"
+    },
+    "fedExempt": "Stall-fed or working animals: no zakat in this school. The Malikis do require it.",
+    "dueFitr": "Zakat al-fitr",
+    "fitrLine": "{kg} kg of wheat or another staple ({per} kg, one ṣāʿ, per person)",
+    "fitrHanafi": "The Hanafis allow paying it in money, at the value of the food.",
+    "fitrOthers": "Malikis, Shafi'is and Hanbalis require paying it in food, before the Eid prayer.",
+    "total": "Total to pay in money",
+    "evidenceTitle": "The evidence",
+    "evidence": {
+      "nisab": "Silver nisab: \"There is no charity on less than five ounces (200 dirhams).\" (Bukhārī, Muslim). Gold nisab: twenty dinars (hadith of ʿAlī, Abū Dāwūd).",
+      "trade": "Trade goods: the Prophet (peace be upon him) ordered charity on what is held for sale (hadith of Samura, Abū Dāwūd).",
+      "crops": "Crops: \"Give its due on the day of harvest.\" (Qur'an 6:141). A tenth for rain-watered land, a twentieth for irrigated land (Ibn ʿUmar, Bukhārī).",
+      "livestock": "Livestock: Abū Bakr's letter setting the scales (Anas, Bukhārī) and the hadith of Muʿādh for cattle (Abū Dāwūd, Tirmidhī).",
+      "fitr": "Zakat al-fitr: the Prophet (peace be upon him) prescribed it, one ṣāʿ of dates or barley, on every Muslim, young or old (Ibn ʿUmar, Bukhārī, Muslim).",
+      "recipients": "Recipients: the poor, the needy, those who collect it, those whose hearts are to be won, freeing slaves, debtors, the cause of God and the traveller (Qur'an 9:60).",
+      "qaradawi": "Contemporary view: Yūsuf al-Qaraḍāwī, Fiqh al-Zakāt (gold nisab, jewellery, salaries and income from assets, payment in money, crops nisab of 647 kg in the corrected edition)."
+    },
+    "estimates": "Values used: gold nisab 85 g, silver 595 g, crops 647 kg (300 ṣāʿ of 2.156 kg of wheat, per the corrected edition of Fiqh al-Zakāt). Other scholars give slightly different estimates.",
+    "print": "Print",
+    "learnMore": "Study zakat with our teachers",
+    "qaradawi": {
+      "badge": "Contemporary view",
+      "author": "Shaykh Yūsuf al-Qaraḍāwī",
+      "work": "Fiqh al-Zakāt",
+      "sub": "Fiqh al-Zakāt",
+      "summary": "A comparative synthesis of the schools that keeps the best-grounded view on each question. Gold nisab, worn jewellery exempt, debts deducted, salaries and rental income zakatable on receipt, zakat al-fitr in money allowed."
+    },
+    "incomeIntro": "According to al-Qaraḍāwī, salaries and income from rented assets are zakatable on receipt, without waiting a year, if they reach the gold nisab.",
+    "incomeOther": "In the four schools, this income joins your savings (\"Money and assets\" tab) and follows the lunar year. Choose \"al-Qaraḍāwī\" to compute it separately.",
+    "salary": "Salaries and professional income for the year",
+    "salaryHelp": "after basic family expenses and debts",
+    "rentNet": "Net rental income for the year",
+    "rentNetHelp": "buildings, vehicles, machines: after costs, depreciation and debts",
+    "rentGross": "Or, failing that, gross rental income",
+    "dueIncome": "Zakat on income",
+    "salaryLine": "Salaries (2.5%)",
+    "rentLineNet": "Rental income (10% of net)",
+    "rentLineGross": "Rental income (5% of gross)",
+    "needGold": "Enter the gold price (\"Money and assets\" tab) to check the nisab.",
+    "fitrQaradawi": "Al-Qaraḍāwī allows paying it in money, often more useful to the poor today.",
+    "kifaya": {
+      "badge": "Maliki reference",
+      "author": "Seydi El Hadji Malick Sy (RTA)",
+      "work": "Kifāyat al-Rāghibīn, chapter 10",
+      "summary": "In this chapter on the imams' differences over zakat on crops, the Shaykh pays zakat on groundnuts as a precaution and praises Abū Ḥanīfa's view.",
+      "label": "Seydi El Hadji Malick Sy, Kifāyat al-Rāghibīn (p. {page}):",
+      "groundnut": "Groundnuts (gerte): the Shaykh notes they are a storable staple. With no scholars capable of ijtihād in his time, he chose precaution and paid zakat on them.",
+      "fromGrain": "He specifies it is paid in kernels, like sesame and other oilseeds (except olives), not in oil or money.",
+      "abuHanifa": "On Abū Ḥanīfa's view, which makes everything the earth produces zakatable, the Shaykh writes that \"he did well and excelled\".",
+      "banknotes": "Banknotes: the Shaykh reports ʿIllaysh's opposing view, then al-Nazīfī's letter (1339 AH) holding that banknotes, having become currency like dinars and dirhams, take their ruling: zakat once the nisab is reached and a year has passed.",
+      "recipients": "The Shaykh also warns against a local practice: giving zakat to the landowner as a rent, or to a shaykh or relative who is not among the eight categories."
+    },
+    "cropKind": "Type of harvest",
+    "cropKinds": {
+      "cereals": "Cereals (millet, sorghum, maize, rice, wheat, barley…)",
+      "legumes": "Pulses (cowpeas, chickpeas, beans, lentils…)",
+      "groundnut": "Groundnuts",
+      "dates": "Dates and raisins",
+      "oilseeds": "Sesame, olives and other oilseeds",
+      "fruitsVeg": "Fresh fruit and vegetables"
+    },
+    "cropNotZakatable": "No zakat on this type of harvest in this school.",
+    "cropScope": {
+      "hanafi": "Hanafis: zakat on everything the earth produces (except grass, wood and reeds).",
+      "maliki": "Malikis: zakat on storable staples; groundnuts as a precaution, per Seydi El Hadji Malick Sy.",
+      "shafii": "Shafi'is: zakat on storable staples only.",
+      "hanbali": "Hanbalis: zakat on what is measured and stored.",
+      "qaradawi": "Al-Qaraḍāwī: zakat on all the earth's produce, with the 647 kg nisab."
+    }
+  },
+  "fiqh": {
+    "metaTitle": "Maliki fiqh: questions and answers — Al-Bayan Academy",
+    "metaDescription": "Ask about prayer, fasting, zakat, pilgrimage, marriage or divorce: an answer according to the Maliki school, drawn from the Mudawwana, the Tahdhīb, the Nawādir, the Bayān and other great books, with sources.",
+    "kicker": "Maliki fiqh · الفقه المالكي",
+    "title": "Fiqh questions",
+    "lead": "Ask your question in English, French or Arabic. The answer is written only from the great books of the Maliki school, with every source shown.",
+    "tabs": {
+      "ask": "Ask a question",
+      "search": "Search the books"
+    },
+    "placeholder": "For example: if a man says \"you are divorced three times\" in one sentence, how many divorces does it count as?",
+    "askButton": "Get the answer",
+    "asking": "Searching the books and writing the answer…",
+    "searchPlaceholder": "Word or phrase, preferably in Arabic: العدة، سجود السهو، زكاة الحلي…",
+    "searchButton": "Search",
+    "allBooks": "All books",
+    "themesTitle": "Topics",
+    "themes": {
+      "purification": "Purification",
+      "prayer": "Prayer",
+      "fasting": "Fasting",
+      "zakat": "Zakat",
+      "hajj": "Pilgrimage",
+      "marriage": "Marriage",
+      "divorce": "Divorce",
+      "inheritance": "Inheritance",
+      "trade": "Trade",
+      "oaths": "Oaths and vows",
+      "food": "Food and sacrifice",
+      "justice": "Justice"
+    },
+    "examples": {
+      "purification": [
+        "What nullifies wudu?",
+        "When is tayammum done?",
+        "Can one wipe over leather socks (khuff)?"
+      ],
+      "prayer": [
+        "Is the prostration of forgetfulness done before or after the salam?",
+        "Does the traveller shorten the prayer, and from what distance?",
+        "What should one do after missing a prayer?"
+      ],
+      "fasting": [
+        "What breaks the fast?",
+        "Must a pregnant woman make up her fast?",
+        "What is the expiation for deliberately breaking the fast?"
+      ],
+      "zakat": [
+        "Is gold jewellery subject to zakat?",
+        "What is the nisab of gold and silver?",
+        "When is zakat al-fitr paid?"
+      ],
+      "hajj": [
+        "What are the pillars of hajj?",
+        "What is forbidden in ihram?",
+        "What must one do after missing the standing at ʿArafa?"
+      ],
+      "marriage": [
+        "Is a marriage valid without a guardian (wali)?",
+        "What is the minimum dowry?",
+        "How many witnesses does a marriage need?"
+      ],
+      "divorce": [
+        "Does a triple divorce in one sentence count as three?",
+        "How long is the ʿidda of a divorced woman?",
+        "How does khulʿ work?"
+      ],
+      "inheritance": [
+        "What is the wife's share of inheritance?",
+        "Can a will exceed one third?"
+      ],
+      "trade": [
+        "What is ribā in sales?",
+        "Can one sell what one does not yet own?",
+        "How does qirāḍ (mudāraba) work?"
+      ],
+      "oaths": [
+        "What is the expiation for a broken oath?",
+        "Must a vow made in anger be fulfilled?"
+      ],
+      "food": [
+        "What are the conditions of ritual slaughter?",
+        "Which animal is suitable for the Eid sacrifice?"
+      ],
+      "justice": [
+        "How many witnesses are needed before a judge?",
+        "What is the punishment for theft?"
+      ]
+    },
+    "answerTitle": "Answer",
+    "sourcesTitle": "Sources",
+    "sourcesLead": "Passages the answer relies on. The numbers match the brackets in the text.",
+    "showMore": "Read the whole passage",
+    "showLess": "Collapse",
+    "noResult": "No passage found. Try other words, or Arabic.",
+    "searchResults": "{n} passages found",
+    "searchedFor": "Arabic terms searched: {q}",
+    "assistantOff": "The assistant is not enabled yet: here are the book passages closest to your question.",
+    "assistantError": "The assistant could not answer right now: here are the book passages closest to your question.",
+    "errors": {
+      "rate": "Too many questions in a short time. Try again in a moment.",
+      "length": "Your question is too short or too long.",
+      "network": "The connection failed. Try again."
+    },
+    "booksTitle": "The books consulted",
+    "booksLead": "Seven classical works of the Maliki school, from the 2nd to the 6th century AH, and a contemporary commentary on Ibn Rushd's Bidāyat al-Mujtahid. Only the authors' text is used: modern editors' introductions and notes have been removed.",
+    "bookDied": "d. {year} AH",
+    "disclaimerTitle": "Please note",
+    "disclaimer": "Answers are written by artificial intelligence from the cited books and may contain mistakes: always check the sources. This is not a fatwa. For a personal situation (divorce, inheritance, oath), consult a qualified scholar.",
+    "ocrNote": "The scanned books were digitised automatically: a few reading errors may remain in the passages.",
+    "askTeacher": "Ask a teacher",
+    "copy": "Copy the answer",
+    "copied": "Copied",
+    "page": "p. {p}",
+    "vol": "vol. {v}",
+    "bookNotes": {
+      "tafri": "First volume only for now.",
+      "tahdhib": "Volumes 1 to 3 for now.",
+      "nawadir": "A compendium of the school's opinions beyond the Mudawwana.",
+      "bayan": "A commentary on the ʿUtbiyya, with the questions and answers of the early masters.",
+      "uyun": "Disagreements between the schools, with their proofs.",
+      "bughya": "Comparative fiqh of the schools, with a contemporary commentary. Volumes 1 to 7 (in part) for now."
+    }
+  }
+}

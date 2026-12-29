@@ -1,0 +1,971 @@
+{
+ "_comment": "Livres de fiqh à verser dans la bibliothèque numérique (fichiers du dossier fiqh/). Doublons écartés : « Ikhtissar 4.pdf » (= tome 3) et « Ta frit 1.pdf » (= « Ta frit .pdf »). Pour changer l'accès d'un livre, ajoutez \"access\": \"public\" à son entrée.",
+ "defaults": {
+  "kind": "book",
+  "discipline_id": "islamic_sciences",
+  "language": "ar",
+  "access": "members"
+ },
+ "items": [
+  {
+   "file": "Moudawana.pdf",
+   "slug": "mudawwana",
+   "title": {
+    "fr": "al-Mudawwana al-Kubrā",
+    "ar": "المدونة الكبرى",
+    "en": "al-Mudawwana al-Kubrā"
+   },
+   "author": {
+    "ar": "الإمام مالك بن أنس، رواية سحنون عن ابن القاسم",
+    "fr": "Imam Mālik ibn Anas, rapportée par Saḥnūn d'Ibn al-Qāsim",
+    "en": "Imam Mālik ibn Anas, transmitted by Saḥnūn from Ibn al-Qāsim"
+   },
+   "description": {
+    "ar": "الأصل الأول في فقه المذهب المالكي: أجوبة الإمام مالك كما رواها ابن القاسم عنه، ودوّنها سحنون.",
+    "fr": "Le texte fondateur du fiqh malikite : les réponses de l'imam Mālik transmises par Ibn al-Qāsim et mises par écrit par Saḥnūn.",
+    "en": "The founding text of Maliki fiqh: Imam Mālik's answers transmitted by Ibn al-Qāsim and written down by Saḥnūn."
+   },
+   "pages": 1549
+  },
+  {
+   "file": "Ikhtissar 1.pdf",
+   "slug": "tahdhib-01",
+   "title": {
+    "fr": "al-Tahdhīb fī Ikhtiṣār al-Mudawwana — tome 1",
+    "ar": "التهذيب في اختصار المدونة — الجزء 1",
+    "en": "al-Tahdhīb fī Ikhtiṣār al-Mudawwana — volume 1"
+   },
+   "author": {
+    "ar": "أبو سعيد البراذعي (ت 430 هـ)",
+    "fr": "Abū Saʿīd al-Barādhiʿī (m. 430 H)",
+    "en": "Abū Saʿīd al-Barādhiʿī (d. 430 AH)"
+   },
+   "description": {
+    "ar": "أشهر مختصرات المدونة، اعتمده المالكية في التدريس قرونًا.",
+    "fr": "Le plus célèbre abrégé de la Mudawwana, enseigné pendant des siècles dans l'école malikite.",
+    "en": "The best-known abridgement of the Mudawwana, taught for centuries in the Maliki school."
+   },
+   "pages": 663
+  },
+  {
+   "file": "Ikhtissar 2.pdf",
+   "slug": "tahdhib-02",
+   "title": {
+    "fr": "al-Tahdhīb fī Ikhtiṣār al-Mudawwana — tome 2",
+    "ar": "التهذيب في اختصار المدونة — الجزء 2",
+    "en": "al-Tahdhīb fī Ikhtiṣār al-Mudawwana — volume 2"
+   },
+   "author": {
+    "ar": "أبو سعيد البراذعي (ت 430 هـ)",
+    "fr": "Abū Saʿīd al-Barādhiʿī (m. 430 H)",
+    "en": "Abū Saʿīd al-Barādhiʿī (d. 430 AH)"
+   },
+   "description": {
+    "ar": "أشهر مختصرات المدونة، اعتمده المالكية في التدريس قرونًا.",
+    "fr": "Le plus célèbre abrégé de la Mudawwana, enseigné pendant des siècles dans l'école malikite.",
+    "en": "The best-known abridgement of the Mudawwana, taught for centuries in the Maliki school."
+   },
+   "pages": 685
+  },
+  {
+   "file": "Ikhtissar 3.pdf",
+   "slug": "tahdhib-03",
+   "title": {
+    "fr": "al-Tahdhīb fī Ikhtiṣār al-Mudawwana — tome 3",
+    "ar": "التهذيب في اختصار المدونة — الجزء 3",
+    "en": "al-Tahdhīb fī Ikhtiṣār al-Mudawwana — volume 3"
+   },
+   "author": {
+    "ar": "أبو سعيد البراذعي (ت 430 هـ)",
+    "fr": "Abū Saʿīd al-Barādhiʿī (m. 430 H)",
+    "en": "Abū Saʿīd al-Barādhiʿī (d. 430 AH)"
+   },
+   "description": {
+    "ar": "أشهر مختصرات المدونة، اعتمده المالكية في التدريس قرونًا.",
+    "fr": "Le plus célèbre abrégé de la Mudawwana, enseigné pendant des siècles dans l'école malikite.",
+    "en": "The best-known abridgement of the Mudawwana, taught for centuries in the Maliki school."
+   },
+   "pages": 689
+  },
+  {
+   "file": "Talkhiin.pdf",
+   "slug": "talqin",
+   "title": {
+    "fr": "al-Talqīn",
+    "ar": "التلقين في الفقه المالكي",
+    "en": "al-Talqīn"
+   },
+   "author": {
+    "ar": "القاضي عبد الوهاب البغدادي (ت 422 هـ)",
+    "fr": "al-Qāḍī ʿAbd al-Wahhāb al-Baghdādī (m. 422 H)",
+    "en": "al-Qāḍī ʿAbd al-Wahhāb al-Baghdādī (d. 422 AH)"
+   },
+   "description": {
+    "ar": "متن مختصر جامع لأبواب الفقه المالكي.",
+    "fr": "Un abrégé concis qui couvre tous les chapitres du fiqh malikite.",
+    "en": "A concise handbook covering every chapter of Maliki fiqh."
+   },
+   "pages": 246
+  },
+  {
+   "file": "Ta frit .pdf",
+   "slug": "tafri-01",
+   "title": {
+    "fr": "al-Tafrīʿ — tome 1",
+    "ar": "التفريع في فقه الإمام مالك — الجزء 1",
+    "en": "al-Tafrīʿ — volume 1"
+   },
+   "author": {
+    "ar": "ابن الجلّاب البصري (ت 378 هـ)",
+    "fr": "Ibn al-Jallāb al-Baṣrī (m. 378 H)",
+    "en": "Ibn al-Jallāb al-Baṣrī (d. 378 AH)"
+   },
+   "description": {
+    "ar": "من أوائل المتون المالكية المرتبة على الأبواب.",
+    "fr": "L'un des premiers manuels malikites ordonnés par chapitres.",
+    "en": "One of the earliest Maliki handbooks arranged by chapter."
+   },
+   "pages": 440
+  },
+  {
+   "file": "nawadir/nzmz01.pdf",
+   "slug": "nawadir-01",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 1",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 1",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 1"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 684
+  },
+  {
+   "file": "nawadir/nzmz02.pdf",
+   "slug": "nawadir-02",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 2",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 2",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 2"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 520
+  },
+  {
+   "file": "nawadir/nzmz03.pdf",
+   "slug": "nawadir-03",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 3",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 3",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 3"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 468
+  },
+  {
+   "file": "nawadir/nzmz04.pdf",
+   "slug": "nawadir-04",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 4",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 4",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 4"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 639
+  },
+  {
+   "file": "nawadir/nzmz05.pdf",
+   "slug": "nawadir-05",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 5",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 5",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 5"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 408
+  },
+  {
+   "file": "nawadir/nzmz06.pdf",
+   "slug": "nawadir-06",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 6",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 6",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 6"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 474
+  },
+  {
+   "file": "nawadir/nzmz07.pdf",
+   "slug": "nawadir-07",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 7",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 7",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 7"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 412
+  },
+  {
+   "file": "nawadir/nzmz08.pdf",
+   "slug": "nawadir-08",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 8",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 8",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 8"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 552
+  },
+  {
+   "file": "nawadir/nzmz09.pdf",
+   "slug": "nawadir-09",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 9",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 9",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 9"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 424
+  },
+  {
+   "file": "nawadir/nzmz10.pdf",
+   "slug": "nawadir-10",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 10",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 10",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 10"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 552
+  },
+  {
+   "file": "nawadir/nzmz11.pdf",
+   "slug": "nawadir-11",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 11",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 11",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 11"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 620
+  },
+  {
+   "file": "nawadir/nzmz12.pdf",
+   "slug": "nawadir-12",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 12",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 12",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 12"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 528
+  },
+  {
+   "file": "nawadir/nzmz13.pdf",
+   "slug": "nawadir-13",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 13",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 13",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 13"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 574
+  },
+  {
+   "file": "nawadir/nzmz14.pdf",
+   "slug": "nawadir-14",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 14",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 14",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 14"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 566
+  },
+  {
+   "file": "nawadir/nzmz15.pdf",
+   "slug": "nawadir-15",
+   "title": {
+    "fr": "al-Nawādir wa-l-Ziyādāt — tome 15 (index)",
+    "ar": "النوادر والزيادات على ما في المدونة من غيرها من الأمهات — الجزء 15 (الفهارس)",
+    "en": "al-Nawādir wa-l-Ziyādāt — volume 15 (indexes)"
+   },
+   "author": {
+    "ar": "ابن أبي زيد القيرواني (ت 386 هـ)",
+    "fr": "Ibn Abī Zayd al-Qayrawānī (m. 386 H)",
+    "en": "Ibn Abī Zayd al-Qayrawānī (d. 386 AH)"
+   },
+   "description": {
+    "ar": "جامع كبير لأقوال أئمة المذهب مما ليس في المدونة، من الأمهات المالكية الأولى.",
+    "fr": "Vaste recueil des avis des maîtres de l'école qui ne figurent pas dans la Mudawwana, tirés des premiers grands ouvrages malikites.",
+    "en": "A vast collection of the school's opinions not found in the Mudawwana, drawn from the early Maliki works."
+   },
+   "pages": 371
+  },
+  {
+   "file": "bayan wa tahsiil/01_bita.pdf",
+   "slug": "bayan-01",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 1",
+    "ar": "البيان والتحصيل — الجزء 1",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 1"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 531
+  },
+  {
+   "file": "bayan wa tahsiil/02_bita.pdf",
+   "slug": "bayan-02",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 2",
+    "ar": "البيان والتحصيل — الجزء 2",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 2"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 620
+  },
+  {
+   "file": "bayan wa tahsiil/03_bita.pdf",
+   "slug": "bayan-03",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 3",
+    "ar": "البيان والتحصيل — الجزء 3",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 3"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 479
+  },
+  {
+   "file": "bayan wa tahsiil/04_bita.pdf",
+   "slug": "bayan-04",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 4",
+    "ar": "البيان والتحصيل — الجزء 4",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 4"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 489
+  },
+  {
+   "file": "bayan wa tahsiil/05_bita.pdf",
+   "slug": "bayan-05",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 5",
+    "ar": "البيان والتحصيل — الجزء 5",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 5"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 481
+  },
+  {
+   "file": "bayan wa tahsiil/06_bita.pdf",
+   "slug": "bayan-06",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 6",
+    "ar": "البيان والتحصيل — الجزء 6",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 6"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 491
+  },
+  {
+   "file": "bayan wa tahsiil/07_bita.pdf",
+   "slug": "bayan-07",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 7",
+    "ar": "البيان والتحصيل — الجزء 7",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 7"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 515
+  },
+  {
+   "file": "bayan wa tahsiil/08_bita.pdf",
+   "slug": "bayan-08",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 8",
+    "ar": "البيان والتحصيل — الجزء 8",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 8"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 523
+  },
+  {
+   "file": "bayan wa tahsiil/09_bita.pdf",
+   "slug": "bayan-09",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 9",
+    "ar": "البيان والتحصيل — الجزء 9",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 9"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 480
+  },
+  {
+   "file": "bayan wa tahsiil/10_bita.pdf",
+   "slug": "bayan-10",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 10",
+    "ar": "البيان والتحصيل — الجزء 10",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 10"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 568
+  },
+  {
+   "file": "bayan wa tahsiil/11_bita.pdf",
+   "slug": "bayan-11",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 11",
+    "ar": "البيان والتحصيل — الجزء 11",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 11"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 380
+  },
+  {
+   "file": "bayan wa tahsiil/12_bita.pdf",
+   "slug": "bayan-12",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 12",
+    "ar": "البيان والتحصيل — الجزء 12",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 12"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 483
+  },
+  {
+   "file": "bayan wa tahsiil/13_bita.pdf",
+   "slug": "bayan-13",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 13",
+    "ar": "البيان والتحصيل — الجزء 13",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 13"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 483
+  },
+  {
+   "file": "bayan wa tahsiil/14_bita.pdf",
+   "slug": "bayan-14",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 14",
+    "ar": "البيان والتحصيل — الجزء 14",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 14"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 587
+  },
+  {
+   "file": "bayan wa tahsiil/15_bita.pdf",
+   "slug": "bayan-15",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 15",
+    "ar": "البيان والتحصيل — الجزء 15",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 15"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 528
+  },
+  {
+   "file": "bayan wa tahsiil/16_bita.pdf",
+   "slug": "bayan-16",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 16",
+    "ar": "البيان والتحصيل — الجزء 16",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 16"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 448
+  },
+  {
+   "file": "bayan wa tahsiil/17_bita.pdf",
+   "slug": "bayan-17",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 17",
+    "ar": "البيان والتحصيل — الجزء 17",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 17"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 632
+  },
+  {
+   "file": "bayan wa tahsiil/18_bita.pdf",
+   "slug": "bayan-18",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 18",
+    "ar": "البيان والتحصيل — الجزء 18",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 18"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 622
+  },
+  {
+   "file": "bayan wa tahsiil/19_bita.pdf",
+   "slug": "bayan-19",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 19 (index)",
+    "ar": "البيان والتحصيل — الجزء 19 (الفهارس)",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 19 (indexes)"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 430
+  },
+  {
+   "file": "bayan wa tahsiil/20_bita.pdf",
+   "slug": "bayan-20",
+   "title": {
+    "fr": "al-Bayān wa-l-Taḥṣīl — tome 20 (index)",
+    "ar": "البيان والتحصيل — الجزء 20 (الفهارس)",
+    "en": "al-Bayān wa-l-Taḥṣīl — volume 20 (indexes)"
+   },
+   "author": {
+    "ar": "ابن رشد الجد (ت 520 هـ)، على مستخرجة العتبي",
+    "fr": "Ibn Rushd al-Jadd (m. 520 H), sur la Mustakhraja d'al-ʿUtbī",
+    "en": "Ibn Rushd al-Jadd (d. 520 AH), on al-ʿUtbī's Mustakhraja"
+   },
+   "description": {
+    "ar": "شرح العتبية: مسائل أئمة المذهب الأوائل مع توجيهها وتعليلها.",
+    "fr": "Commentaire de la ʿUtbiyya : les questions des premiers maîtres de l'école, expliquées et justifiées.",
+    "en": "A commentary on the ʿUtbiyya: the early masters' questions, explained and justified."
+   },
+   "pages": 294
+  },
+  {
+   "file": "adila/oadela_1.pdf",
+   "slug": "uyun-01",
+   "title": {
+    "fr": "ʿUyūn al-Adilla — tome 1",
+    "ar": "عيون الأدلة في مسائل الخلاف بين فقهاء الأمصار — الجزء 1",
+    "en": "ʿUyūn al-Adilla — volume 1"
+   },
+   "author": {
+    "ar": "القاضي ابن القصار البغدادي (ت 397 هـ)",
+    "fr": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (m. 397 H)",
+    "en": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (d. 397 AH)"
+   },
+   "description": {
+    "ar": "مسائل الخلاف بين مالك وغيره من فقهاء الأمصار، مع أدلة كل قول.",
+    "fr": "Les divergences entre Mālik et les juristes des autres écoles, avec les preuves de chaque avis.",
+    "en": "Disagreements between Mālik and the jurists of other schools, with the proofs of each view."
+   },
+   "pages": 415
+  },
+  {
+   "file": "adila/oadela_2.pdf",
+   "slug": "uyun-02",
+   "title": {
+    "fr": "ʿUyūn al-Adilla — tome 2",
+    "ar": "عيون الأدلة في مسائل الخلاف بين فقهاء الأمصار — الجزء 2",
+    "en": "ʿUyūn al-Adilla — volume 2"
+   },
+   "author": {
+    "ar": "القاضي ابن القصار البغدادي (ت 397 هـ)",
+    "fr": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (m. 397 H)",
+    "en": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (d. 397 AH)"
+   },
+   "description": {
+    "ar": "مسائل الخلاف بين مالك وغيره من فقهاء الأمصار، مع أدلة كل قول.",
+    "fr": "Les divergences entre Mālik et les juristes des autres écoles, avec les preuves de chaque avis.",
+    "en": "Disagreements between Mālik and the jurists of other schools, with the proofs of each view."
+   },
+   "pages": 570
+  },
+  {
+   "file": "adila/oadela_3.pdf",
+   "slug": "uyun-03",
+   "title": {
+    "fr": "ʿUyūn al-Adilla — tome 3",
+    "ar": "عيون الأدلة في مسائل الخلاف بين فقهاء الأمصار — الجزء 3",
+    "en": "ʿUyūn al-Adilla — volume 3"
+   },
+   "author": {
+    "ar": "القاضي ابن القصار البغدادي (ت 397 هـ)",
+    "fr": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (m. 397 H)",
+    "en": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (d. 397 AH)"
+   },
+   "description": {
+    "ar": "مسائل الخلاف بين مالك وغيره من فقهاء الأمصار، مع أدلة كل قول.",
+    "fr": "Les divergences entre Mālik et les juristes des autres écoles, avec les preuves de chaque avis.",
+    "en": "Disagreements between Mālik and the jurists of other schools, with the proofs of each view."
+   },
+   "pages": 576
+  },
+  {
+   "file": "adila/oadela_4.pdf",
+   "slug": "uyun-04",
+   "title": {
+    "fr": "ʿUyūn al-Adilla — tome 4",
+    "ar": "عيون الأدلة في مسائل الخلاف بين فقهاء الأمصار — الجزء 4",
+    "en": "ʿUyūn al-Adilla — volume 4"
+   },
+   "author": {
+    "ar": "القاضي ابن القصار البغدادي (ت 397 هـ)",
+    "fr": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (m. 397 H)",
+    "en": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (d. 397 AH)"
+   },
+   "description": {
+    "ar": "مسائل الخلاف بين مالك وغيره من فقهاء الأمصار، مع أدلة كل قول.",
+    "fr": "Les divergences entre Mālik et les juristes des autres écoles, avec les preuves de chaque avis.",
+    "en": "Disagreements between Mālik and the jurists of other schools, with the proofs of each view."
+   },
+   "pages": 575
+  },
+  {
+   "file": "adila/oadela_5.pdf",
+   "slug": "uyun-05",
+   "title": {
+    "fr": "ʿUyūn al-Adilla — tome 5",
+    "ar": "عيون الأدلة في مسائل الخلاف بين فقهاء الأمصار — الجزء 5",
+    "en": "ʿUyūn al-Adilla — volume 5"
+   },
+   "author": {
+    "ar": "القاضي ابن القصار البغدادي (ت 397 هـ)",
+    "fr": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (m. 397 H)",
+    "en": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (d. 397 AH)"
+   },
+   "description": {
+    "ar": "مسائل الخلاف بين مالك وغيره من فقهاء الأمصار، مع أدلة كل قول.",
+    "fr": "Les divergences entre Mālik et les juristes des autres écoles, avec les preuves de chaque avis.",
+    "en": "Disagreements between Mālik and the jurists of other schools, with the proofs of each view."
+   },
+   "pages": 624
+  },
+  {
+   "file": "adila/oadela_6.pdf",
+   "slug": "uyun-06",
+   "title": {
+    "fr": "ʿUyūn al-Adilla — tome 6",
+    "ar": "عيون الأدلة في مسائل الخلاف بين فقهاء الأمصار — الجزء 6",
+    "en": "ʿUyūn al-Adilla — volume 6"
+   },
+   "author": {
+    "ar": "القاضي ابن القصار البغدادي (ت 397 هـ)",
+    "fr": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (m. 397 H)",
+    "en": "al-Qāḍī Ibn al-Qaṣṣār al-Baghdādī (d. 397 AH)"
+   },
+   "description": {
+    "ar": "مسائل الخلاف بين مالك وغيره من فقهاء الأمصار، مع أدلة كل قول.",
+    "fr": "Les divergences entre Mālik et les juristes des autres écoles, avec les preuves de chaque avis.",
+    "en": "Disagreements between Mālik and the jurists of other schools, with the proofs of each view."
+   },
+   "pages": 368
+  },
+  {
+   "file": "bmsbm.pdf",
+   "slug": "bughya",
+   "title": {
+    "fr": "Bughyat al-Muqtaṣid, commentaire de la Bidāyat al-Mujtahid",
+    "ar": "بغية المقتصد شرح بداية المجتهد",
+    "en": "Bughyat al-Muqtaṣid, a commentary on Bidāyat al-Mujtahid"
+   },
+   "author": {
+    "ar": "ابن رشد الحفيد (ت 595 هـ)، بشرح الشيخ محمد بن حمود الوائلي",
+    "fr": "Ibn Rushd al-Ḥafīd (m. 595 H), commenté par cheikh Muḥammad b. Ḥammūd al-Wāʾilī",
+    "en": "Ibn Rushd al-Ḥafīd (d. 595 AH), with the commentary of Shaykh Muḥammad b. Ḥammūd al-Wāʾilī"
+   },
+   "description": {
+    "ar": "شرح معاصر لبداية المجتهد في الفقه المقارن بين المذاهب. المجلدات الستة عشر في ملف واحد.",
+    "fr": "Commentaire contemporain de la Bidāyat al-Mujtahid, ouvrage de fiqh comparé. Les 16 tomes sont réunis dans un seul fichier.",
+    "en": "A contemporary commentary on Bidāyat al-Mujtahid, a work of comparative fiqh. All 16 volumes in a single file."
+   },
+   "pages": 10208
+  }
+ ]
+}

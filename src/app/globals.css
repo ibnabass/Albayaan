@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Polices auto-hébergées (voir app/[locale]/layout.tsx) */
+:root {
+  color-scheme: light;
+  --font-playfair: "Playfair Display Variable", "Playfair Display";
+  --font-jakarta: "Plus Jakarta Sans Variable", "Plus Jakarta Sans";
+  --font-amiri: "Amiri";
+  --font-plex-ar: "IBM Plex Sans Arabic";
+  --f-display: var(--font-playfair), var(--font-amiri), Georgia, serif;
+  --f-sans: var(--font-jakarta), var(--font-plex-ar), system-ui, sans-serif;
+}
+html[lang="ar"] {
+  --f-display: var(--font-amiri), var(--font-playfair), serif;
+  --f-sans: var(--font-plex-ar), var(--font-jakarta), system-ui, sans-serif;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { background: #E9F0EB; color: #1E201D; font-family: var(--f-sans); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+* { min-width: 0; }
+::selection { background: rgba(120,138,132,.35); }
+
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] .font-display { line-height: 1.45 !important; letter-spacing: 0 !important; font-style: normal !important; }
+html[lang="ar"] .italic { font-style: normal !important; }
+
+/* Filigrane zellige (khatam à 8 branches) */
+.zellige {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23A7B4AF' stroke-width='.6'%3E%3Crect x='16' y='16' width='24' height='24'/%3E%3Crect x='16' y='16' width='24' height='24' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='4.5'/%3E%3Cpath d='M0 0l11 11M56 0L45 11M0 56l11-11M56 56L45 45M28 0v11M28 56V45M0 28h11M56 28H45'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 56px 56px;
+}
+.zellige-light {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D3E2D8' stroke-width='.6'%3E%3Crect x='16' y='16' width='24' height='24'/%3E%3Crect x='16' y='16' width='24' height='24' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='4.5'/%3E%3Cpath d='M0 0l11 11M56 0L45 11M0 56l11-11M56 56L45 45M28 0v11M28 56V45M0 28h11M56 28H45'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 56px 56px;
+}
+
+.hairline { border: 1px solid rgba(120,138,132,.28); }
+.hairline-b { border-bottom: 1px solid rgba(120,138,132,.28); }
+.hairline-t { border-top: 1px solid rgba(120,138,132,.28); }
+
+/* Arches */
+.arch, .arch-sm {
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400' preserveAspectRatio='none'%3E%3Cpath d='M0 384V150C0 70 70 20 150 0C230 20 300 70 300 150V384Q300 400 284 400H16Q0 400 0 384Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400' preserveAspectRatio='none'%3E%3Cpath d='M0 384V150C0 70 70 20 150 0C230 20 300 70 300 150V384Q300 400 284 400H16Q0 400 0 384Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.arch-card { border-radius: 50% 50% 22px 22px / 72px 72px 22px 22px; }
+.arch-frame { position: absolute; inset: 9px; pointer-events: none; border: 1px solid rgba(120,138,132,.35); border-radius: 50% 50% 15px 15px / 64px 64px 15px 15px; transition: border-color .5s; }
+.frame-gold { position: absolute; inset: 9px; pointer-events: none; border: 1px solid rgba(120,138,132,.3); border-radius: inherit; }
+
+.ink-link { position: relative; }
+.ink-link::after { content: ""; position: absolute; inset-inline-start: 0; bottom: -6px; height: 1px; width: 100%; background: #A7B4AF; transform: scaleX(0); transform-origin: var(--origin, left); transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+html[dir="rtl"] .ink-link::after { --origin: right; }
+.ink-link:hover::after, .ink-link:focus-visible::after, .ink-link[aria-current="page"]::after { transform: scaleX(1); }
+
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+.spine { background-image: linear-gradient(90deg, rgba(0,0,0,.18), transparent 18%, transparent 82%, rgba(0,0,0,.14)); }
+
+:focus-visible { outline: 2px solid #A7B4AF; outline-offset: 3px; border-radius: 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* Impression (calculateur d'héritage, etc.) : seulement le contenu */
+@media print {
+  header.sticky, footer, nav[aria-label] { display: none !important; }
+  body { background: #fff !important; }
+  .shadow-leaf { box-shadow: none !important; }
+  .lg\:sticky { position: static !important; }
+}

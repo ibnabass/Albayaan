@@ -1,0 +1,69 @@
+{
+  "posts": [
+    {
+      "slug": "inscriptions-janvier-2027", "category": "announcement", "published_at": "2026-12-12T09:00:00Z", "is_pinned": true,
+      "title": { "fr": "Ouverture des inscriptions — session de janvier 2027", "ar": "فتح باب التسجيل لدورة يناير 2027", "en": "Enrolment opens for the January 2027 session" },
+      "excerpt": { "fr": "Les tests de positionnement sont accessibles en ligne dès aujourd'hui.", "ar": "اختبارات تحديد المستوى متاحة عبر الإنترنت ابتداءً من اليوم.", "en": "Placement tests are available online from today." },
+      "body": {
+        "fr": ["Les inscriptions à la session de janvier 2027 sont ouvertes pour les trois disciplines : langue arabe, Coran et sciences islamiques.", "Commencez par le test de positionnement gratuit : il vous oriente vers le bon niveau et le format adapté (individuel, binôme ou collectif)."],
+        "ar": ["باب التسجيل لدورة يناير 2027 مفتوح في التخصّصات الثلاثة: اللغة العربية والقرآن الكريم والعلوم الإسلامية.", "ابدأ باختبار تحديد المستوى المجاني: فهو يوجّهك إلى المستوى المناسب والصيغة الملائمة (فردي أو ثنائي أو جماعي)."],
+        "en": ["Enrolment for the January 2027 session is open in all three disciplines: Arabic, Qur'an and Islamic sciences.", "Start with the free placement test: it guides you to the right level and the right format (one-to-one, pair or group)."]
+      }
+    },
+    {
+      "slug": "nouveau-parcours-tajwid", "category": "pedagogy", "published_at": "2026-12-05T09:00:00Z", "is_pinned": false,
+      "title": { "fr": "Nouveau parcours Tajwid pour grands débutants", "ar": "مسار جديد في التجويد للمبتدئين", "en": "A new Tajwid path for complete beginners" },
+      "excerpt": { "fr": "Huit semaines pour acquérir les bases d'une lecture correcte.", "ar": "ثمانية أسابيع لاكتساب أسس التلاوة الصحيحة.", "en": "Eight weeks to build the foundations of correct recitation." },
+      "body": {
+        "fr": ["Ce parcours s'adresse à celles et ceux qui découvrent la lecture du Coran.", "Les séances se déroulent en binôme ou en individuel, avec correction en direct et supports audio pour s'entraîner entre deux cours."],
+        "ar": ["هذا المسار موجّه لمن يبدأ تعلّم تلاوة القرآن.", "تُقام الحصص بصيغة ثنائية أو فردية، مع تصحيح مباشر ووسائل صوتية للتدرّب بين الدروس."],
+        "en": ["This path is for anyone discovering Qur'an recitation for the first time.", "Sessions run as pairs or one-to-one, with live correction and audio materials to practise between lessons."]
+      }
+    },
+    {
+      "slug": "archives-minbar-questionnaires", "category": "minbar", "published_at": "2026-11-20T09:00:00Z", "is_pinned": false,
+      "title": { "fr": "Les archives d'Al-Minbar s'enrichissent", "ar": "إثراء أرشيف المنبر", "en": "Al-Minbar archives grow" },
+      "excerpt": { "fr": "Chaque conférence est désormais accompagnée de son questionnaire.", "ar": "كل محاضرة أصبحت مرفقة باستبيانها.", "en": "Each lecture now comes with its own questionnaire." },
+      "body": {
+        "fr": ["Les replays des conférences mensuelles sont disponibles dans l'espace Al-Minbar.", "Un court questionnaire accompagne chaque conférence : il aide à retenir l'essentiel et nous permet d'améliorer les prochaines rencontres."],
+        "ar": ["تسجيلات المحاضرات الشهرية متاحة في فضاء المنبر.", "يرافق كلَّ محاضرة استبيانٌ قصير: يساعد على تثبيت الأهم ويمكّننا من تحسين اللقاءات القادمة."],
+        "en": ["Replays of the monthly lectures are available in the Al-Minbar space.", "A short questionnaire accompanies each lecture: it helps you retain the essentials and helps us improve future sessions."]
+      }
+    },
+    {
+      "slug": "calendrier-vacances-fin-annee", "category": "communique", "published_at": "2026-12-01T09:00:00Z", "is_pinned": false,
+      "title": { "fr": "Calendrier des vacances de fin d'année", "ar": "جدول عطلة نهاية السنة", "en": "End-of-year holiday calendar" },
+      "excerpt": { "fr": "Pas de cours du 28 décembre au 2 janvier.", "ar": "لا دروس من 28 ديسمبر إلى 2 يناير.", "en": "No lessons from 28 December to 2 January." },
+      "body": {
+        "fr": ["Les cours seront suspendus du 28 décembre 2026 au 2 janvier 2027 inclus.", "Les séances reprendront le lundi 4 janvier 2027. Les supports et replays restent accessibles pendant cette période."],
+        "ar": ["تتوقّف الدروس من 28 ديسمبر 2026 إلى 2 يناير 2027 ضمنًا.", "تُستأنف الحصص يوم الإثنين 4 يناير 2027، وتبقى الوسائل والتسجيلات متاحة خلال هذه الفترة."],
+        "en": ["Lessons are suspended from 28 December 2026 to 2 January 2027 inclusive.", "Sessions resume on Monday 4 January 2027. Materials and replays remain available during this period."]
+      }
+    },
+    {
+      "slug": "examens-niveau-fondamental", "category": "communique", "published_at": "2026-11-28T09:00:00Z", "is_pinned": false,
+      "title": { "fr": "Examens du niveau Fondamental", "ar": "امتحانات المستوى الأساسي", "en": "Foundation level exams" },
+      "excerpt": { "fr": "Les examens auront lieu en ligne le 22 décembre.", "ar": "تُجرى الامتحانات عبر الإنترنت يوم 22 ديسمبر.", "en": "Exams will take place online on 22 December." },
+      "body": {
+        "fr": ["Les apprenants du niveau Fondamental passeront leur examen de fin de niveau le mardi 22 décembre 2026, en ligne.", "Les modalités (horaires, durée, consignes) sont communiquées dans l'espace apprenant et par e-mail."],
+        "ar": ["يجتاز متعلّمو المستوى الأساسي امتحان نهاية المستوى يوم الثلاثاء 22 ديسمبر 2026 عبر الإنترنت.", "تُبلَّغ التفاصيل (المواعيد والمدة والتعليمات) في فضاء المتعلّم وعبر البريد الإلكتروني."],
+        "en": ["Foundation level learners will sit their end-of-level exam online on Tuesday 22 December 2026.", "Practical details (times, duration, instructions) are shared in the learner space and by email."]
+      }
+    },
+    {
+      "slug": "bibliotheque-nouveaux-supports", "category": "pedagogy", "published_at": "2026-11-10T09:00:00Z", "is_pinned": false,
+      "title": { "fr": "De nouveaux supports dans la bibliothèque", "ar": "وسائل جديدة في المكتبة", "en": "New materials in the library" },
+      "excerpt": { "fr": "Fiches de grammaire, audios de récitation et replays ajoutés.", "ar": "أُضيفت بطاقات نحو وتلاوات صوتية وتسجيلات.", "en": "Grammar sheets, recitation audio and replays added." },
+      "body": {
+        "fr": ["La bibliothèque numérique accueille de nouveaux supports classés par discipline et par niveau.", "Les supports de cours sont réservés aux apprenants inscrits ; les ressources marquées « accès libre » sont ouvertes à tous."],
+        "ar": ["تستقبل المكتبة الرقمية وسائل جديدة مصنّفة حسب التخصّص والمستوى.", "وسائل الدروس مخصّصة للمتعلّمين المسجّلين، أمّا الموارد الموسومة بـ«دخول حرّ» فمتاحة للجميع."],
+        "en": ["The digital library has new materials sorted by discipline and level.", "Course materials are reserved for enrolled learners; resources marked “open access” are available to everyone."]
+      }
+    }
+  ],
+  "notices": [
+    { "text": { "fr": "Rappel : examens du niveau Fondamental le 22 décembre", "ar": "تذكير: امتحانات المستوى الأساسي يوم 22 ديسمبر", "en": "Reminder: Foundation level exams on 22 December" }, "ends_at": "2026-12-23T00:00:00Z" },
+    { "text": { "fr": "Vacances : pas de cours du 28 décembre au 2 janvier", "ar": "عطلة: لا دروس من 28 ديسمبر إلى 2 يناير", "en": "Holiday: no lessons from 28 December to 2 January" }, "ends_at": "2027-01-03T00:00:00Z" },
+    { "text": { "fr": "Al-Minbar : inscriptions ouvertes pour la conférence du 9 janvier", "ar": "المنبر: التسجيل مفتوح لمحاضرة 9 يناير", "en": "Al-Minbar: registration open for the 9 January lecture" }, "ends_at": "2027-01-10T00:00:00Z" }
+  ]
+}

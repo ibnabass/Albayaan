@@ -1,0 +1,2523 @@
+{
+  "site": {
+    "brand": "Académie Al-Bayan",
+    "slogan": "Apprendre, comprendre et transmettre le savoir.",
+    "nav": {
+      "home": "Accueil",
+      "programs": "Formations",
+      "teachers": "Enseignants",
+      "minbar": "Al-Minbar",
+      "library": "Bibliothèque",
+      "news": "Actualités",
+      "contact": "Contact",
+      "pricing": "Tarifs",
+      "login": "Espace membre",
+      "signup": "S'inscrire",
+      "admin": "Administration",
+      "logout": "Déconnexion",
+      "menu": "Menu",
+      "close": "Fermer",
+      "mySpace": "Mon espace",
+      "teacher": "Espace enseignant"
+    },
+    "footer": {
+      "academy": "L'Académie",
+      "learn": "Apprendre",
+      "resources": "Ressources",
+      "about": "Présentation",
+      "placement": "Test de positionnement",
+      "verify": "Vérifier une attestation",
+      "app": "L'application",
+      "heritage": "Calculateur d'héritage",
+      "zakat": "Calculateur de zakat",
+      "fiqh": "Questions de fiqh"
+    },
+    "rights": "© 2026 Académie Al-Bayan. Tous droits réservés.",
+    "secure": "Plateforme sécurisée · données protégées",
+    "demo": "Mode démo : Supabase n'est pas encore configuré, les tarifs affichés sont ceux de départ.",
+    "denied": "Accès refusé : cette page est réservée à un autre rôle.",
+    "sample": "Contenu d'exemple",
+    "back": "Retour",
+    "legal": {
+      "kicker": "Informations légales",
+      "mentions": "Mentions légales",
+      "privacy": "Confidentialité",
+      "terms": "Conditions générales",
+      "updated": "Dernière mise à jour :"
+    }
+  },
+  "common": {
+    "levels": [
+      "Initiation",
+      "Fondamental",
+      "Intermédiaire",
+      "Avancé"
+    ],
+    "levelsLabel": "Niveaux",
+    "formats": {
+      "individual": "Individuel",
+      "pair": "Binôme",
+      "group": "Collectif"
+    },
+    "ratio": {
+      "individual": "1 / 1",
+      "pair": "1 / 2",
+      "group": "5 – 10"
+    },
+    "languages": {
+      "ar": "Arabe",
+      "fr": "Français",
+      "en": "Anglais"
+    },
+    "all": "Tous",
+    "readMore": "Lire la suite",
+    "viewAll": "Tout voir",
+    "units": [
+      "jours",
+      "heures",
+      "min",
+      "s"
+    ]
+  },
+  "home": {
+    "hero": {
+      "kicker": "Langue arabe · Coran · Sciences islamiques",
+      "t": [
+        "Apprendre,",
+        "comprendre",
+        "et transmettre le savoir."
+      ],
+      "lead": "Une académie en ligne qui allie la rigueur de la méthode à la clarté de l'exposé : cours individuels ou en groupe, enseignants spécialisés et suivi attentif de votre progression, de la première lettre aux niveaux avancés.",
+      "cta1": "Passer le test de positionnement",
+      "cta2": "Découvrir les formations",
+      "testCard": "Test de positionnement",
+      "testCardVal": "Gratuit · en ligne",
+      "minbarCard": "Al-Minbar",
+      "in": "dans",
+      "days": "jours",
+      "facts": [
+        [
+          "3",
+          "langues sur la plateforme"
+        ],
+        [
+          "1/1 · 1/2 · 5–10",
+          "formats de classe"
+        ],
+        [
+          "12",
+          "conférences Al-Minbar par an"
+        ]
+      ],
+      "verse": "Ô mon Seigneur, accroît mes connaissances"
+    },
+    "about": {
+      "k": "L'Académie",
+      "title": "Al-Bayan : l'art de rendre le savoir clair",
+      "body": "En arabe, al-bayān désigne la clarté de l'expression — ce qui rend un sens évident. C'est notre méthode : expliquer avant de faire mémoriser, faire comprendre avant d'évaluer, et former des apprenants capables, à leur tour, de transmettre.",
+      "pillars": [
+        [
+          "Apprendre",
+          "تعلُّم",
+          "Des parcours structurés par niveaux, du premier contact à la maîtrise."
+        ],
+        [
+          "Comprendre",
+          "فَهْم",
+          "Des explications claires, des supports soignés et un suivi personnalisé."
+        ],
+        [
+          "Transmettre",
+          "تبليغ",
+          "Des apprenants formés pour partager à leur tour, avec justesse."
+        ]
+      ]
+    },
+    "programs": {
+      "k": "Espace pédagogique",
+      "title": "Trois chemins vers le savoir",
+      "lead": "Chaque discipline est organisée en niveaux, avec test de positionnement, évaluations régulières et examens de fin de niveau.",
+      "explore": "Voir les formations",
+      "count": "formations"
+    },
+    "formats": {
+      "title": "Un format pour chaque apprenant",
+      "lead": "Cours en direct dans nos classes virtuelles, emploi du temps personnel, suivi des présences et rappels automatiques avant chaque séance.",
+      "items": {
+        "individual": "Un programme et un rythme entièrement adaptés à vous.",
+        "pair": "À deux, pour progresser ensemble et s'entraîner mutuellement.",
+        "group": "Une petite classe vivante, où chacun reste suivi.",
+        "virtual": "Tableau partagé, supports et replays accessibles après chaque séance."
+      },
+      "virtual": "Classe virtuelle",
+      "plans": "Voir les formules et tarifs",
+      "pay": "Paiement en ligne sécurisé · factures et reçus par e-mail"
+    },
+    "teachers": {
+      "k": "Enseignants",
+      "title": "Des enseignants qui transmettent",
+      "lead": "Des spécialistes de chaque discipline, qui enseignent en arabe, en français ou en anglais.",
+      "all": "Tous les enseignants"
+    },
+    "minbar": {
+      "k": "Espace Al-Minbar",
+      "title": "Une conférence par mois, ouverte à tous",
+      "lead": "Diffusion en direct, questions au conférencier, questionnaire après chaque conférence et archives consultables à tout moment.",
+      "next": "Prochaine conférence",
+      "register": "Je m'inscris gratuitement",
+      "archive": "Dernières archives",
+      "all": "Tout Al-Minbar"
+    },
+    "library": {
+      "k": "Bibliothèque numérique",
+      "title": "Une bibliothèque qui vous suit partout",
+      "lead": "Livres, fiches PDF, supports de cours, audios de récitation et vidéos pédagogiques, classés par discipline et par niveau.",
+      "open": "Entrer dans la bibliothèque"
+    },
+    "news": {
+      "k": "Actualités",
+      "title": "Actualités & communiqués",
+      "all": "Toutes les actualités"
+    },
+    "cta": {
+      "title": "Prêt à commencer ?",
+      "lead": "Passez le test de positionnement gratuit ou posez-nous vos questions : nous vous orientons vers la formation adaptée.",
+      "primary": "Voir les formules",
+      "secondary": "Nous écrire"
+    }
+  },
+  "programsPage": {
+    "kicker": "Formations",
+    "title": "Des formations claires, niveau après niveau",
+    "lead": "Langue arabe, Coran et sciences islamiques : chaque formation précise ses objectifs, ses niveaux et les formats proposés.",
+    "objectives": "Objectifs",
+    "rhythm": "Rythme",
+    "teachers": "Enseignants",
+    "formatsTitle": "Formats proposés",
+    "pathTitle": "Votre parcours",
+    "path": [
+      "Test de positionnement",
+      "Niveau & groupe",
+      "Cours & suivi",
+      "Examen & attestation"
+    ],
+    "testTitle": "Pas sûr de votre niveau ?",
+    "testLead": "Le test de positionnement est gratuit. Il vous oriente vers le bon niveau et le format adapté.",
+    "ctaTest": "Passer le test",
+    "ctaPricing": "Voir les tarifs",
+    "other": "Autres formations",
+    "discover": "Découvrir"
+  },
+  "teachersPage": {
+    "kicker": "Enseignants",
+    "title": "Ceux qui transmettent le savoir",
+    "lead": "Chaque enseignant intervient dans sa spécialité, avec des formats et des niveaux précis.",
+    "discipline": "Discipline",
+    "language": "Langue d'enseignement",
+    "results": "enseignants",
+    "empty": "Aucun enseignant ne correspond à ces filtres.",
+    "subjects": "Spécialités",
+    "teaches": "Enseigne en",
+    "levels": "Niveaux",
+    "formats": "Formats",
+    "programs": "Formations",
+    "profile": "Voir le profil",
+    "book": "Choisir une formule",
+    "back": "Tous les enseignants"
+  },
+  "newsPage": {
+    "kicker": "Actualités",
+    "title": "Annonces & communiqués",
+    "lead": "La vie de l'académie : inscriptions, nouveautés pédagogiques, calendrier et Al-Minbar.",
+    "categories": {
+      "announcement": "Annonce",
+      "communique": "Communiqué",
+      "pedagogy": "Pédagogie",
+      "minbar": "Al-Minbar"
+    },
+    "pinned": "À la une",
+    "board": "Tableau d'affichage",
+    "back": "Toutes les actualités",
+    "published": "Publié le",
+    "related": "À lire aussi",
+    "empty": "Aucune actualité dans cette catégorie."
+  },
+  "contactPage": {
+    "kicker": "Contact",
+    "title": "Parlons de votre parcours",
+    "lead": "Une question sur une formation, une formule ou un horaire ? Écrivez-nous : l'équipe vous oriente.",
+    "name": "Nom complet",
+    "email": "Adresse e-mail",
+    "subject": "Sujet",
+    "subjects": [
+      "Formations",
+      "Formules & paiement",
+      "Al-Minbar",
+      "Bibliothèque",
+      "Autre"
+    ],
+    "message": "Votre message",
+    "send": "Envoyer le message",
+    "sending": "Envoi…",
+    "success": "Merci, votre message a bien été enregistré. Nous vous répondrons par e-mail.",
+    "error": "Le message n'a pas pu être envoyé. Vérifiez les champs et réessayez.",
+    "demo": "Mode démo : le formulaire fonctionne, mais rien n'est enregistré tant que Supabase n'est pas configuré.",
+    "privacy": "Vos données servent uniquement à vous répondre.",
+    "coordinates": "Coordonnées",
+    "emailL": "E-mail",
+    "phoneL": "Téléphone",
+    "addressL": "Adresse",
+    "hoursL": "Horaires",
+    "toConfigure": "à renseigner",
+    "hours": "Lundi – samedi",
+    "tooMany": "Vous avez envoyé plusieurs messages en peu de temps. Réessayez dans quelques minutes."
+  },
+  "minbarPage": {
+    "kicker": "Espace Al-Minbar · المنبر",
+    "title": "Une conférence par mois, ouverte à tous",
+    "lead": "Chaque mois, un enseignant de l'académie partage une réflexion en direct. Inscription gratuite, questions en direct, questionnaire après la conférence et archives.",
+    "next": "Prochaine conférence",
+    "live": "En direct maintenant",
+    "watch": "Rejoindre la diffusion",
+    "streamSoon": "Le lien de diffusion est envoyé aux inscrits avant la conférence.",
+    "register": "Inscription gratuite",
+    "regName": "Votre nom",
+    "regEmail": "Votre e-mail",
+    "regSubmit": "Je m'inscris",
+    "regOk": "Inscription confirmée. Vous recevrez le lien de diffusion par e-mail.",
+    "regAlready": "Vous êtes déjà inscrit à cette conférence.",
+    "regError": "Inscription impossible : vérifiez votre nom et votre e-mail.",
+    "regDemo": "Mode démo : l'inscription sera enregistrée dès que Supabase sera configuré.",
+    "programme": "Programme à venir",
+    "speakers": "Les conférenciers",
+    "speakerOf": "conférences",
+    "archives": "Archives",
+    "themes": {
+      "language": "Langue arabe",
+      "quran": "Coran",
+      "sciences": "Sciences islamiques",
+      "society": "Société & famille"
+    },
+    "allThemes": "Tous les thèmes",
+    "year": "Année",
+    "replay": "Replay & questionnaire",
+    "replaySoon": "Le replay sera mis en ligne après la conférence.",
+    "watchReplay": "Regarder le replay",
+    "duration": "Durée",
+    "with": "avec",
+    "empty": "Aucune conférence pour ce filtre.",
+    "quiz": {
+      "title": "Questionnaire post-conférence",
+      "lead": "Quelques questions pour retenir l'essentiel et nous aider à améliorer les prochaines conférences.",
+      "submit": "Envoyer mes réponses",
+      "sending": "Envoi…",
+      "thanks": "Merci pour vos réponses !",
+      "score": "Bonnes réponses",
+      "correct": "Bonne réponse",
+      "incorrect": "La bonne réponse était",
+      "required": "Merci de répondre aux questions à choix.",
+      "ratingLabels": [
+        "Décevante",
+        "Moyenne",
+        "Bonne",
+        "Très bonne",
+        "Excellente"
+      ],
+      "placeholder": "Votre réponse (facultatif)",
+      "demo": "Mode démo : vos réponses ne sont pas enregistrées."
+    },
+    "back": "Retour à Al-Minbar",
+    "quizShort": "Questionnaire",
+    "tooMany": "Trop de tentatives. Réessayez dans quelques minutes."
+  },
+  "libraryPage": {
+    "kicker": "Bibliothèque numérique · المكتبة",
+    "title": "Lire, écouter, revoir",
+    "lead": "Livres de référence, fiches PDF, supports de cours, audios de récitation et vidéos pédagogiques. Les ressources en accès libre sont ouvertes à tous ; les supports de cours sont réservés aux apprenants.",
+    "kinds": {
+      "all": "Tout",
+      "book": "Livres",
+      "pdf": "PDF",
+      "course_material": "Supports de cours",
+      "audio": "Audios",
+      "video": "Vidéos"
+    },
+    "discipline": "Discipline",
+    "level": "Niveau",
+    "language": "Langue",
+    "anyLevel": "Tous niveaux",
+    "anyLanguage": "Toutes langues",
+    "allDisciplines": "Toutes disciplines",
+    "search": "Rechercher un titre, un auteur…",
+    "sort": {
+      "recent": "Plus récents",
+      "title": "Titre A → Z"
+    },
+    "results": "ressources",
+    "empty": "Aucune ressource ne correspond à votre recherche.",
+    "reset": "Effacer les filtres",
+    "access": {
+      "public": "Accès libre",
+      "members": "Apprenants"
+    },
+    "open": {
+      "book": "Lire",
+      "pdf": "Ouvrir le PDF",
+      "course_material": "Ouvrir le support",
+      "audio": "Écouter",
+      "video": "Regarder"
+    },
+    "pages": "p.",
+    "author": "Auteur",
+    "membersOnly": "Réservé aux apprenants inscrits",
+    "signIn": "Se connecter",
+    "fileSoon": "Le fichier sera disponible après son import dans l'espace de stockage.",
+    "close": "Fermer",
+    "published": "Ajouté le",
+    "allLevels": "Tous niveaux",
+    "sortLabel": "Trier par"
+  },
+  "pricing": {
+    "kicker": "Formules & tarifs",
+    "title": "Investir dans le savoir, en toute clarté",
+    "lead": "Choisissez le format qui vous ressemble. Sans frais cachés : le test de positionnement et les conférences Al-Minbar restent gratuits.",
+    "formats": {
+      "group": "Collectif",
+      "pair": "Binôme",
+      "individual": "Individuel"
+    },
+    "ratio": {
+      "group": "5 – 10",
+      "pair": "1 / 2",
+      "individual": "1 / 1"
+    },
+    "billing": {
+      "monthly": "/ mois",
+      "per_session": "/ séance",
+      "one_time": "",
+      "free": ""
+    },
+    "free": "Gratuit",
+    "featured": "Le plus personnalisé",
+    "choose": "Choisir cette formule",
+    "orAlt": "ou",
+    "bank": "Payer par virement bancaire",
+    "freeKicker": "Toujours offert",
+    "freeCta": "S'inscrire gratuitement",
+    "notes": [
+      "Paiement sécurisé par Stripe — carte bancaire",
+      "Factures et reçus envoyés automatiquement par e-mail",
+      "Abonnement mensuel résiliable depuis votre espace",
+      "Virement bancaire possible : validation par l'administration"
+    ]
+  },
+  "admin": {
+    "title": "Administration",
+    "tabs": {
+      "dashboard": "Tableau de bord",
+      "enrolments": "Inscriptions",
+      "messages": "Messages",
+      "pricing": "Tarifs",
+      "payments": "Virements à valider",
+      "groups": "Groupes",
+      "agenda": "Agenda",
+      "communication": "Communication",
+      "stats": "Statistiques",
+      "accounts": "Comptes",
+      "content": "Contenus",
+      "system": "Système"
+    },
+    "pricing": {
+      "title": "Grille tarifaire",
+      "lead": "Chaque modification est enregistrée en base, historisée et visible immédiatement sur la page Tarifs.",
+      "new": "Nouvelle formule",
+      "code": "Code interne",
+      "product": "Produit",
+      "format": "Format",
+      "billing": "Facturation",
+      "amount": "Montant",
+      "currency": "Devise",
+      "labels": "Intitulés",
+      "description": "Description",
+      "features": "Points forts (un par ligne)",
+      "active": "Visible",
+      "featured": "Mise en avant",
+      "bankTransfer": "Virement accepté",
+      "order": "Ordre",
+      "products": {
+        "course": "Cours",
+        "minbar": "Al-Minbar",
+        "placement_test": "Test de positionnement"
+      },
+      "billings": {
+        "monthly": "Mensuel",
+        "per_session": "À la séance",
+        "one_time": "Paiement unique",
+        "free": "Gratuit"
+      },
+      "save": "Enregistrer",
+      "saving": "Enregistrement…",
+      "saved": "Formule enregistrée",
+      "cancel": "Annuler",
+      "edit": "Modifier",
+      "inactive": "Masquée",
+      "preview": "Aperçu public",
+      "updated": "Modifiée le",
+      "errAmount": "Le montant doit être supérieur à 0 (ou choisir « Gratuit »).",
+      "errCode": "Code : lettres minuscules, chiffres et _ uniquement.",
+      "errLabel": "L'intitulé français est obligatoire."
+    },
+    "payments": {
+      "title": "Virements à valider",
+      "lead": "Vérifiez la réception sur le compte bancaire avant de valider.",
+      "empty": "Aucun virement en attente.",
+      "learner": "Apprenant",
+      "plan": "Formule",
+      "amount": "Montant",
+      "reference": "Référence",
+      "date": "Date",
+      "validate": "Valider",
+      "reject": "Refuser"
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "lead": "Ce qui demande votre attention.",
+      "toValidate": "Inscriptions à valider",
+      "awaitingPay": "Paiements attendus",
+      "active": "Inscriptions actives",
+      "transfers": "Virements à valider",
+      "messages": "Nouveaux messages",
+      "open": "Ouvrir",
+      "latest": "Dernières inscriptions"
+    },
+    "enrolments": {
+      "title": "Inscriptions",
+      "lead": "Vérifiez le test, confirmez le niveau, attribuez un groupe si possible, puis validez.",
+      "all": "Toutes",
+      "empty": "Aucune inscription.",
+      "contact": "Contact",
+      "program": "Formation",
+      "requested": "Niveau demandé",
+      "recommended": "Conseillé par le test",
+      "noTest": "Test non passé",
+      "confirm": "Niveau confirmé",
+      "group": "Groupe",
+      "noGroup": "Attribuer plus tard",
+      "noGroupHint": "Aucun groupe ouvert compatible : la gestion des groupes arrive en phase 3.",
+      "note": "Note pour l'apprenant (facultatif)",
+      "validate": "Valider l'inscription",
+      "reject": "Refuser",
+      "payment": "Paiement",
+      "slots": "Créneaux",
+      "notes": "Précisions de l'apprenant",
+      "created": "Reçue le",
+      "select": "Sélectionnez une inscription dans la liste.",
+      "notPaid": "Paiement non confirmé : validez d'abord le virement dans « Virements à valider ».",
+      "done": "Inscription mise à jour",
+      "demo": "Mode démo : les actions ne sont pas enregistrées.",
+      "paymentStatus": {
+        "succeeded": "Payé",
+        "awaiting_validation": "Virement attendu",
+        "pending": "En cours",
+        "failed": "Échoué",
+        "refunded": "Remboursé",
+        "rejected": "Refusé"
+      }
+    },
+    "messages": {
+      "title": "Messages de contact",
+      "lead": "Messages reçus via le formulaire de contact.",
+      "empty": "Aucun message.",
+      "markAnswered": "Marquer comme traité",
+      "archive": "Archiver",
+      "reply": "Répondre par e-mail",
+      "statuses": {
+        "new": "Nouveau",
+        "answered": "Traité",
+        "archived": "Archivé",
+        "spam": "Indésirable"
+      }
+    }
+  },
+  "auth": {
+    "title": "Espace membre",
+    "lead": "Connectez-vous pour accéder à vos cours, supports et attestations.",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "magic": "Recevoir un lien de connexion",
+    "magicSent": "Lien envoyé : vérifiez votre boîte e-mail.",
+    "error": "Identifiants incorrects.",
+    "notConfigured": "La connexion sera disponible dès que Supabase sera configuré.",
+    "forgot": "Mot de passe oublié ?",
+    "resetSent": "Si un compte existe pour cette adresse, un e-mail de réinitialisation vient d'être envoyé.",
+    "tooMany": "Trop de tentatives. Réessayez dans quelques minutes.",
+    "emailInvalid": "Saisissez d'abord une adresse e-mail valide.",
+    "newTitle": "Nouveau mot de passe",
+    "newLead": "Choisissez un mot de passe que vous n'utilisez nulle part ailleurs.",
+    "newPassword": "Nouveau mot de passe",
+    "confirm": "Confirmer le mot de passe",
+    "rule": "8 caractères au minimum.",
+    "save": "Enregistrer le mot de passe",
+    "changed": "Votre mot de passe a été modifié.",
+    "toSpace": "Aller à mon espace",
+    "linkExpired": "Ce lien a expiré ou a déjà été utilisé. Demandez un nouveau lien depuis la page de connexion.",
+    "backToLogin": "Retour à la connexion",
+    "errShort": "Le mot de passe doit contenir au moins 8 caractères.",
+    "errMatch": "Les deux mots de passe ne correspondent pas.",
+    "errSame": "Le nouveau mot de passe doit être différent de l'ancien.",
+    "errGeneric": "Le mot de passe n'a pas pu être modifié. Réessayez."
+  },
+  "payment": {
+    "successTitle": "Merci, votre paiement est confirmé",
+    "successLead": "Votre reçu vous a été envoyé par e-mail. Votre accès est activé.",
+    "transferTitle": "Paiement par virement",
+    "transferLead": "Effectuez le virement avec la référence ci-dessous. Votre inscription sera activée dès validation par l'administration.",
+    "holder": "Titulaire",
+    "iban": "IBAN",
+    "bic": "BIC",
+    "reference": "Référence à indiquer",
+    "amount": "Montant",
+    "back": "Retour aux tarifs",
+    "toBeConfigured": "à configurer"
+  },
+  "enrol": {
+    "kicker": "Inscription",
+    "title": "Votre inscription, étape par étape",
+    "lead": "Créez votre compte, passez le test de positionnement gratuit, choisissez votre format et votre formule. L'équipe pédagogique confirme ensuite votre niveau et votre groupe.",
+    "steps": [
+      "Compte",
+      "Formation",
+      "Test",
+      "Format & horaires",
+      "Formule",
+      "Récapitulatif"
+    ],
+    "next": "Continuer",
+    "back": "Retour",
+    "stepOf": "Étape",
+    "resumed": "Nous avons repris votre inscription là où vous l'aviez laissée.",
+    "account": {
+      "title": "Créez votre compte",
+      "lead": "Ce compte donne accès à votre espace apprenant, à vos supports et à vos attestations.",
+      "fullName": "Nom complet",
+      "email": "Adresse e-mail",
+      "password": "Mot de passe (8 caractères minimum)",
+      "phone": "Téléphone (facultatif)",
+      "consent": "J'accepte les conditions générales et le traitement de mes données pour la gestion de mon inscription :",
+      "create": "Créer mon compte",
+      "creating": "Création…",
+      "have": "Vous avez déjà un compte ?",
+      "signIn": "Se connecter",
+      "connectedAs": "Connecté en tant que",
+      "confirm": "Un e-mail de confirmation vient de vous être envoyé. Cliquez sur le lien : vous reviendrez ici et votre inscription reprendra là où vous l'avez laissée.",
+      "exists": "Un compte existe déjà avec cette adresse. Connectez-vous pour continuer.",
+      "error": "Vérifiez les champs : nom, e-mail valide, mot de passe d'au moins 8 caractères et consentement.",
+      "demo": "Mode démo : la création de compte sera active dès que Supabase sera configuré. Vous pouvez parcourir les étapes suivantes.",
+      "tooMany": "Trop de créations de compte depuis cette connexion. Réessayez dans une heure.",
+      "termsLink": "conditions générales",
+      "privacyLink": "confidentialité"
+    },
+    "program": {
+      "title": "Quelle formation souhaitez-vous suivre ?",
+      "lead": "Choisissez une discipline, puis une formation.",
+      "forOther": "J'inscris une autre personne (mon enfant, un proche)",
+      "learnerName": "Nom de l'apprenant"
+    },
+    "test": {
+      "title": "Test de positionnement",
+      "lead": "8 questions, environ 5 minutes. Répondez sans chercher : le test sert seulement à vous orienter.",
+      "start": "Commencer le test",
+      "skip": "Je débute complètement : passer le test",
+      "question": "Question",
+      "of": "sur",
+      "grading": "Correction…",
+      "resultTitle": "Votre niveau conseillé",
+      "score": "Bonnes réponses",
+      "byLevel": "Détail par niveau",
+      "choose": "Niveau souhaité",
+      "chooseHint": "Vous pouvez choisir un autre niveau proposé par la formation : l'enseignant le confirmera.",
+      "quranNote": "Pour le Coran, une courte évaluation orale de votre récitation complétera ce test lors du premier cours.",
+      "retake": "Refaire le test",
+      "skipped": "Test passé : niveau Initiation retenu.",
+      "error": "La correction a échoué, réessayez."
+    },
+    "format": {
+      "title": "Format et disponibilités",
+      "lead": "Choisissez le format de vos cours et vos créneaux préférés.",
+      "formatTitle": "Format",
+      "slotsTitle": "Créneaux préférés",
+      "slots": {
+        "morning": "Matin",
+        "afternoon": "Après-midi",
+        "evening": "Soir",
+        "weekend": "Week-end"
+      },
+      "timezone": "Fuseau horaire",
+      "notes": "Précisions (facultatif)",
+      "notesPh": "Ex. : disponible le mardi et le jeudi après 19 h",
+      "needSlot": "Choisissez au moins un créneau."
+    },
+    "plan": {
+      "title": "Choisissez votre formule",
+      "lead": "Formules disponibles pour le format choisi, directement issues de la grille tarifaire.",
+      "method": "Moyen de paiement",
+      "stripe": "Carte bancaire",
+      "stripeHint": "Paiement immédiat et sécurisé par Stripe, reçu par e-mail.",
+      "bank": "Virement bancaire",
+      "bankHint": "Votre inscription avance dès réception du virement.",
+      "none": "Aucune formule n'est disponible pour ce format pour le moment.",
+      "needPlan": "Choisissez une formule."
+    },
+    "summary": {
+      "title": "Récapitulatif",
+      "lead": "Vérifiez vos choix avant de passer au paiement.",
+      "learner": "Apprenant",
+      "program": "Formation",
+      "level": "Niveau",
+      "format": "Format",
+      "slots": "Créneaux",
+      "plan": "Formule",
+      "method": "Paiement",
+      "edit": "Modifier",
+      "pay": "Confirmer et payer",
+      "payBank": "Confirmer et obtenir les coordonnées de virement",
+      "processing": "Préparation du paiement…",
+      "after": "Après le paiement, l'équipe pédagogique confirme votre niveau et votre groupe ; vous suivez l'avancement dans votre espace.",
+      "demoTitle": "Inscription simulée (mode démo)",
+      "demoLead": "Tout le parcours fonctionne. Une fois Supabase et Stripe configurés, ce bouton crée l'inscription et ouvre le paiement.",
+      "restart": "Recommencer"
+    },
+    "errors": {
+      "auth": "Votre session a expiré : reconnectez-vous pour terminer.",
+      "generic": "Impossible de finaliser l'inscription. Vérifiez vos choix et réessayez.",
+      "payment": "Le paiement n'a pas pu être lancé. Réessayez ou choisissez le virement."
+    }
+  },
+  "mySpace": {
+    "kicker": "Mon espace",
+    "title": "Mes inscriptions",
+    "lead": "Suivez l'avancement de vos inscriptions.",
+    "empty": "Vous n'avez pas encore d'inscription.",
+    "start": "Commencer une inscription",
+    "status": {
+      "pending_payment": "Paiement en attente",
+      "awaiting_validation": "En cours de validation",
+      "active": "Active",
+      "rejected": "Refusée",
+      "cancelled": "Annulée"
+    },
+    "timeline": [
+      "Inscription",
+      "Paiement",
+      "Validation",
+      "Cours"
+    ],
+    "level": "Niveau",
+    "group": "Groupe",
+    "transferRef": "Référence de virement",
+    "payNow": "Voir les coordonnées de virement",
+    "note": "Message de l'équipe",
+    "demo": "Exemple d'inscription (mode démo)",
+    "new": "Nouvelle inscription"
+  },
+  "sched": {
+    "weekdays": [
+      "Lundi",
+      "Mardi",
+      "Mercredi",
+      "Jeudi",
+      "Vendredi",
+      "Samedi",
+      "Dimanche"
+    ],
+    "weekdaysShort": [
+      "Lun",
+      "Mar",
+      "Mer",
+      "Jeu",
+      "Ven",
+      "Sam",
+      "Dim"
+    ],
+    "attendance": {
+      "present": "Présent",
+      "late": "En retard",
+      "absent": "Absent",
+      "excused": "Excusé"
+    },
+    "sessionStatus": {
+      "scheduled": "Prévue",
+      "live": "En cours",
+      "done": "Terminée",
+      "cancelled": "Annulée"
+    },
+    "week": "Semaine du",
+    "prev": "Semaine précédente",
+    "next": "Semaine suivante",
+    "today": "Aujourd'hui",
+    "noSession": "Aucune séance cette semaine.",
+    "join": "Rejoindre la classe",
+    "joinHost": "Ouvrir la classe (enseignant)",
+    "joinSoon": "Accès 10 min avant",
+    "makeup": "Rattrapage",
+    "cancelled": "Annulée",
+    "timezone": "Horaires affichés",
+    "rate": "Assiduité",
+    "sessions": "séances",
+    "minutes": "min",
+    "closures": "Fermetures de l'académie",
+    "demo": "Données d'exemple (mode démo) : les actions ne sont pas enregistrées."
+  },
+  "adminGroups": {
+    "title": "Groupes",
+    "lead": "Créez les groupes 1/1, binôme et 5 à 10, attribuez un enseignant, des créneaux et des apprenants.",
+    "new": "Nouveau groupe",
+    "name": "Nom du groupe",
+    "program": "Formation",
+    "level": "Niveau",
+    "format": "Format",
+    "teacher": "Enseignant",
+    "noTeacher": "À attribuer",
+    "timezone": "Fuseau horaire du groupe",
+    "video": "Lien de classe virtuelle (Zoom)",
+    "videoHint": "Lien récurrent du groupe ; chaque séance peut avoir le sien.",
+    "open": "Ouvert aux nouvelles inscriptions",
+    "create": "Créer le groupe",
+    "capacity": "Places",
+    "members": "Apprenants",
+    "schedules": "Créneaux",
+    "none": "Aucun groupe pour le moment.",
+    "full": "Complet",
+    "free": "places libres",
+    "detail": {
+      "back": "Tous les groupes",
+      "addMember": "Ajouter un apprenant",
+      "noAssignable": "Aucune inscription compatible en attente de groupe.",
+      "add": "Ajouter",
+      "remove": "Retirer",
+      "addSlot": "Ajouter un créneau",
+      "weekday": "Jour",
+      "time": "Heure",
+      "duration": "Durée (min)",
+      "from": "Du",
+      "to": "Au",
+      "save": "Enregistrer",
+      "delete": "Supprimer",
+      "generate": "Générer les séances",
+      "generateHint": "Crée les séances des 8 prochaines semaines à partir des créneaux, en sautant les fermetures. Les séances déjà créées sont conservées.",
+      "upcoming": "Prochaines séances",
+      "cancel": "Annuler la séance",
+      "reason": "Motif",
+      "settings": "Réglages",
+      "update": "Mettre à jour",
+      "done": "Modification enregistrée",
+      "generated": "séances créées",
+      "error": "Action impossible : vérifiez les champs."
+    },
+    "agenda": {
+      "title": "Agenda de l'académie",
+      "lead": "Toutes les séances de la semaine, tous groupes confondus.",
+      "closureFrom": "Du",
+      "closureTo": "Au",
+      "closureLabel": "Libellé",
+      "addClosure": "Ajouter une fermeture"
+    }
+  },
+  "teacherSpace": {
+    "kicker": "Espace enseignant",
+    "title": "Mes cours",
+    "lead": "Vos séances de la semaine, l'appel et vos groupes.",
+    "groups": "Mes groupes",
+    "rollcall": "Faire l'appel",
+    "rollTitle": "Appel de la séance",
+    "topic": "Sujet de la séance",
+    "note": "Remarque",
+    "notices": "Absences signalées",
+    "save": "Enregistrer l'appel",
+    "saved": "Appel enregistré",
+    "joined": "Connecté à la classe",
+    "allPresent": "Tous présents",
+    "back": "Mes cours",
+    "notTeacher": "Cet espace est réservé aux enseignants."
+  },
+  "learnerSchedule": {
+    "kicker": "Mon espace",
+    "title": "Mon emploi du temps",
+    "lead": "Vos prochaines séances, l'accès à la classe virtuelle et votre assiduité.",
+    "tabs": {
+      "enrolments": "Mes inscriptions",
+      "schedule": "Emploi du temps",
+      "courses": "Mes cours",
+      "dashboard": "Tableau de bord",
+      "exams": "Examens",
+      "certificates": "Attestations",
+      "profile": "Profil"
+    },
+    "notify": "Signaler une absence",
+    "reason": "Motif (visible par l'enseignant)",
+    "send": "Envoyer",
+    "sent": "Absence signalée",
+    "history": "Mes présences",
+    "noGroup": "Vous n'êtes pas encore dans un groupe : l'équipe vous en attribuera un après validation de votre inscription.",
+    "with": "avec"
+  },
+  "teach": {
+    "tabs": {
+      "week": "Ma semaine",
+      "groups": "Mes groupes",
+      "copies": "Copies à corriger"
+    },
+    "summary": {
+      "toGrade": "copies à corriger",
+      "sessions": "séances cette semaine",
+      "groups": "groupes",
+      "learners": "apprenants"
+    },
+    "groupsTitle": "Mes groupes",
+    "groupsLead": "Supports, devoirs, suivi de chaque apprenant et annonces, groupe par groupe.",
+    "open": "Ouvrir l'espace du groupe",
+    "back": "Retour",
+    "groupTabs": {
+      "learners": "Apprenants",
+      "materials": "Supports",
+      "homework": "Devoirs",
+      "news": "Annonces"
+    },
+    "materials": {
+      "title": "Supports de cours",
+      "empty": "Aucun support pour le moment.",
+      "add": "Ajouter un support",
+      "titleLabel": "Titre",
+      "description": "Description (facultatif)",
+      "file": "Fichier",
+      "or": "ou",
+      "link": "Lien (https://…)",
+      "linkKind": "Type de lien",
+      "published": "Visible par les apprenants",
+      "publish": "Rendre visible",
+      "unpublish": "Masquer",
+      "draft": "Masqué",
+      "delete": "Supprimer",
+      "open": "Ouvrir",
+      "kinds": {
+        "pdf": "PDF",
+        "document": "Document",
+        "audio": "Audio",
+        "video": "Vidéo",
+        "image": "Image",
+        "link": "Lien"
+      }
+    },
+    "homework": {
+      "title": "Devoirs",
+      "empty": "Aucun devoir pour le moment.",
+      "add": "Nouveau devoir",
+      "titleLabel": "Intitulé",
+      "instructions": "Consignes",
+      "due": "À rendre le",
+      "dueTime": "Heure limite",
+      "maxScore": "Barème",
+      "allowFiles": "Autoriser l'envoi d'un fichier",
+      "attach": "Support joint",
+      "none": "Aucun",
+      "published": "Publier tout de suite",
+      "submitted": "rendues",
+      "graded": "corrigées",
+      "open": "Corriger",
+      "delete": "Supprimer",
+      "late": "Échéance passée",
+      "closed": "Clos",
+      "dueOn": "À rendre le",
+      "points": "points"
+    },
+    "grading": {
+      "title": "Copies",
+      "noSubmission": "Pas encore rendu",
+      "score": "Note",
+      "feedback": "Appréciation",
+      "save": "Enregistrer la note",
+      "return": "Demander une reprise",
+      "status": {
+        "submitted": "Rendu",
+        "graded": "Corrigé",
+        "returned": "À reprendre",
+        "missing": "Non rendu"
+      },
+      "submittedOn": "Rendu le",
+      "file": "Fichier joint",
+      "text": "Réponse écrite",
+      "all": "Toutes les copies"
+    },
+    "copiesLead": "Les copies rendues qui attendent votre correction, tous groupes confondus.",
+    "noCopies": "Aucune copie en attente. Bravo !",
+    "learners": {
+      "attendance": "Assiduité",
+      "average": "Moyenne",
+      "lastReport": "Dernier bilan",
+      "never": "Aucun bilan",
+      "follow": "Suivi",
+      "lastRecitation": "Dernière récitation",
+      "on20": "/20"
+    },
+    "report": {
+      "title": "Nouveau bilan",
+      "history": "Bilans",
+      "skillsTitle": "Compétences (de 1 à 5)",
+      "strengths": "Points forts",
+      "to_improve": "À travailler",
+      "next_goals": "Prochains objectifs",
+      "advice": "Orientation",
+      "adviceOpts": {
+        "continue": "Poursuivre au niveau actuel",
+        "advance": "Prêt pour le niveau suivant",
+        "consolidate": "Consolider avant d'avancer"
+      },
+      "shared": "Visible par l'apprenant (et ses parents)",
+      "private": "Note interne",
+      "save": "Enregistrer le bilan",
+      "empty": "Aucun bilan pour le moment.",
+      "by": "par"
+    },
+    "skills": {
+      "reading": "Lecture",
+      "writing": "Écriture",
+      "comprehension": "Compréhension",
+      "oral": "Expression orale",
+      "grammar": "Grammaire",
+      "tajwid": "Tajwid",
+      "makharij": "Articulation (makhārij)",
+      "fluency": "Fluidité",
+      "memorization": "Mémorisation",
+      "knowledge": "Connaissances",
+      "understanding": "Compréhension",
+      "expression": "Expression",
+      "involvement": "Implication"
+    },
+    "recitation": {
+      "title": "Suivi de récitation",
+      "surah": "Sourate",
+      "from": "Du verset",
+      "to": "au verset",
+      "kind": "Type",
+      "kinds": {
+        "memorization": "Mémorisation",
+        "revision": "Révision",
+        "reading": "Lecture"
+      },
+      "grade": "Appréciation",
+      "grades": {
+        "excellent": "Excellent",
+        "good": "Bien",
+        "review": "À revoir"
+      },
+      "note": "Remarque",
+      "add": "Ajouter",
+      "empty": "Aucune récitation enregistrée.",
+      "verses": "versets",
+      "memorized": "versets mémorisés",
+      "delete": "Supprimer"
+    },
+    "news": {
+      "title": "Annonces du groupe",
+      "placeholder": "Message pour tout le groupe…",
+      "pinned": "Épingler en haut",
+      "post": "Publier l'annonce",
+      "pin": "Épingler",
+      "unpin": "Détacher",
+      "delete": "Supprimer",
+      "empty": "Aucune annonce.",
+      "pinnedBadge": "Épinglée"
+    },
+    "flash": {
+      "ok": "Enregistré.",
+      "sent": "Votre copie a bien été envoyée.",
+      "errors": {
+        "title": "Le titre est trop court.",
+        "file": "Le fichier est manquant ou n'a pas été accepté.",
+        "save": "L'enregistrement a échoué. Réessayez.",
+        "fields": "Vérifiez les champs du formulaire.",
+        "score": "La note doit être comprise entre 0 et le barème.",
+        "range": "Les versets ne correspondent pas à la sourate choisie.",
+        "empty": "Écrivez une réponse ou joignez un fichier.",
+        "closed": "Ce devoir n'accepte plus de copie (clos ou déjà corrigé).",
+        "auth": "Connectez-vous pour continuer.",
+        "noQuestion": "Ajoutez au moins une question avant de publier.",
+        "options": "Une question à choix demande au moins deux propositions.",
+        "correct": "Cochez la bonne réponse (une seule pour un choix unique)."
+      }
+    },
+    "upload": {
+      "choose": "Choisir un fichier",
+      "uploading": "Envoi en cours…",
+      "uploaded": "Envoyé",
+      "demo": "Mode démo : non envoyé",
+      "remove": "Retirer le fichier",
+      "errors": {
+        "auth": "Vous n'avez pas accès à ce groupe.",
+        "type": "Format non accepté (PDF, Word, audio, vidéo, image).",
+        "size": "Fichier trop volumineux.",
+        "closed": "Ce devoir est clos.",
+        "server": "L'envoi a échoué. Réessayez."
+      }
+    },
+    "learner": {
+      "title": "Mes cours",
+      "lead": "Annonces, supports, devoirs et suivi de chacun de vos cours.",
+      "open": "Entrer dans le cours",
+      "tabs": {
+        "news": "Annonces",
+        "materials": "Supports",
+        "homework": "Devoirs",
+        "progress": "Mon suivi"
+      },
+      "toDo": "devoirs à rendre",
+      "newMaterials": "supports",
+      "yourAnswer": "Votre réponse",
+      "send": "Rendre ma copie",
+      "resend": "Mettre à jour ma copie",
+      "locked": "Votre copie a été corrigée.",
+      "feedback": "Appréciation",
+      "returned": "Votre enseignant vous demande de reprendre cette copie.",
+      "grades": "Mes notes",
+      "teacher": "Enseignant",
+      "yourFile": "Votre fichier"
+    }
+  },
+  "exams": {
+    "title": "Examens",
+    "lead": "Quiz et examens de passage de niveau de vos cours.",
+    "kind": {
+      "quiz": "Quiz",
+      "level": "Examen de niveau"
+    },
+    "window": {
+      "upcoming": "À venir",
+      "open": "Ouvert",
+      "closed": "Clos"
+    },
+    "opens": "Ouvre le",
+    "closes": "Ferme le",
+    "duration": "Durée",
+    "minutes": "min",
+    "passMark": "Seuil de réussite",
+    "attempts": "Tentatives",
+    "attemptsLeft": "tentative(s) restante(s)",
+    "questions": "questions",
+    "points": "points",
+    "start": "Commencer",
+    "resume": "Reprendre",
+    "seeResult": "Voir le résultat",
+    "none": "Aucun examen pour le moment.",
+    "back": "Mes examens",
+    "rules": {
+      "title": "Avant de commencer",
+      "timer": "Le chronomètre démarre dès que vous cliquez sur « Commencer » et continue même si vous quittez la page.",
+      "autosave": "Vos réponses sont enregistrées automatiquement.",
+      "end": "À la fin du temps, votre copie est remise automatiquement avec les réponses enregistrées.",
+      "certificate": "En cas de réussite, votre attestation est délivrée automatiquement."
+    },
+    "runner": {
+      "remaining": "Temps restant",
+      "saved": "Enregistré",
+      "saving": "Enregistrement…",
+      "unsaved": "Non enregistré",
+      "submit": "Remettre ma copie",
+      "confirm": "Remettre votre copie ? Vous ne pourrez plus la modifier.",
+      "answered": "répondues",
+      "single": "Une seule réponse",
+      "multiple": "Plusieurs réponses possibles",
+      "text": "Réponse rédigée",
+      "textPlaceholder": "Votre réponse…",
+      "timeUp": "Temps écoulé : votre copie est remise.",
+      "question": "Question",
+      "demoResult": "Mode démo : résultat calculé, rien n'est enregistré."
+    },
+    "result": {
+      "title": "Résultat",
+      "passed": "Réussi",
+      "failed": "Non réussi",
+      "pending": "En attente de correction",
+      "pendingLead": "Les réponses rédigées sont corrigées par votre enseignant. Le résultat apparaîtra ici.",
+      "score": "Note",
+      "correction": "Correction",
+      "yourAnswer": "Votre réponse",
+      "correctAnswer": "Bonne réponse",
+      "noAnswer": "Sans réponse",
+      "certIssued": "Votre attestation a été délivrée.",
+      "seeCert": "Voir mes attestations",
+      "feedback": "Appréciation",
+      "hidden": "La correction détaillée n'est pas communiquée pour cet examen.",
+      "attempt": "Tentative"
+    },
+    "errors": {
+      "closed": "Cet examen n'est pas ouvert.",
+      "attempts": "Vous avez utilisé toutes vos tentatives.",
+      "generic": "Action impossible. Réessayez.",
+      "empty": "Cet examen ne contient pas encore de questions.",
+      "fields": "Vérifiez les champs du formulaire.",
+      "options": "Une question à choix demande au moins deux propositions.",
+      "correct": "Cochez la bonne réponse (une seule pour un choix unique)."
+    },
+    "teacher": {
+      "tab": "Examens",
+      "create": "Nouvel examen",
+      "titleLabel": "Intitulé",
+      "description": "Consignes (facultatif)",
+      "kindLabel": "Type",
+      "opensDay": "Ouverture",
+      "closesDay": "Fermeture",
+      "time": "Heure",
+      "duration": "Durée (min)",
+      "passMark": "Seuil (%)",
+      "maxAttempts": "Tentatives",
+      "showCorrection": "Montrer la correction une fois noté",
+      "publish": "Publier",
+      "unpublish": "Retirer",
+      "published": "Publié",
+      "draft": "Brouillon",
+      "builder": "Questions",
+      "addQuestion": "Ajouter la question",
+      "type": {
+        "single": "Choix unique",
+        "multiple": "Choix multiples",
+        "text": "Réponse rédigée"
+      },
+      "prompt": "Énoncé",
+      "options": "Propositions",
+      "correctHint": "Cochez la ou les bonnes réponses (laissez vides les propositions inutiles).",
+      "pointsLabel": "Points",
+      "explanation": "Explication (montrée après correction)",
+      "delete": "Supprimer",
+      "results": "Résultats",
+      "noAttempt": "Aucune copie pour le moment.",
+      "grade": "Corriger",
+      "view": "Voir",
+      "average": "Moyenne",
+      "passRate": "Réussite",
+      "toGrade": "à corriger",
+      "saveGrades": "Valider la correction",
+      "empty": "Aucune question. Ajoutez la première ci-dessous.",
+      "tooFew": "Ajoutez au moins une question avant de publier.",
+      "manage": "Gérer",
+      "attemptsCount": "copies",
+      "back": "Examens du groupe",
+      "learner": "Apprenant"
+    }
+  },
+  "certs": {
+    "title": "Mes attestations",
+    "lead": "Vos attestations numérotées, téléchargeables en PDF et vérifiables en ligne.",
+    "kind": {
+      "level": "Attestation de réussite de niveau",
+      "course": "Attestation de fin de formation",
+      "participation": "Attestation de participation"
+    },
+    "mention": {
+      "excellent": "Excellent",
+      "very_good": "Très bien",
+      "good": "Bien",
+      "fairly_good": "Assez bien",
+      "pass": "Passable"
+    },
+    "mentionLabel": "Mention",
+    "level": "Niveau",
+    "serial": "N°",
+    "issued": "Délivrée le",
+    "download": "Télécharger le PDF",
+    "verifyLink": "Lien de vérification",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "none": "Aucune attestation pour le moment. Elle est délivrée automatiquement lorsque vous réussissez un examen de niveau.",
+    "revoked": "Révoquée",
+    "issueTitle": "Délivrer une attestation",
+    "issueLead": "Fin de formation ou participation, délivrée au nom de l'apprenant.",
+    "issue": "Délivrer",
+    "note": "Précision (facultatif)",
+    "pdf": {
+      "heading": "Attestation",
+      "certify": "L'Académie Al-Bayan atteste que",
+      "completed": {
+        "level": "a validé avec succès le niveau",
+        "course": "a suivi avec assiduité la formation",
+        "participation": "a participé à la formation"
+      },
+      "withMention": "avec la mention",
+      "on": "Fait le",
+      "director": "La direction pédagogique",
+      "verify": "Vérifier l'authenticité",
+      "code": "Code",
+      "sub": {
+        "level": "de réussite de niveau",
+        "course": "de fin de formation",
+        "participation": "de participation"
+      }
+    },
+    "verify": {
+      "title": "Vérifier une attestation",
+      "lead": "Saisissez le code imprimé au bas de l'attestation ou scannez son QR code.",
+      "placeholder": "Code à 10 caractères",
+      "submit": "Vérifier",
+      "valid": "Attestation authentique",
+      "invalid": "Aucune attestation ne correspond à ce code.",
+      "revoked": "Cette attestation a été révoquée.",
+      "holder": "Titulaire",
+      "sample": "Exemple (mode démo)",
+      "tooMany": "Trop de vérifications : réessayez dans quelques minutes"
+    }
+  },
+  "dash": {
+    "title": "Tableau de bord",
+    "greeting": "Bonjour",
+    "lead": "Votre semaine, vos devoirs et votre progression en un coup d'œil.",
+    "next": "Prochain cours",
+    "noNext": "Aucun cours prévu prochainement.",
+    "todo": "À faire",
+    "noTodo": "Rien à rendre pour le moment.",
+    "homework": "Devoir",
+    "exam": "Examen",
+    "due": "Échéance",
+    "grades": "Dernières notes",
+    "noGrades": "Pas encore de note.",
+    "progress": "Ma progression",
+    "news": "Dernières annonces",
+    "seeAll": "Tout voir",
+    "certificates": "attestations"
+  },
+  "profile": {
+    "title": "Mon profil",
+    "lead": "Vos informations et vos préférences.",
+    "name": "Nom complet",
+    "phone": "Téléphone",
+    "language": "Langue de l'interface et des e-mails",
+    "timezone": "Fuseau horaire (horaires des cours)",
+    "email": "Adresse e-mail",
+    "save": "Enregistrer",
+    "saved": "Profil mis à jour.",
+    "security": "Mot de passe",
+    "password": "Changez votre mot de passe à tout moment ; en cas d'oubli, utilisez « Mot de passe oublié ? » sur la page de connexion.",
+    "error": "Vérifiez les informations saisies.",
+    "changePassword": "Changer mon mot de passe",
+    "gdpr": {
+      "title": "Mes données",
+      "lead": "Téléchargez une copie de toutes vos données personnelles, ou demandez la suppression de votre compte.",
+      "export": "Télécharger mes données",
+      "exportHint": "Fichier JSON : compte, inscriptions, cours, notes, paiements, messages.",
+      "deleteLead": "La suppression efface votre identité et vos échanges. Les pièces comptables sont conservées 10 ans sans lien avec votre nom ; vos attestations restent vérifiables.",
+      "reason": "Motif (facultatif)",
+      "delete": "Demander la suppression",
+      "confirm": "Confirmez-vous la demande de suppression de votre compte ? L'administration la traitera sous 30 jours.",
+      "pending": "Votre demande de suppression est en cours de traitement.",
+      "cancel": "Annuler la demande",
+      "requested": "Demande envoyée : l'administration la traitera sous 30 jours.",
+      "cancelled": "Demande de suppression annulée.",
+      "policy": "Politique de confidentialité"
+    }
+  },
+  "comm": {
+    "bell": "Notifications",
+    "inbox": "Messages",
+    "kinds": {
+      "message": {
+        "title": "Nouveau message de {from}",
+        "body": "{excerpt}"
+      },
+      "homework_new": {
+        "title": "Nouveau devoir : {title}",
+        "body": "{group} · à rendre le {due}"
+      },
+      "homework_graded": {
+        "title": "Devoir corrigé : {title}",
+        "body": "Votre note : {score}/{max}"
+      },
+      "homework_returned": {
+        "title": "Devoir à reprendre : {title}",
+        "body": "Votre enseignant vous demande de reprendre votre copie."
+      },
+      "homework_due": {
+        "title": "Rappel : {title}",
+        "body": "À rendre avant le {due}."
+      },
+      "material_new": {
+        "title": "Nouveau support : {title}",
+        "body": "{group}"
+      },
+      "exam_published": {
+        "title": "Examen ouvert : {title}",
+        "body": "{group} · jusqu'au {closes}"
+      },
+      "exam_closing": {
+        "title": "L'examen « {title} » ferme bientôt",
+        "body": "Dernier délai : {closes}."
+      },
+      "exam_graded": {
+        "title": "Résultat disponible : {title}",
+        "body": "Votre note : {score}/{max}"
+      },
+      "certificate": {
+        "title": "Nouvelle attestation",
+        "body": "Votre attestation n° {serial} est disponible en PDF."
+      },
+      "announcement": {
+        "title": "Annonce · {group}",
+        "body": "{excerpt}"
+      },
+      "session_cancelled": {
+        "title": "Séance annulée · {group}",
+        "body": "La séance du {date} est annulée. {reason}"
+      },
+      "session_day": {
+        "title": "Cours demain · {group}",
+        "body": "Rendez-vous le {date}."
+      },
+      "session_hour": {
+        "title": "Votre cours commence bientôt · {group}",
+        "body": "Début à {time}. Le lien s'active 10 minutes avant."
+      },
+      "enrolment_active": {
+        "title": "Inscription validée",
+        "body": "L'inscription de {learner} est confirmée. Bienvenue à l'Académie Al-Bayan !"
+      },
+      "enrolment_rejected": {
+        "title": "Inscription non retenue",
+        "body": "L'inscription de {learner} n'a pas pu être validée. {note}"
+      },
+      "communique": {
+        "title": "{subject}",
+        "body": "{excerpt}"
+      },
+      "minbar_reminder": {
+        "title": "Al-Minbar demain : {title}",
+        "body": "La conférence commence le {date}."
+      },
+      "account_request": {
+        "title": "Demande de suppression de compte",
+        "body": "{name} demande la suppression de son compte."
+      }
+    },
+    "center": {
+      "title": "Notifications",
+      "lead": "Tout ce qui s'est passé dans vos cours, vos messages et la vie de l'académie.",
+      "markAll": "Tout marquer comme lu",
+      "empty": "Aucune notification pour le moment.",
+      "unread": "non lues",
+      "today": "Aujourd'hui",
+      "yesterday": "Hier",
+      "earlier": "Plus tôt",
+      "open": "Ouvrir",
+      "seeAll": "Voir toutes les notifications",
+      "count": "{n} nouveaux messages"
+    },
+    "prefs": {
+      "title": "Ce que vous recevez",
+      "lead": "Les notifications restent toujours visibles ici. Choisissez ce qui vous est aussi envoyé par e-mail et sur votre téléphone.",
+      "messages": "Messages reçus",
+      "courses": "Vie des cours (devoirs, notes, examens, annonces, annulations)",
+      "reminders": "Rappels (séance la veille, échéances, conférences)",
+      "news": "Communiqués de l'académie",
+      "account": "Les e-mails liés à votre compte et à vos inscriptions sont toujours envoyés.",
+      "save": "Enregistrer",
+      "saved": "Préférences enregistrées."
+    },
+    "msg": {
+      "title": "Messagerie",
+      "lead": "Échangez avec vos enseignants et l'administration de l'académie.",
+      "new": "Nouveau message",
+      "to": "Destinataire",
+      "toAdmin": "L'administration de l'académie",
+      "toGroup": "Tout le groupe",
+      "subject": "Objet",
+      "body": "Votre message",
+      "send": "Envoyer",
+      "reply": "Répondre",
+      "placeholder": "Écrire un message…",
+      "empty": "Aucune conversation pour le moment.",
+      "choose": "Choisissez une conversation.",
+      "you": "Vous",
+      "kinds": {
+        "direct": "Conversation",
+        "group": "Groupe",
+        "support": "Administration"
+      },
+      "members": "Participants",
+      "noContacts": "Vous pourrez écrire à vos enseignants dès que vous serez inscrit dans un groupe.",
+      "rules": "Les messages sont visibles uniquement par les participants. Restez courtois : l'équipe peut intervenir en cas d'abus.",
+      "errors": {
+        "empty": "Le message est vide.",
+        "notAllowed": "Vous ne pouvez pas écrire à cette personne.",
+        "generic": "L'envoi a échoué. Réessayez."
+      },
+      "sent": "Message envoyé.",
+      "writeTeacher": "Écrire à l'enseignant",
+      "writeLearner": "Envoyer un message",
+      "writeGroup": "Écrire au groupe",
+      "back": "Conversations",
+      "live": "Mises à jour en direct"
+    },
+    "admin": {
+      "tab": "Communication",
+      "communiques": "Communiqués",
+      "board": "Tableau d'affichage",
+      "outbox": "Envois d'e-mails",
+      "compose": "Nouveau communiqué",
+      "audience": "Destinataires",
+      "audiences": {
+        "all": "Tout le monde",
+        "learners": "Apprenants",
+        "teachers": "Enseignants",
+        "parents": "Parents",
+        "group": "Un groupe"
+      },
+      "group": "Groupe",
+      "subjectFr": "Objet (français)",
+      "subjectAr": "Objet (arabe, facultatif)",
+      "subjectEn": "Objet (anglais, facultatif)",
+      "bodyFr": "Message (français)",
+      "bodyAr": "Message (arabe, facultatif)",
+      "bodyEn": "Message (anglais, facultatif)",
+      "sendEmail": "Envoyer aussi par e-mail (selon les préférences de chacun)",
+      "send": "Envoyer le communiqué",
+      "confirm": "Envoyer ce communiqué maintenant ? Il ne pourra pas être modifié.",
+      "sentTo": "envoyé à {n} personnes",
+      "draft": "Brouillon",
+      "none": "Aucun communiqué envoyé.",
+      "boardLead": "Messages courts affichés sur la page d'accueil et dans les actualités.",
+      "boardText": "Texte",
+      "starts": "Début",
+      "ends": "Fin (facultatif)",
+      "addNotice": "Ajouter au tableau",
+      "active": "En cours",
+      "scheduled": "Programmé",
+      "expired": "Terminé",
+      "delete": "Supprimer",
+      "pending": "En attente",
+      "sentLabel": "Envoyés (7 j)",
+      "failed": "En échec",
+      "retry": "Relancer les envois en échec",
+      "lastErrors": "Derniers échecs",
+      "provider": "Fournisseur d'e-mails",
+      "notConfigured": "Aucun fournisseur configuré : les e-mails sont conservés dans la file sans être envoyés (variables RESEND_API_KEY et EMAIL_FROM).",
+      "configured": "Envoi actif via Resend.",
+      "cron": "Les rappels et la file d'envoi sont traités toutes les 15 minutes par la tâche planifiée /api/cron/dispatch.",
+      "runNow": "Traiter maintenant"
+    },
+    "email": {
+      "greeting": "Bonjour,",
+      "open": "Ouvrir sur la plateforme",
+      "footer": "Vous recevez cet e-mail car vous êtes inscrit à l'Académie Al-Bayan.",
+      "prefs": "Gérer mes préférences de notification",
+      "signature": "L'équipe de l'Académie Al-Bayan"
+    }
+  },
+  "adm": {
+    "nav": {
+      "stats": "Statistiques",
+      "accounts": "Comptes",
+      "content": "Contenus"
+    },
+    "stats": {
+      "title": "Statistiques",
+      "lead": "Vue d'ensemble de l'activité de l'académie.",
+      "period": "Période",
+      "months": "{n} mois",
+      "export": "Exporter (CSV)",
+      "exports": {
+        "enrolments": "Inscriptions",
+        "payments": "Paiements",
+        "attendance": "Présences",
+        "accounts": "Comptes"
+      },
+      "kpi": {
+        "learners": "Apprenants actifs",
+        "teachers": "Enseignants",
+        "groups": "Groupes",
+        "revenue": "Encaissé sur la période",
+        "pending": "en attente",
+        "attendance": "Assiduité (90 jours)",
+        "passRate": "Réussite aux examens",
+        "certificates": "Attestations délivrées",
+        "homework": "Devoirs rendus (90 jours)",
+        "minbar": "Inscriptions Al-Minbar",
+        "sessions": "Séances tenues (30 jours)",
+        "cancelled": "annulées"
+      },
+      "charts": {
+        "enrolments": "Inscriptions par mois",
+        "revenue": "Encaissements par mois",
+        "attendance": "Assiduité par mois",
+        "status": "Inscriptions par statut",
+        "format": "Inscriptions actives par format",
+        "discipline": "Inscriptions actives par discipline",
+        "fill": "Remplissage des groupes",
+        "minbar": "Dernières conférences Al-Minbar",
+        "teachers": "Activité des enseignants",
+        "method": "Encaissements par moyen de paiement"
+      },
+      "cols": {
+        "conference": "Conférence",
+        "registrations": "Inscrits",
+        "responses": "Questionnaires",
+        "teacher": "Enseignant",
+        "groups": "Groupes",
+        "learners": "Apprenants",
+        "sessions": "Séances (30 j)"
+      },
+      "places": "places occupées",
+      "none": "Pas encore de données.",
+      "methods": {
+        "stripe": "Carte (Stripe)",
+        "bank_transfer": "Virement"
+      }
+    },
+    "accounts": {
+      "title": "Comptes",
+      "lead": "Apprenants, parents, enseignants et administrateurs : rôles, liaisons et accès.",
+      "search": "Rechercher un nom ou un e-mail",
+      "allRoles": "Tous les rôles",
+      "filter": "Filtrer",
+      "roles": {
+        "learner": "Apprenant",
+        "parent": "Parent",
+        "teacher": "Enseignant",
+        "admin": "Administrateur"
+      },
+      "cols": {
+        "name": "Compte",
+        "role": "Rôle",
+        "activity": "Activité",
+        "created": "Créé le"
+      },
+      "lastSeen": "Dernière connexion",
+      "never": "Jamais connecté",
+      "suspended": "Suspendu",
+      "suspend": "Suspendre",
+      "reactivate": "Réactiver",
+      "apply": "Appliquer",
+      "teacherCard": "Fiche enseignant",
+      "noCard": "Aucune fiche",
+      "link": "Relier",
+      "children": "Enfants",
+      "addChild": "E-mail de l'enfant à relier",
+      "manage": "Gérer",
+      "invite": "Inviter une personne",
+      "inviteLead": "Un e-mail d'invitation est envoyé ; le rôle choisi est appliqué à la création du compte.",
+      "email": "Adresse e-mail",
+      "name": "Nom complet",
+      "send": "Envoyer l'invitation",
+      "groups": "groupes",
+      "enrolments": "inscriptions",
+      "journal": "Journal d'administration",
+      "journalLead": "Dernières actions sensibles : rôles, liaisons, comptes, contenus.",
+      "actions": {
+        "role_change": "Changement de rôle",
+        "link_teacher": "Fiche enseignant reliée",
+        "link_parent": "Enfant relié",
+        "unlink_parent": "Enfant détaché",
+        "content_save": "Contenu enregistré",
+        "content_delete": "Contenu supprimé",
+        "suspend": "Compte suspendu",
+        "reactivate": "Compte réactivé",
+        "invite": "Invitation envoyée",
+        "anonymize": "Compte anonymisé",
+        "purge_sample": "Contenu d'exemple supprimé"
+      },
+      "errors": {
+        "self": "Vous ne pouvez pas retirer vos propres droits d'administrateur.",
+        "last": "Il doit rester au moins un administrateur.",
+        "notFound": "Aucun compte avec cette adresse.",
+        "generic": "Action impossible.",
+        "service": "La clé de service Supabase (SUPABASE_SERVICE_ROLE_KEY) est nécessaire pour cette action.",
+        "adminTarget": "Retirez d'abord le rôle administrateur de ce compte.",
+        "authDelete": "Profil anonymisé, mais la suppression du compte de connexion a échoué : réessayez."
+      },
+      "done": "Modification enregistrée.",
+      "invited": "Invitation envoyée.",
+      "count": "{n} comptes",
+      "anonymized": "Compte supprimé et anonymisé.",
+      "erase": "Effacement (RGPD)",
+      "eraseLead": "anonymise le profil et ses échanges, conserve les pièces comptables, supprime la connexion.",
+      "eraseConfirm": "Supprimer et anonymiser ce compte ? Cette action est définitive.",
+      "eraseBtn": "Supprimer le compte",
+      "requests": "Demandes de suppression",
+      "requestsLead": "À traiter sous 30 jours (RGPD)."
+    },
+    "content": {
+      "title": "Contenus",
+      "lead": "Tout ce qui apparaît sur le site public : enseignants, formations, actualités, Al-Minbar et bibliothèque.",
+      "entities": {
+        "teachers": "Enseignants",
+        "programs": "Formations",
+        "news": "Actualités",
+        "speakers": "Conférenciers",
+        "conferences": "Conférences",
+        "questions": "Questionnaires",
+        "library": "Bibliothèque"
+      },
+      "new": "Ajouter",
+      "edit": "Modifier",
+      "save": "Enregistrer",
+      "saved": "Enregistré. Le site public est à jour.",
+      "delete": "Supprimer",
+      "confirmDelete": "Supprimer définitivement cet élément ?",
+      "published": "Publié",
+      "hidden": "Masqué",
+      "search": "Rechercher",
+      "back": "Retour à la liste",
+      "view": "Voir sur le site",
+      "empty": "Aucun élément.",
+      "count": "{n} éléments",
+      "filterAll": "Toutes les conférences",
+      "teachersRel": "Enseignants de la formation",
+      "current": "Fichier actuel",
+      "removeFile": "Retirer le fichier",
+      "sample": "Contenu d'exemple : en mode démo, les modifications ne sont pas enregistrées.",
+      "errors": {
+        "required": "Champ obligatoire manquant : {field}.",
+        "slug": "L'identifiant d'URL ne peut contenir que des lettres minuscules, des chiffres et des tirets.",
+        "duplicate": "Cet identifiant d'URL est déjà utilisé.",
+        "generic": "Enregistrement impossible.",
+        "file": "Le fichier n'a pas été trouvé dans le stockage."
+      }
+    },
+    "fields": {
+      "name": "Nom",
+      "name_ar": "Nom en arabe",
+      "slug": "Identifiant d'URL",
+      "honorific": "Titre (Oustaz, Cheikh…)",
+      "monogram": "Lettre de l'arche",
+      "photo_path": "Photo",
+      "bio": "Présentation",
+      "subjects": "Matières enseignées",
+      "specialties": "Disciplines",
+      "teaching_languages": "Langues d'enseignement",
+      "levels": "Niveaux",
+      "formats": "Formats",
+      "sort_order": "Ordre d'affichage",
+      "is_published": "Publié sur le site",
+      "title": "Titre",
+      "discipline_id": "Discipline",
+      "summary": "Résumé",
+      "objectives": "Objectifs",
+      "rhythm": "Rythme",
+      "category": "Catégorie",
+      "published_at": "Date de publication",
+      "excerpt": "Chapeau",
+      "body": "Texte",
+      "cover_path": "Image de couverture",
+      "is_pinned": "Épinglé en tête",
+      "teacher_id": "Fiche enseignant liée",
+      "topics": "Thèmes",
+      "speaker_id": "Conférencier",
+      "theme": "Thème",
+      "starts_at": "Date et heure",
+      "duration_min": "Durée (min)",
+      "stream_url": "Lien de diffusion",
+      "replay_url": "Lien du replay",
+      "conference_id": "Conférence",
+      "position": "Position",
+      "kind": "Type",
+      "prompt": "Question",
+      "options": "Propositions",
+      "correct_index": "Bonne réponse (n°)",
+      "level_rank": "Niveau",
+      "language": "Langue",
+      "access": "Accès",
+      "author": "Auteur",
+      "description": "Description",
+      "pages": "Pages",
+      "file_path": "Fichier",
+      "external_url": "Lien externe"
+    },
+    "help": {
+      "body": "Séparez les paragraphes par une ligne vide.",
+      "list": "Une ligne par élément ; la ligne n de chaque langue se correspond.",
+      "options": "Questions à choix : une proposition par ligne.",
+      "correct_index": "Numéro de la bonne proposition, à partir de 1 (facultatif).",
+      "datetime": "Heure de Paris."
+    },
+    "values": {
+      "announcement": "Annonce",
+      "communique": "Communiqué",
+      "pedagogy": "Pédagogie",
+      "minbar": "Al-Minbar",
+      "language": "Langue",
+      "quran": "Coran",
+      "sciences": "Sciences",
+      "society": "Société",
+      "rating": "Note",
+      "choice": "Choix",
+      "text": "Texte libre",
+      "book": "Livre",
+      "pdf": "PDF",
+      "course_material": "Support de cours",
+      "audio": "Audio",
+      "video": "Vidéo",
+      "public": "Public",
+      "members": "Membres",
+      "fr": "Français",
+      "ar": "Arabe",
+      "en": "Anglais"
+    },
+    "langs": {
+      "fr": "Français",
+      "ar": "العربية",
+      "en": "English"
+    },
+    "system": {
+      "title": "Système et mise en ligne",
+      "lead": "Liste de contrôle de la configuration, tâches planifiées, journal des erreurs et contenu d'exemple. Aucune valeur secrète n'est affichée.",
+      "readiness": "Configuration prête",
+      "cronLast": "Tâche planifiée",
+      "never": "Jamais",
+      "cronOk": "{sent} e-mail(s), {rem} rappel(s)",
+      "cronFail": "Dernière exécution en échec : voir le journal",
+      "cronNever": "Pas encore exécutée",
+      "webhookLast": "Dernier événement Stripe",
+      "live": "mode réel",
+      "test": "mode test",
+      "webhookNever": "Aucun événement reçu",
+      "outbox": "E-mails en attente",
+      "outboxSub": "{n} en échec définitif",
+      "groups": {
+        "core": "Socle",
+        "payments": "Paiements",
+        "comm": "Communication",
+        "content": "Contenus et mentions"
+      },
+      "states": {
+        "ok": "Prêt",
+        "warn": "À vérifier",
+        "missing": "Manquant"
+      },
+      "checks": {
+        "siteUrl": {
+          "label": "Adresse du site",
+          "ok": "Adresse publique en HTTPS.",
+          "todo": "Indiquez l'adresse définitive en https (ex. https://academie-albayan.com)."
+        },
+        "supabase": {
+          "label": "Base de données Supabase",
+          "ok": "Connectée.",
+          "todo": "Renseignez l'URL et la clé publique du projet Supabase."
+        },
+        "serviceKey": {
+          "label": "Clé de service Supabase",
+          "ok": "Présente (côté serveur uniquement).",
+          "todo": "Nécessaire pour les e-mails, webhooks, invitations et la limitation de débit."
+        },
+        "cron": {
+          "label": "Tâche planifiée",
+          "ok": "S'exécute régulièrement.",
+          "todo": "Définissez CRON_SECRET et vérifiez la tâche Vercel toutes les 15 min (dernière exécution trop ancienne ou absente)."
+        },
+        "stripe": {
+          "label": "Stripe",
+          "ok": "Clé du mode réel.",
+          "todo": "Clé absente ou de test : passez à la clé « sk_live_ » pour encaisser réellement."
+        },
+        "webhook": {
+          "label": "Webhook Stripe",
+          "ok": "Secret configuré, événements reçus.",
+          "todo": "Créez le point de terminaison /api/stripe/webhook dans Stripe et copiez son secret."
+        },
+        "bank": {
+          "label": "Coordonnées bancaires",
+          "ok": "IBAN et BIC affichés pour les virements.",
+          "todo": "Renseignez l'IBAN et le BIC pour proposer le virement."
+        },
+        "email": {
+          "label": "E-mails (Resend)",
+          "ok": "Envoi actif.",
+          "todo": "Créez un compte Resend, vérifiez le domaine (DNS) et renseignez la clé et l'expéditeur."
+        },
+        "contact": {
+          "label": "Coordonnées publiques",
+          "ok": "Affichées sur la page Contact.",
+          "todo": "Indiquez l'e-mail, le téléphone et l'adresse publics."
+        },
+        "zoom": {
+          "label": "Zoom (création automatique)",
+          "ok": "API configurée.",
+          "todo": "Facultatif : sans API, collez les liens Zoom dans chaque groupe."
+        },
+        "legal": {
+          "label": "Mentions légales",
+          "ok": "Informations de l'éditeur complètes.",
+          "todo": "Renseignez l'éditeur, l'adresse et le directeur de publication (pages légales)."
+        },
+        "sample": {
+          "label": "Contenu d'exemple",
+          "ok": "Aucun contenu d'exemple publié.",
+          "todo": "Remplacez puis supprimez le contenu d'exemple avant l'ouverture."
+        },
+        "push": {
+          "label": "Notifications sur téléphone",
+          "ok": "Clés configurées, envoi immédiat par webhook.",
+          "todo": "Générez les clés VAPID (npx web-push generate-vapid-keys) et créez le webhook Supabase vers /api/push/hook."
+        }
+      },
+      "sample": "Contenu d'exemple",
+      "sampleLead": "Fiches créées pour la démonstration. Les formations déjà choisies par des inscrits sont dépubliées au lieu d'être supprimées.",
+      "sampleKinds": {
+        "teachers": "Enseignants",
+        "programs": "Formations",
+        "news": "Actualités",
+        "notices": "Tableau d'affichage",
+        "speakers": "Conférenciers",
+        "conferences": "Conférences",
+        "library": "Bibliothèque",
+        "placement_questions": "Questions du test"
+      },
+      "includePlacement": "Supprimer aussi les questions d'exemple du test de positionnement (le test ne fonctionnera plus tant que vous n'en aurez pas saisi d'autres).",
+      "purge": "Supprimer le contenu d'exemple ({n})",
+      "purgeConfirm": "Supprimer définitivement le contenu d'exemple ?",
+      "purged": "Contenu d'exemple supprimé.",
+      "errors": "Journal des erreurs",
+      "errorsLead": "{n} erreur(s) ces dernières 24 h. Conservé 90 jours.",
+      "clear": "Vider",
+      "clearConfirm": "Vider le journal des erreurs ?",
+      "cleared": "Journal vidé.",
+      "noErrors": "Aucune erreur enregistrée.",
+      "sources": {
+        "server": "Serveur",
+        "client": "Navigateur",
+        "cron": "Tâche planifiée",
+        "webhook": "Stripe"
+      },
+      "health": "Sonde de disponibilité :",
+      "error": "Action impossible."
+    }
+  },
+  "app": {
+    "manifest": {
+      "shortName": "Al-Bayan",
+      "schedule": "Emploi du temps",
+      "courses": "Mes cours",
+      "messages": "Messages",
+      "minbar": "Al-Minbar"
+    },
+    "update": {
+      "update": "Une nouvelle version de l'application est disponible.",
+      "reload": "Mettre à jour",
+      "close": "Fermer"
+    },
+    "tabs": {
+      "space": "Accueil",
+      "courses": "Cours",
+      "schedule": "Agenda",
+      "messages": "Messages",
+      "alerts": "Alertes",
+      "week": "Semaine",
+      "groups": "Groupes",
+      "copies": "Copies",
+      "nav": "Navigation de l'application"
+    },
+    "offline": {
+      "title": "Vous êtes hors ligne",
+      "lead": "La connexion est momentanément interrompue. Les pages déjà consultées restent disponibles, dont votre emploi du temps.",
+      "retry": "Réessayer",
+      "schedule": "Mon emploi du temps",
+      "hint": "Dès que le réseau revient, l'application se met à jour d'elle-même."
+    },
+    "install": {
+      "title": "Installer l'application",
+      "lead": "Ajoutez Al-Bayan à votre écran d'accueil : elle s'ouvre en plein écran, comme une application, et peut vous envoyer des notifications.",
+      "install": "Installer",
+      "installed": "L'application est installée sur cet appareil.",
+      "done": "Installée",
+      "later": "Plus tard",
+      "ios": {
+        "title": "Sur iPhone ou iPad",
+        "steps": [
+          "Ouvrez le site dans Safari.",
+          "Touchez le bouton Partager, en bas de l'écran.",
+          "Choisissez « Sur l'écran d'accueil », puis « Ajouter »."
+        ]
+      },
+      "android": {
+        "title": "Sur Android",
+        "steps": [
+          "Ouvrez le site dans Chrome.",
+          "Touchez le menu ⋮ en haut à droite.",
+          "Choisissez « Installer l'application » (ou « Ajouter à l'écran d'accueil »)."
+        ]
+      },
+      "desktop": {
+        "title": "Sur ordinateur",
+        "steps": [
+          "Ouvrez le site dans Chrome ou Edge.",
+          "Cliquez sur l'icône d'installation, à droite de la barre d'adresse.",
+          "Confirmez « Installer ». Ou scannez le code avec votre téléphone."
+        ]
+      },
+      "scan": "Scannez pour ouvrir sur votre téléphone",
+      "bannerTitle": "Al-Bayan sur votre téléphone",
+      "bannerLead": "Installez l'application en deux gestes."
+    },
+    "push": {
+      "title": "Notifications sur cet appareil",
+      "lead": "Recevez les messages, les devoirs et les rappels de cours directement sur votre téléphone, même application fermée.",
+      "enable": "Activer les notifications",
+      "disable": "Désactiver",
+      "on": "Activées sur cet appareil",
+      "test": "Tester",
+      "testSent": "Notification d'essai envoyée.",
+      "unsupported": "Ce navigateur ne permet pas les notifications. Essayez avec Chrome, Edge, Firefox ou Safari.",
+      "iosInstall": "Sur iPhone, installez d'abord l'application (Partager › Sur l'écran d'accueil), puis ouvrez-la depuis l'écran d'accueil pour activer les notifications.",
+      "denied": "Les notifications sont bloquées pour ce site. Autorisez-les dans les réglages du navigateur, puis revenez ici.",
+      "error": "L'activation n'a pas abouti. Réessayez dans un instant.",
+      "demo": "Disponible dès que la plateforme est en ligne (mode démonstration).",
+      "notConfigured": "Les notifications sur téléphone seront bientôt disponibles.",
+      "colEmail": "E-mail",
+      "colPhone": "Téléphone",
+      "testTitle": "Académie Al-Bayan",
+      "testBody": "Les notifications fonctionnent sur cet appareil."
+    },
+    "page": {
+      "metaTitle": "L'application",
+      "kicker": "Application",
+      "title": "Al-Bayan, dans votre poche",
+      "lead": "Vos cours, votre emploi du temps, vos messages et les conférences Al-Minbar, toujours à portée de main. L'application s'installe en quelques secondes depuis le site, sans passer par un magasin d'applications.",
+      "cta": "Installer l'application",
+      "open": "Ouvrir mon espace",
+      "badges": [
+        "Gratuite",
+        "Sans store",
+        "Mises à jour automatiques",
+        "Français · العربية · English"
+      ],
+      "shotAlt": "Aperçu de l'espace apprenant sur téléphone",
+      "homeScreen": "Sur l'écran d'accueil",
+      "featuresTitle": "Tout votre apprentissage, au même endroit",
+      "features": [
+        {
+          "title": "Rejoindre le cours en un geste",
+          "text": "Le prochain cours s'affiche avec son compte à rebours ; la classe virtuelle s'ouvre dix minutes avant le début."
+        },
+        {
+          "title": "L'emploi du temps à votre heure",
+          "text": "Les séances sont affichées dans votre fuseau horaire, et restent consultables sans connexion."
+        },
+        {
+          "title": "Notifications utiles",
+          "text": "Message de l'enseignant, nouveau devoir, note, rappel la veille et une heure avant : vous choisissez ce que vous recevez."
+        },
+        {
+          "title": "Devoirs, notes et examens",
+          "text": "Rendez une copie, passez un examen chronométré, téléchargez vos attestations."
+        },
+        {
+          "title": "Al-Minbar et la bibliothèque",
+          "text": "Inscrivez-vous aux conférences mensuelles, revoyez les replays, consultez les ressources."
+        },
+        {
+          "title": "Pensée pour le mobile",
+          "text": "Légère, en plein écran, en arabe de droite à gauche comme en français et en anglais."
+        }
+      ],
+      "installTitle": "Installer en quelques secondes",
+      "installLead": "L'installation se fait depuis le navigateur. Rien à télécharger depuis un store : l'application se met ensuite à jour toute seule.",
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        {
+          "q": "L'application est-elle gratuite ?",
+          "a": "Oui. Elle donne accès à votre espace et à vos cours ; seules les formations elles-mêmes sont payantes, selon la formule choisie."
+        },
+        {
+          "q": "Pourquoi n'est-elle pas sur l'App Store ou Google Play ?",
+          "a": "Il s'agit d'une application web installable : elle s'installe directement depuis le site, prend très peu de place et reçoit les nouveautés sans mise à jour manuelle."
+        },
+        {
+          "q": "Les notifications fonctionnent-elles sur iPhone ?",
+          "a": "Oui, à partir d'iOS 16.4, une fois l'application ajoutée à l'écran d'accueil et ouverte depuis celui-ci. Activez-les ensuite dans Notifications."
+        },
+        {
+          "q": "Puis-je l'utiliser sans connexion ?",
+          "a": "Les pages déjà consultées, dont votre emploi du temps, restent lisibles hors ligne. Les cours en direct, les messages et les examens demandent une connexion."
+        },
+        {
+          "q": "Comment la désinstaller ?",
+          "a": "Comme toute application : appui long sur l'icône, puis « Supprimer ». Votre compte et vos données restent intacts."
+        }
+      ],
+      "closing": "Apprendre, comprendre et transmettre — partout."
+    }
+  },
+  "mawarith": {
+    "metaTitle": "Calculateur d'héritage islamique (4 écoles) — Académie Al-Bayan",
+    "metaDescription": "Calculez les parts d'héritage selon les écoles hanafite, malikite, chafiite et hanbalite : parts fixes, résiduaires, exclusions, ʿawl et radd, avec les preuves.",
+    "kicker": "Science des successions · ʿIlm al-farāʾiḍ",
+    "title": "Calculateur d'héritage",
+    "lead": "Indiquez les proches vivants du défunt : le calculateur applique les règles des quatre écoles sunnites et explique chaque part, avec ses preuves du Coran et de la Sunna.",
+    "disclaimerTitle": "Outil pédagogique",
+    "disclaimer": "Ce calcul sert à apprendre et à vérifier. Ce n'est ni une fatwa ni un acte juridique. Pour un partage réel, consultez un savant qualifié et un notaire. En France, c'est le Code civil qui s'applique aux successions.",
+    "step1": "École et défunt",
+    "madhhab": "École juridique",
+    "schools": {
+      "hanafi": "Hanafite",
+      "maliki": "Malikite",
+      "shafii": "Chafiite",
+      "hanbali": "Hanbalite"
+    },
+    "schoolsNote": {
+      "hanafi": "Le grand-père écarte les frères et sœurs. Le reliquat revient aux héritiers (radd).",
+      "maliki": "Référence : al-Kawkab al-Munīr de Seydi El Hadji Malick Sy (RTA). Grand-père et frères selon Zayd ; reliquat rendu aux héritiers s'il n'y a pas de Trésor public juste.",
+      "shafii": "Grand-père et frères selon Zayd ibn Thābit. Le reliquat va au Trésor public, sauf option.",
+      "hanbali": "Grand-père et frères selon Zayd. La grand-mère paternelle hérite avec le père. Radd appliqué."
+    },
+    "deceased": "Le défunt est",
+    "male": "un homme",
+    "female": "une femme",
+    "lateRadd": "Appliquer le radd (avis des savants tardifs de l'école, en l'absence de Trésor public organisé)",
+    "step2": "Héritiers vivants",
+    "heirsHint": "Ne comptez que les personnes vivantes au moment du décès.",
+    "groups": {
+      "spouse": "Conjoint",
+      "descendants": "Enfants et petits-enfants",
+      "ascendants": "Parents et grands-parents",
+      "siblings": "Frères et sœurs",
+      "distant": "Neveux, oncles et cousins (paternels)"
+    },
+    "heirs": {
+      "husband": "Époux",
+      "wife": "Épouse(s)",
+      "son": "Fils",
+      "daughter": "Filles",
+      "sonsSon": "Fils du fils",
+      "sonsDaughter": "Filles du fils",
+      "father": "Père",
+      "mother": "Mère",
+      "grandfather": "Grand-père paternel",
+      "paternalGrandmother": "Grand-mère paternelle",
+      "maternalGrandmother": "Grand-mère maternelle",
+      "fullBrother": "Frères germains",
+      "fullSister": "Sœurs germaines",
+      "patBrother": "Frères consanguins",
+      "patSister": "Sœurs consanguines",
+      "uterineBrother": "Frères utérins",
+      "uterineSister": "Sœurs utérines",
+      "fullNephew": "Fils du frère germain",
+      "patNephew": "Fils du frère consanguin",
+      "fullUncle": "Oncles paternels germains",
+      "patUncle": "Oncles paternels consanguins",
+      "fullCousin": "Fils de l'oncle germain",
+      "patCousin": "Fils de l'oncle consanguin"
+    },
+    "heirsHelp": {
+      "fullBrother": "même père et même mère",
+      "patBrother": "même père seulement",
+      "uterineBrother": "même mère seulement",
+      "grandfather": "le père du père",
+      "sonsSon": "et ses descendants mâles par les fils"
+    },
+    "decrease": "Retirer : {heir}",
+    "increase": "Ajouter : {heir}",
+    "reset": "Tout effacer",
+    "step3": "Montant de la succession (facultatif)",
+    "estate": "Biens laissés",
+    "funeral": "Frais funéraires",
+    "debts": "Dettes",
+    "bequest": "Legs (waṣiyya)",
+    "currency": "Devise",
+    "bequestCapped": "Le legs est limité au tiers après dettes : {amount} retenus.",
+    "netLine": "À partager entre les héritiers",
+    "resultTitle": "Résultat",
+    "empty": "Ajoutez au moins un héritier pour voir le partage.",
+    "colHeir": "Héritier",
+    "colShare": "Part",
+    "colPercent": "%",
+    "colAmount": "Montant",
+    "colEach": "Chacun",
+    "perHead": "{share} chacun",
+    "base": "Base du problème : {base}",
+    "baseAwl": "Base {from} portée à {to} (ʿawl)",
+    "baseCorrected": "Base corrigée pour des parts entières : {base}",
+    "badgeAwl": "ʿAwl",
+    "badgeRadd": "Radd",
+    "treasury": "Reliquat non attribué",
+    "treasuryBayt": "Selon l'avis ancien de l'école, ce reliquat revient au Trésor public (bayt al-māl). Cochez l'option radd pour suivre les savants tardifs.",
+    "treasuryDistant": "Aucun héritier ne peut recevoir ce reliquat : il revient aux proches éloignés (dhawū al-arḥām, non traités ici) ou au Trésor public.",
+    "excludedTitle": "Exclus de l'héritage (ḥajb)",
+    "excluded": {
+      "blocked": "exclu(e) par : {by}",
+      "two_daughters": "les deux filles ont déjà les deux tiers",
+      "two_full_sisters": "les sœurs germaines ont déjà les deux tiers",
+      "sister_residuary": "la sœur, résiduaire avec les filles, passe avant",
+      "residue_empty": "il ne reste rien après les parts fixes",
+      "muadda": "compté(e) face au grand-père, puis écarté(e) par les germains (muʿādda)",
+      "malikiyya": "le grand-père prend le tiers des utérins (Mālikiyya)"
+    },
+    "explainTitle": "Pourquoi ces parts ?",
+    "reasons": {
+      "husband_half": "La moitié, car la défunte n'a pas de descendant. « À vous la moitié de ce que laissent vos épouses, si elles n'ont pas d'enfant. » (Coran 4:12)",
+      "husband_quarter": "Le quart, car la défunte a un descendant. « Si elles ont un enfant, à vous le quart. » (Coran 4:12)",
+      "wife_quarter": "Le quart, partagé entre les épouses, car le défunt n'a pas de descendant. (Coran 4:12)",
+      "wife_eighth": "Le huitième, partagé entre les épouses, car le défunt a un descendant. (Coran 4:12)",
+      "mother_third": "Le tiers : pas de descendant ni de groupe de frères et sœurs. (Coran 4:11)",
+      "mother_sixth": "Le sixième : il y a un descendant, ou au moins deux frères et sœurs (même exclus). (Coran 4:11)",
+      "mother_umariyya": "Le tiers du reste après la part du conjoint (cas des ʿUmariyyatān, jugé par ʿUmar et suivi par les quatre écoles), pour que le père reçoive le double de la mère.",
+      "father_sixth": "Le sixième, car le défunt a un descendant mâle. (Coran 4:11)",
+      "father_sixth_residue": "Le sixième (Coran 4:11), plus le reste comme plus proche parent mâle, car il n'y a que des filles.",
+      "father_residue": "Le reste, comme plus proche parent mâle (ʿaṣaba). « Donnez les parts à ceux qui y ont droit ; le reste revient au plus proche parent mâle. » (Bukhārī, Muslim)",
+      "grandfather_sixth": "Le sixième, à la place du père absent, car il y a un descendant mâle.",
+      "grandfather_sixth_residue": "Le sixième plus le reste, à la place du père absent, car il n'y a que des filles.",
+      "grandfather_residue": "Le reste, comme plus proche parent mâle, à la place du père.",
+      "grandfather_muqasama": "Il partage avec les frères et sœurs comme un frère (muqāsama) : c'est l'option la plus favorable pour lui (avis de Zayd ibn Thābit).",
+      "grandfather_third": "Le tiers de la succession, plus favorable pour lui que le partage avec les frères (avis de Zayd ibn Thābit).",
+      "grandfather_third_rest": "Le tiers du reste après les parts fixes, plus favorable que le partage (avis de Zayd ibn Thābit).",
+      "grandfather_min_sixth": "Le sixième de la succession : le grand-père ne reçoit jamais moins (avis de Zayd ibn Thābit).",
+      "grandmother_sixth": "Le sixième, partagé entre les grands-mères. Le Prophète (sur lui la paix et le salut) a donné le sixième à la grand-mère (témoignage d'al-Mughīra et de Muḥammad ibn Maslama, Abū Dāwūd, Tirmidhī).",
+      "daughter_half": "La moitié, pour une fille seule sans frère. (Coran 4:11)",
+      "daughters_two_thirds": "Les deux tiers, partagés entre les filles sans frère. (Coran 4:11)",
+      "with_brother": "Avec un frère du même degré, elle hérite du reste : au garçon la part de deux filles. (Coran 4:11 ; 4:176)",
+      "sonsDaughter_half": "La moitié, comme une fille, en l'absence d'enfant direct.",
+      "sonsDaughters_two_thirds": "Les deux tiers, comme les filles, en l'absence d'enfant direct.",
+      "sonsDaughter_sixth": "Le sixième, pour compléter les deux tiers avec la fille. Ibn Masʿūd rapporte que le Prophète (sur lui la paix et le salut) a jugé ainsi (Bukhārī).",
+      "sister_half": "La moitié, pour une sœur seule. « Il a une sœur : à elle la moitié de ce qu'il laisse. » (Coran 4:176)",
+      "sisters_two_thirds": "Les deux tiers, partagés entre les sœurs. (Coran 4:176)",
+      "patSister_sixth": "Le sixième, pour compléter les deux tiers avec la sœur germaine (par analogie avec la fille du fils).",
+      "sisters_with_daughters": "Résiduaire avec les filles (ʿaṣaba maʿa al-ghayr) : elle prend le reste. Jugement du Prophète (sur lui la paix et le salut) rapporté par Ibn Masʿūd (Bukhārī).",
+      "uterine_sixth": "Le sixième, pour un seul frère ou une seule sœur utérin(e). (Coran 4:12)",
+      "uterine_third": "Le tiers, partagé à parts égales entre frères et sœurs utérins, hommes et femmes. « Ils sont associés dans le tiers. » (Coran 4:12)",
+      "residue": "Le reste, comme parent mâle le plus proche (ʿaṣaba). Hadith d'Ibn ʿAbbās (Bukhārī, Muslim).",
+      "with_grandfather": "Le reste après la part du grand-père, à l'homme la part de deux femmes (méthode de Zayd ibn Thābit).",
+      "muadda": "Les sœurs germaines reprennent leur part complète (½ ou ⅔) sur ce qu'ont obtenu les consanguins face au grand-père (muʿādda, Zayd ibn Thābit).",
+      "mushtaraka": "Cas de la mushtaraka (ḥimāriyya) : les frères germains partagent le tiers des utérins, à parts égales, car ils ont la même mère. Jugement de ʿUmar, suivi par les malikites et les chafiites.",
+      "akdariyya": "Cas de l'akdariyya : la sœur reçoit d'abord la moitié, puis sa part et celle du grand-père sont réunies et partagées à raison de deux pour lui et un pour elle (Zayd ibn Thābit).",
+      "malikiyya": "Mālikiyya : le grand-père prend le tiers qui serait revenu aux utérins, car il les écarte (avis de l'imam Mālik)."
+    },
+    "fixedWas": "part fixe initiale : {share}",
+    "special": {
+      "umariyya": "Cas des ʿUmariyyatān : la mère prend le tiers du reste, pas le tiers de tout.",
+      "mushtaraka": "Cas de la mushtaraka. Hanafites et hanbalites : les frères germains n'ont rien, car il ne reste rien. Malikites et chafiites : ils partagent le tiers avec les utérins.",
+      "akdariyya": "Cas de l'akdariyya (base 6 portée à 9, puis corrigée à 27). Les hanafites, pour qui le grand-père écarte la sœur, ne connaissent pas ce cas.",
+      "grandfather_siblings": "Grand-père avec frères et sœurs : calcul selon Zayd ibn Thābit, suivi par les malikites, chafiites et hanbalites.",
+      "hanbali_grandmother": "Avis hanbalite : la grand-mère paternelle hérite même si son fils, le père, est vivant.",
+      "hanafi_grandfather": "Avis d'Abū Ḥanīfa : le grand-père est traité comme le père et écarte tous les frères et sœurs.",
+      "malikiyya": "Cas de la Mālikiyya, avis propre à l'imam Mālik : le grand-père écarte les utérins et prend leur tiers ; le frère consanguin, qui n'aurait rien eu face à eux, n'a rien. Les chafiites et hanbalites suivent ici Zayd."
+    },
+    "awlNote": "Les parts fixes dépassent la succession : chacune est réduite dans la même proportion (ʿawl), comme l'a jugé ʿUmar avec l'accord des Compagnons.",
+    "raddNote": "Il reste une partie sans résiduaire : elle est rendue aux héritiers à part fixe en proportion de leurs parts, sauf au conjoint (radd).",
+    "compareTitle": "Comparer les quatre écoles",
+    "compareLead": "Les cases surlignées montrent où les écoles divergent pour ce cas.",
+    "compareSame": "Les quatre écoles donnent le même résultat pour ce cas.",
+    "compareTreasury": "Reliquat",
+    "compareExcluded": "exclu",
+    "print": "Imprimer",
+    "notCovered": "Non traités : proches éloignés (dhawū al-arḥām), arrière-petits-enfants, enfant à naître, disparu, décès simultanés, testament obligatoire.",
+    "learnMore": "Étudier les successions avec nos enseignants",
+    "errors": {
+      "husband_of_male": "Un homme ne peut pas laisser d'époux.",
+      "wife_of_female": "Une femme ne peut pas laisser d'épouse.",
+      "count": "Nombre non valide."
+    },
+    "justTreasury": "Un Trésor public régulier, tenu par un imam juste, existe (le reliquat lui revient alors)",
+    "treasuryBaytMaliki": "Un Trésor public juste existe : selon al-Ṭurṭūshī, retenu par Seydi El Hadji Malick Sy, le reliquat lui revient.",
+    "raddNoteMaliki": "Il reste une partie sans résiduaire. Faute de Trésor public juste, elle revient aux héritiers à part fixe (sauf le conjoint), en proportion de leurs parts, comme l'enseigne Seydi El Hadji Malick Sy à la suite d'al-Ṭurṭūshī.",
+    "reference": {
+      "badge": "Référence malikite",
+      "author": "Seydi El Hadji Malick Sy (RTA)",
+      "work": "al-Kawkab al-Munīr li-layl al-farāʾiḍ",
+      "short": "Selon Seydi El Hadji Malick Sy (RTA), al-Kawkab al-Munīr",
+      "hero": "Pour l'école malikite, ce calculateur suit al-Kawkab al-Munīr de Seydi El Hadji Malick Sy (RTA).",
+      "verseLabel": "Dans al-Kawkab al-Munīr, Seydi El Hadji Malick Sy dit :",
+      "title": "Notre référence : al-Kawkab al-Munīr",
+      "body": "Seydi El Hadji Malick Sy (1855–1922), savant malikite de Tivaouane, a mis en vers toute la science des successions dans al-Kawkab al-Munīr li-layl al-farāʾiḍ (« L'astre lumineux dans la nuit des successions ») : 149 vers de rajaz, imprimés à Tunis en 1908. Il y traite des parts fixes, des résiduaires, des exclusions, du grand-père avec les frères, de l'ʿawl et du taṣḥīḥ. Quand vous choisissez l'école malikite, chaque part est accompagnée du vers du Cheikh qui la fonde.",
+      "opening": "Le poème s'ouvre ainsi :"
+    }
+  },
+  "zakat": {
+    "metaTitle": "Calculateur de zakat (4 écoles) — Académie Al-Bayan",
+    "metaDescription": "Calculez votre zakat selon les écoles hanafite, malikite, chafiite et hanbalite : argent, or, bijoux, marchandises, dettes, récoltes, bétail et zakat al-fitr, avec les preuves.",
+    "kicker": "Le troisième pilier · Az-zakāt",
+    "title": "Calculateur de zakat",
+    "lead": "Indiquez ce que vous possédez : le calculateur vérifie le nisab, applique les taux et signale les points où les quatre écoles divergent, avec les preuves du Coran et de la Sunna.",
+    "verse": "« Prélève de leurs biens une aumône par laquelle tu les purifies et les bénis. » (Coran 9:103)",
+    "disclaimerTitle": "Outil pédagogique",
+    "disclaimer": "Ce calcul sert à apprendre et à vérifier. Pour une situation particulière (entreprise, épargne retraite, biens immobiliers, dettes importantes), consultez un savant qualifié.",
+    "madhhab": "École juridique",
+    "schools": {
+      "hanafi": "Hanafite",
+      "maliki": "Malikite",
+      "shafii": "Chafiite",
+      "hanbali": "Hanbalite",
+      "qaradawi": "al‑Qaraḍāwī"
+    },
+    "currency": "Devise",
+    "tabs": {
+      "wealth": "Argent et biens",
+      "crops": "Récoltes",
+      "livestock": "Bétail",
+      "fitr": "Zakat al-fitr",
+      "income": "Revenus"
+    },
+    "prices": "Cours du jour",
+    "pricesHint": "Les cours changent chaque jour : relevez-les auprès de votre banque ou d'un comptoir d'or.",
+    "goldPrice": "Prix d'un gramme d'or 24 carats",
+    "silverPrice": "Prix d'un gramme d'argent pur",
+    "nisabBasis": "Nisab de référence",
+    "nisabGold": "Or (85 g)",
+    "nisabSilver": "Argent (595 g)",
+    "nisabHint": {
+      "hanafi": "Les hanafites retiennent pour l'argent liquide le nisab le plus favorable aux pauvres, en pratique celui de l'argent.",
+      "other": "Le nisab de l'or est le plus utilisé aujourd'hui ; celui de l'argent, plus bas, est plus prudent.",
+      "qaradawi": "Al-Qaraḍāwī retient le nisab de l'or : c'est lui qui correspond aujourd'hui aux autres nisab (cinq chameaux, quarante moutons)."
+    },
+    "assets": "Ce que vous possédez",
+    "cash": "Espèces et comptes bancaires",
+    "goldGrams": "Or épargné (grammes)",
+    "goldHelp": "lingots, pièces, bijoux non portés",
+    "jewelryGrams": "Bijoux en or portés (grammes)",
+    "karat": "Carats",
+    "silverGrams": "Argent métal (grammes)",
+    "tradeGoods": "Marchandises destinées à la vente",
+    "receivables": "Créances que l'on vous remboursera",
+    "shares": "Actions et placements",
+    "debts": "Dettes à payer maintenant",
+    "hawl": "Une année lunaire s'est écoulée depuis que j'ai atteint le nisab",
+    "cropsKg": "Récolte (kg)",
+    "watering": "Arrosage",
+    "wateringOptions": {
+      "rain": "Pluie, sources, rivières (sans frais)",
+      "irrigated": "Irrigation avec frais",
+      "mixed": "Moitié-moitié"
+    },
+    "pricePerKg": "Prix d'un kilo (facultatif)",
+    "camels": "Chameaux",
+    "cattle": "Bovins",
+    "sheep": "Moutons et chèvres",
+    "fed": "Les bêtes sont nourries à l'étable ou utilisées pour le travail la plus grande partie de l'année",
+    "persons": "Personnes à votre charge, vous compris",
+    "fitrPrice": "Prix d'un kilo de l'aliment de base (facultatif)",
+    "resultTitle": "Zakat due",
+    "nothing": "Rien n'est dû pour l'instant.",
+    "missingPrice": "Saisissez le cours de l'or et de l'argent pour vérifier le nisab.",
+    "gross": "Total des biens",
+    "deducted": "Dettes déduites",
+    "net": "Base de calcul",
+    "nisab": "Nisab",
+    "reached": "Nisab atteint",
+    "notReached": "Nisab non atteint",
+    "dueWealth": "Zakat des biens (2,5 %)",
+    "separate": {
+      "gold": "sur l'or",
+      "silver": "sur l'argent",
+      "cash": "sur l'argent et les marchandises"
+    },
+    "notes": {
+      "jewelry_hanafi": "Bijoux portés comptés : les hanafites les soumettent à la zakat (hadith de la femme aux deux bracelets, Abū Dāwūd).",
+      "jewelry_exempt": "Bijoux portés non comptés : malikites, chafiites et hanbalites les exemptent s'ils sont portés de façon licite (pratique de ʿĀʾisha et d'Ibn ʿUmar, Muwaṭṭaʾ). Les bijoux thésaurisés se déclarent dans « or épargné ».",
+      "debts_deducted": "Les dettes à payer sont déduites avant de vérifier le nisab.",
+      "debts_not_deducted": "Chafiites (nouvel avis de l'imam) : les dettes ne réduisent pas la zakat.",
+      "hawl": "Rien n'est dû tant qu'une année lunaire ne s'est pas écoulée : « Pas de zakat sur un bien avant qu'une année ne passe sur lui. » (Abū Dāwūd, Ibn Mājah)",
+      "combined": "L'or, l'argent et l'argent liquide se complètent pour atteindre le nisab.",
+      "separate": "Chafiites : l'or et l'argent ne se complètent pas ; chacun doit atteindre son propre nisab."
+    },
+    "dueCrops": "Zakat des récoltes",
+    "cropsRate": "Taux : {rate} %",
+    "cropsNisab": "Nisab : 5 awsuq, environ {kg} kg",
+    "cropsNoNisab": "Hanafites : pas de nisab, la zakat porte sur toute récolte.",
+    "dueLivestock": "Zakat du bétail",
+    "animals": {
+      "sheep": "mouton ou chèvre",
+      "bintMakhad": "chamelle d'un an (bint makhāḍ)",
+      "bintLabun": "chamelle de deux ans (bint labūn)",
+      "hiqqa": "chamelle de trois ans (ḥiqqa)",
+      "jadhaa": "chamelle de quatre ans (jadhaʿa)",
+      "tabi": "veau d'un an (tabīʿ)",
+      "musinna": "génisse de deux ans (musinna)"
+    },
+    "fedExempt": "Bêtes nourries ou de travail : pas de zakat dans cette école. Les malikites, eux, la demandent.",
+    "dueFitr": "Zakat al-fitr",
+    "fitrLine": "{kg} kg de blé ou d'un autre aliment de base ({per} kg, soit un ṣāʿ, par personne)",
+    "fitrHanafi": "Les hanafites permettent de la verser en argent, à la valeur de la nourriture.",
+    "fitrOthers": "Malikites, chafiites et hanbalites demandent de la verser en nourriture, avant la prière de l'Aïd.",
+    "total": "Total à verser en argent",
+    "evidenceTitle": "Les preuves",
+    "evidence": {
+      "nisab": "Nisab de l'argent : « Il n'y a pas d'aumône sur moins de cinq onces (200 dirhams). » (Bukhārī, Muslim). Nisab de l'or : vingt dinars (hadith de ʿAlī, Abū Dāwūd).",
+      "trade": "Marchandises : le Prophète (sur lui la paix et le salut) ordonnait de verser l'aumône sur ce qui est destiné à la vente (hadith de Samura, Abū Dāwūd).",
+      "crops": "Récoltes : « Acquittez-en le droit le jour de la récolte. » (Coran 6:141). Un dixième pour ce qu'arrose la pluie, un vingtième pour ce qui est irrigué (Ibn ʿUmar, Bukhārī).",
+      "livestock": "Bétail : lettre d'Abū Bakr fixant les barèmes (Anas, Bukhārī) et hadith de Muʿādh pour les bovins (Abū Dāwūd, Tirmidhī).",
+      "fitr": "Zakat al-fitr : le Prophète (sur lui la paix et le salut) l'a prescrite, un ṣāʿ de dattes ou d'orge, sur chaque musulman, petit ou grand (Ibn ʿUmar, Bukhārī, Muslim).",
+      "recipients": "Bénéficiaires : les pauvres, les nécessiteux, ceux qui la collectent, ceux dont on gagne les cœurs, l'affranchissement, les endettés, la cause de Dieu et le voyageur (Coran 9:60).",
+      "qaradawi": "Avis contemporain : Yūsuf al-Qaraḍāwī, Fiqh al-Zakāt (nisab de l'or, bijoux, salaires et revenus d'exploitation, valeur en argent, nisab des récoltes de 647 kg dans l'édition corrigée)."
+    },
+    "estimates": "Valeurs utilisées : nisab de l'or 85 g, de l'argent 595 g, des récoltes 647 kg (300 ṣāʿ de 2,156 kg de blé, selon l'édition corrigée de Fiqh al-Zakāt). D'autres savants donnent des estimations un peu différentes.",
+    "print": "Imprimer",
+    "learnMore": "Étudier la zakat avec nos enseignants",
+    "qaradawi": {
+      "badge": "Avis contemporain",
+      "author": "Cheikh Yūsuf al-Qaraḍāwī",
+      "work": "Fiqh al-Zakāt",
+      "sub": "Fiqh al-Zakāt",
+      "summary": "Synthèse comparée des écoles, qui retient l'avis le plus fondé sur chaque question. Nisab de l'or, bijoux portés exemptés, dettes déduites, salaires et revenus locatifs zakatés dès l'encaissement, zakat al-fitr en argent permise."
+    },
+    "incomeIntro": "Selon al-Qaraḍāwī, les salaires et les revenus d'exploitation se zakatent dès qu'on les perçoit, sans attendre une année, s'ils atteignent le nisab de l'or.",
+    "incomeOther": "Dans les quatre écoles, ce revenu s'ajoute à votre épargne (onglet « Argent et biens ») et suit l'année lunaire. Choisissez « al-Qaraḍāwī » pour le calculer à part.",
+    "salary": "Salaires et revenus professionnels de l'année",
+    "salaryHelp": "après dépenses de base de la famille et dettes",
+    "rentNet": "Revenus locatifs nets de l'année",
+    "rentNetHelp": "immeubles, véhicules, machines : après charges, amortissement et dettes",
+    "rentGross": "Ou, à défaut, revenus locatifs bruts",
+    "dueIncome": "Zakat des revenus",
+    "salaryLine": "Salaires (2,5 %)",
+    "rentLineNet": "Revenus locatifs (10 % du net)",
+    "rentLineGross": "Revenus locatifs (5 % du brut)",
+    "needGold": "Saisissez le prix de l'or (onglet « Argent et biens ») pour vérifier le nisab.",
+    "fitrQaradawi": "Al-Qaraḍāwī permet de la verser en argent, souvent plus utile au pauvre aujourd'hui.",
+    "kifaya": {
+      "badge": "Référence malikite",
+      "author": "Seydi El Hadji Malick Sy (RTA)",
+      "work": "Kifāyat al-Rāghibīn, chapitre 10",
+      "summary": "Dans ce chapitre sur les divergences des imams au sujet de la zakat des récoltes, le Cheikh retient la zakat sur l'arachide par précaution et fait l'éloge de l'avis d'Abū Ḥanīfa.",
+      "label": "Seydi El Hadji Malick Sy, Kifāyat al-Rāghibīn (p. {page}) :",
+      "groundnut": "L'arachide (gerte) : le Cheikh constate qu'elle est un aliment de base qui se conserve. Faute de savants capables d'ijtihād à son époque, il choisit la précaution et verse la zakat dessus.",
+      "fromGrain": "Il précise qu'on la verse en graines, comme le sésame et les autres oléagineux (sauf l'olive), et non en huile ou en argent.",
+      "abuHanifa": "Sur l'avis d'Abū Ḥanīfa, qui soumet à la zakat tout ce que produit la terre, le Cheikh écrit qu'« il a bien fait et excellé ».",
+      "banknotes": "Billets de banque : le Cheikh rapporte l'avis contraire d'ʿIllaysh, puis la lettre d'al-Nazīfī (1339 H) selon laquelle les billets, devenus une monnaie comme les dinars et les dirhams, prennent leur statut : zakat dès le nisab et l'année écoulée.",
+      "recipients": "Le Cheikh met aussi en garde contre une pratique locale : donner la zakat au propriétaire de la terre comme une redevance, ou à un cheikh ou un proche qui n'appartient pas aux huit catégories."
+    },
+    "cropKind": "Nature de la récolte",
+    "cropKinds": {
+      "cereals": "Céréales (mil, sorgho, maïs, riz, blé, orge…)",
+      "legumes": "Légumineuses (niébé, pois chiche, fèves, lentilles…)",
+      "groundnut": "Arachide",
+      "dates": "Dattes et raisins secs",
+      "oilseeds": "Sésame, olives et autres oléagineux",
+      "fruitsVeg": "Fruits et légumes frais"
+    },
+    "cropNotZakatable": "Pas de zakat sur ce type de récolte dans cette école.",
+    "cropScope": {
+      "hanafi": "Hanafites : zakat sur tout ce que produit la terre (sauf herbe, bois et roseaux).",
+      "maliki": "Malikites : zakat sur les aliments de base que l'on conserve ; l'arachide par précaution, selon Seydi El Hadji Malick Sy.",
+      "shafii": "Chafiites : zakat sur les aliments de base que l'on conserve seulement.",
+      "hanbali": "Hanbalites : zakat sur ce qui se mesure et se conserve.",
+      "qaradawi": "Al-Qaraḍāwī : zakat sur toute la production de la terre, avec le nisab de 647 kg."
+    }
+  },
+  "fiqh": {
+    "metaTitle": "Fiqh malikite : questions et réponses — Académie Al-Bayan",
+    "metaDescription": "Posez votre question sur la prière, le jeûne, la zakat, le pèlerinage, le mariage ou le divorce : réponse selon l'école malikite, tirée de la Mudawwana, du Tahdhīb, des Nawādir, du Bayān et d'autres grands livres, avec les sources.",
+    "kicker": "Fiqh malikite · الفقه المالكي",
+    "title": "Questions de fiqh",
+    "lead": "Posez votre question en français, en arabe ou en anglais. La réponse est rédigée uniquement à partir des grands livres de l'école malikite, avec chaque source indiquée.",
+    "tabs": {
+      "ask": "Poser une question",
+      "search": "Chercher dans les livres"
+    },
+    "placeholder": "Par exemple : un homme qui dit « tu es divorcée trois fois » en une seule phrase, combien de divorces cela compte-t-il ?",
+    "askButton": "Obtenir la réponse",
+    "asking": "Recherche dans les livres et rédaction de la réponse…",
+    "searchPlaceholder": "Mot ou expression, en arabe de préférence : العدة، سجود السهو، زكاة الحلي…",
+    "searchButton": "Chercher",
+    "allBooks": "Tous les livres",
+    "themesTitle": "Thèmes",
+    "themes": {
+      "purification": "Purification",
+      "prayer": "Prière",
+      "fasting": "Jeûne",
+      "zakat": "Zakat",
+      "hajj": "Pèlerinage",
+      "marriage": "Mariage",
+      "divorce": "Divorce",
+      "inheritance": "Héritage",
+      "trade": "Commerce",
+      "oaths": "Serments et vœux",
+      "food": "Nourriture et sacrifice",
+      "justice": "Justice"
+    },
+    "examples": {
+      "purification": [
+        "Qu'est-ce qui annule les ablutions ?",
+        "Quand fait-on le tayammum ?",
+        "Peut-on essuyer sur les chaussettes (khuff) ?"
+      ],
+      "prayer": [
+        "Quand fait-on la prosternation de l'oubli avant ou après le salut ?",
+        "Le voyageur raccourcit-il la prière et à partir de quelle distance ?",
+        "Que faire si on a manqué une prière ?"
+      ],
+      "fasting": [
+        "Qu'est-ce qui annule le jeûne ?",
+        "La femme enceinte doit-elle rattraper son jeûne ?",
+        "Quelle est l'expiation pour avoir rompu le jeûne volontairement ?"
+      ],
+      "zakat": [
+        "Les bijoux en or sont-ils soumis à la zakat ?",
+        "Quel est le nisab de l'or et de l'argent ?",
+        "Quand verser la zakat al-fitr ?"
+      ],
+      "hajj": [
+        "Quels sont les piliers du hajj ?",
+        "Qu'est-ce qui est interdit en état d'ihram ?",
+        "Que doit faire celui qui manque la station à ʿArafa ?"
+      ],
+      "marriage": [
+        "Le mariage est-il valide sans tuteur (wali) ?",
+        "Quelle est la dot minimale ?",
+        "Combien de témoins faut-il pour le mariage ?"
+      ],
+      "divorce": [
+        "Le divorce prononcé trois fois en une phrase compte-t-il pour trois ?",
+        "Quelle est la durée de l'ʿidda de la femme divorcée ?",
+        "Comment se passe le khulʿ ?"
+      ],
+      "inheritance": [
+        "Quelle est la part de l'épouse dans l'héritage ?",
+        "Le testament peut-il dépasser le tiers ?"
+      ],
+      "trade": [
+        "Qu'est-ce que le ribā dans la vente ?",
+        "Peut-on vendre ce que l'on ne possède pas encore ?",
+        "Comment fonctionne le qirāḍ (mudāraba) ?"
+      ],
+      "oaths": [
+        "Quelle est l'expiation d'un serment rompu ?",
+        "Faut-il accomplir un vœu fait sous la colère ?"
+      ],
+      "food": [
+        "Quelles sont les conditions de l'abattage rituel ?",
+        "Quel animal convient pour le sacrifice de l'Aïd ?"
+      ],
+      "justice": [
+        "Combien de témoins faut-il devant le juge ?",
+        "Quelle est la peine du vol ?"
+      ]
+    },
+    "answerTitle": "Réponse",
+    "sourcesTitle": "Sources",
+    "sourcesLead": "Passages sur lesquels s'appuie la réponse. Les numéros renvoient aux crochets du texte.",
+    "showMore": "Lire tout le passage",
+    "showLess": "Réduire",
+    "noResult": "Aucun passage trouvé. Essayez avec d'autres mots, ou en arabe.",
+    "searchResults": "{n} passages trouvés",
+    "searchedFor": "Termes arabes recherchés : {q}",
+    "assistantOff": "L'assistant n'est pas encore activé : voici les passages des livres les plus proches de votre question.",
+    "assistantError": "L'assistant n'a pas pu répondre pour le moment : voici les passages des livres les plus proches de votre question.",
+    "errors": {
+      "rate": "Trop de questions en peu de temps. Réessayez dans un moment.",
+      "length": "Votre question est trop courte ou trop longue.",
+      "network": "La connexion a échoué. Réessayez."
+    },
+    "booksTitle": "Les livres consultés",
+    "booksLead": "Sept ouvrages classiques de l'école malikite, du IIe au VIe siècle de l'hégire, et un commentaire contemporain de la Bidāyat al-Mujtahid d'Ibn Rushd. Seul le texte des auteurs est utilisé : les introductions et les notes des éditeurs modernes ont été retirées.",
+    "bookDied": "m. {year} H",
+    "disclaimerTitle": "À lire",
+    "disclaimer": "Les réponses sont rédigées par une intelligence artificielle à partir des livres cités, et peuvent contenir des erreurs : vérifiez toujours les sources. Ce n'est pas une fatwa. Pour une situation personnelle (divorce, héritage, serment), consultez un savant qualifié.",
+    "ocrNote": "Les livres scannés ont été numérisés automatiquement : quelques fautes de lecture peuvent subsister dans les passages.",
+    "askTeacher": "Poser la question à un enseignant",
+    "copy": "Copier la réponse",
+    "copied": "Copiée",
+    "page": "p. {p}",
+    "vol": "t. {v}",
+    "bookNotes": {
+      "tafri": "Premier volume seulement pour l'instant.",
+      "tahdhib": "Tomes 1 à 3 pour l'instant.",
+      "nawadir": "Recueil des avis de l'école au-delà de la Mudawwana.",
+      "bayan": "Commentaire de la ʿUtbiyya, avec les questions et réponses des premiers maîtres.",
+      "uyun": "Divergences entre les écoles, avec leurs preuves.",
+      "bughya": "Fiqh comparé des écoles, avec un commentaire contemporain. Tomes 1 à 7 (en partie) pour l'instant."
+    }
+  }
+}

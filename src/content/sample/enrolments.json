@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sample-enr-1", "learner_name": "Fatou Sow", "contact_email": "fatou.sow@example.com", "contact_phone": "+221 77 000 00 01",
+    "program": "arabe-parcours-complet", "discipline_id": "arabic", "requested_level": 2, "format": "pair",
+    "preferred_slots": ["evening", "weekend"], "timezone": "Africa/Dakar", "notes": "Disponible surtout le mardi et le jeudi soir.",
+    "plan": "pair_monthly", "payment_method": "stripe", "payment_status": "succeeded", "status": "awaiting_validation",
+    "placement": { "score": 5, "max": 8, "recommended": 2, "by_level": { "1": [2, 2], "2": [2, 2], "3": [1, 2], "4": [0, 2] } },
+    "created_at": "2026-12-16T18:42:00Z"
+  },
+  {
+    "id": "sample-enr-2", "learner_name": "Moussa Diallo", "contact_email": "moussa.diallo@example.com", "contact_phone": null,
+    "program": "tajwid-lecture", "discipline_id": "quran", "requested_level": 1, "format": "individual",
+    "preferred_slots": ["morning"], "timezone": "Europe/Paris", "notes": null,
+    "plan": "individual_monthly", "payment_method": "bank_transfer", "payment_status": "awaiting_validation", "status": "pending_payment",
+    "placement": { "score": 2, "max": 8, "recommended": 1, "by_level": { "1": [1, 2], "2": [1, 2], "3": [0, 2], "4": [0, 2] } },
+    "created_at": "2026-12-16T09:15:00Z"
+  },
+  {
+    "id": "sample-enr-3", "learner_name": "Amina Ba", "contact_email": "amina.ba@example.com", "contact_phone": "+33 6 00 00 00 03",
+    "program": "fondamentaux-sciences-islamiques", "discipline_id": "islamic_sciences", "requested_level": 3, "format": "group",
+    "preferred_slots": ["evening"], "timezone": "Europe/Paris", "notes": null,
+    "plan": "group_monthly", "payment_method": "stripe", "payment_status": "succeeded", "status": "active", "confirmed_level": 2,
+    "admin_note": "Niveau 2 conseillé après échange avec l'enseignant.",
+    "placement": { "score": 6, "max": 8, "recommended": 3, "by_level": { "1": [2, 2], "2": [2, 2], "3": [2, 2], "4": [0, 2] } },
+    "created_at": "2026-12-12T20:05:00Z"
+  },
+  {
+    "id": "sample-enr-4", "learner_name": "Youssouf Cissé (enfant)", "contact_email": "parent.cisse@example.com", "contact_phone": "+221 77 000 00 04",
+    "program": "arabe-enfants", "discipline_id": "arabic", "requested_level": 1, "format": "group",
+    "preferred_slots": ["weekend"], "timezone": "Africa/Dakar", "notes": "Enfant de 8 ans, débutant complet.",
+    "plan": "group_monthly", "payment_method": "stripe", "payment_status": "succeeded", "status": "awaiting_validation",
+    "placement": null,
+    "created_at": "2026-12-15T11:30:00Z"
+  }
+]

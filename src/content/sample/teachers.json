@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "ibrahima-ndiaye", "name": "Ibrahima Ndiaye", "name_ar": "إبراهيما انجاي", "monogram": "إ",
+    "honorific": { "fr": "Oustaz", "ar": "الأستاذ", "en": "Oustaz" },
+    "bio": {
+      "fr": "Enseigne la langue arabe aux adultes francophones, avec une méthode progressive centrée sur la compréhension des textes.",
+      "ar": "يدرّس اللغة العربية للكبار الناطقين بالفرنسية، بمنهج متدرّج يركّز على فهم النصوص.",
+      "en": "Teaches Arabic to French-speaking adults with a progressive method focused on understanding texts."
+    },
+    "subjects": [
+      { "fr": "Grammaire (nahw)", "ar": "النحو", "en": "Grammar (nahw)" },
+      { "fr": "Morphologie (sarf)", "ar": "الصرف", "en": "Morphology (sarf)" },
+      { "fr": "Expression écrite", "ar": "التعبير الكتابي", "en": "Written expression" }
+    ],
+    "specialties": ["arabic"], "teaching_languages": ["ar", "fr"], "levels": [1, 2, 3, 4], "formats": ["individual", "pair", "group"], "sort_order": 10
+  },
+  {
+    "slug": "aicha-diop", "name": "Aïcha Diop", "name_ar": "عائشة جوب", "monogram": "ع",
+    "honorific": { "fr": "Oustaza", "ar": "الأستاذة", "en": "Oustaza" },
+    "bio": {
+      "fr": "Accompagne les apprenants dans la lecture correcte du Coran et la mémorisation, avec patience et rigueur.",
+      "ar": "ترافق المتعلّمين في التلاوة الصحيحة للقرآن وحفظه، بصبر ودقّة.",
+      "en": "Guides learners in correct recitation and memorisation of the Qur'an, with patience and rigour."
+    },
+    "subjects": [
+      { "fr": "Tajwid", "ar": "التجويد", "en": "Tajwid" },
+      { "fr": "Mémorisation (hifz)", "ar": "الحفظ", "en": "Memorisation (hifz)" },
+      { "fr": "Lecture pour débutants", "ar": "التلاوة للمبتدئين", "en": "Reading for beginners" }
+    ],
+    "specialties": ["quran"], "teaching_languages": ["ar", "fr"], "levels": [1, 2, 3], "formats": ["individual", "pair"], "sort_order": 20
+  },
+  {
+    "slug": "moustapha-sall", "name": "Moustapha Sall", "name_ar": "مصطفى سال", "monogram": "م",
+    "honorific": { "fr": "Oustaz", "ar": "الأستاذ", "en": "Oustaz" },
+    "bio": {
+      "fr": "Transmet les fondamentaux des sciences islamiques à partir des textes de référence, dans un langage clair.",
+      "ar": "ينقل أساسيات العلوم الإسلامية انطلاقًا من النصوص المرجعية بلغة واضحة.",
+      "en": "Teaches the foundations of the Islamic sciences from the reference texts, in clear language."
+    },
+    "subjects": [
+      { "fr": "Fiqh", "ar": "الفقه", "en": "Fiqh" },
+      { "fr": "Sīra", "ar": "السيرة", "en": "Sīra" },
+      { "fr": "ʿAqīda", "ar": "العقيدة", "en": "ʿAqīda" }
+    ],
+    "specialties": ["islamic_sciences"], "teaching_languages": ["fr", "ar"], "levels": [1, 2, 3], "formats": ["group"], "sort_order": 30
+  },
+  {
+    "slug": "khadija-fall", "name": "Khadija Fall", "name_ar": "خديجة فال", "monogram": "خ",
+    "honorific": { "fr": "Oustaza", "ar": "الأستاذة", "en": "Oustaza" },
+    "bio": {
+      "fr": "Spécialisée dans l'enseignement aux enfants : jeux de lettres, lecture et premières sourates.",
+      "ar": "متخصّصة في تعليم الأطفال: ألعاب الحروف والقراءة وأولى السور.",
+      "en": "Specialised in teaching children: letter games, reading and first surahs."
+    },
+    "subjects": [
+      { "fr": "Arabe pour enfants", "ar": "العربية للأطفال", "en": "Arabic for children" },
+      { "fr": "Lecture et écriture", "ar": "القراءة والكتابة", "en": "Reading and writing" },
+      { "fr": "Petites sourates", "ar": "قصار السور", "en": "Short surahs" }
+    ],
+    "specialties": ["arabic", "quran"], "teaching_languages": ["fr", "ar"], "levels": [1, 2], "formats": ["pair", "group"], "sort_order": 40
+  },
+  {
+    "slug": "abdoulaye-kane", "name": "Abdoulaye Kane", "name_ar": "عبد الله كان", "monogram": "ك",
+    "honorific": { "fr": "Cheikh", "ar": "الشيخ", "en": "Cheikh" },
+    "bio": {
+      "fr": "Conférencier d'Al-Minbar, il enseigne le hadith et l'éthique de l'étudiant aux niveaux avancés.",
+      "ar": "محاضر في المنبر، يدرّس الحديث وآداب طالب العلم في المستويات المتقدّمة.",
+      "en": "An Al-Minbar speaker who teaches hadith and the student's ethics at advanced levels."
+    },
+    "subjects": [
+      { "fr": "Hadith", "ar": "الحديث", "en": "Hadith" },
+      { "fr": "Éthique de l'étudiant", "ar": "آداب طالب العلم", "en": "The student's ethics" }
+    ],
+    "specialties": ["islamic_sciences"], "teaching_languages": ["ar", "fr", "en"], "levels": [3, 4], "formats": ["group"], "sort_order": 50
+  },
+  {
+    "slug": "seynabou-mbaye", "name": "Seynabou Mbaye", "name_ar": "سينابو امباي", "monogram": "س",
+    "honorific": { "fr": "Oustaza", "ar": "الأستاذة", "en": "Oustaza" },
+    "bio": {
+      "fr": "Enseigne l'arabe moderne et la conversation, notamment aux apprenants anglophones.",
+      "ar": "تدرّس العربية المعاصرة والمحادثة، ولا سيّما للمتعلّمين الناطقين بالإنجليزية.",
+      "en": "Teaches Modern Standard Arabic and conversation, especially to English-speaking learners."
+    },
+    "subjects": [
+      { "fr": "Arabe moderne", "ar": "العربية المعاصرة", "en": "Modern Standard Arabic" },
+      { "fr": "Conversation", "ar": "المحادثة", "en": "Conversation" }
+    ],
+    "specialties": ["arabic"], "teaching_languages": ["fr", "en", "ar"], "levels": [1, 2, 3], "formats": ["individual", "pair", "group"], "sort_order": 60
+  }
+]

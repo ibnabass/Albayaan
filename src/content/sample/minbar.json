@@ -1,0 +1,108 @@
+{
+  "speakers": [
+    {
+      "slug": "abdoulaye-kane", "teacher": "abdoulaye-kane", "name": "Abdoulaye Kane", "name_ar": "عبد الله كان", "monogram": "ك", "sort_order": 10,
+      "honorific": { "fr": "Cheikh", "ar": "الشيخ", "en": "Cheikh" },
+      "bio": { "fr": "Enseignant de hadith et d'éthique, il ouvre régulièrement le cycle Al-Minbar.", "ar": "أستاذ الحديث والأخلاق، يفتتح سلسلة المنبر بانتظام.", "en": "A teacher of hadith and ethics who regularly opens the Al-Minbar series." },
+      "topics": [{ "fr": "Éthique du savoir", "ar": "آداب العلم", "en": "Ethics of knowledge" }, { "fr": "Spiritualité", "ar": "التزكية", "en": "Spirituality" }]
+    },
+    {
+      "slug": "aicha-diop", "teacher": "aicha-diop", "name": "Aïcha Diop", "name_ar": "عائشة جوب", "monogram": "ع", "sort_order": 20,
+      "honorific": { "fr": "Oustaza", "ar": "الأستاذة", "en": "Oustaza" },
+      "bio": { "fr": "Enseignante de Coran, elle partage des méthodes concrètes pour lire et comprendre.", "ar": "أستاذة القرآن، تقدّم مناهج عملية للتلاوة والفهم.", "en": "A Qur'an teacher who shares practical methods to recite and understand." },
+      "topics": [{ "fr": "Coran", "ar": "القرآن", "en": "Qur'an" }, { "fr": "Méthodes d'apprentissage", "ar": "مناهج التعلّم", "en": "Learning methods" }]
+    },
+    {
+      "slug": "ibrahima-ndiaye", "teacher": "ibrahima-ndiaye", "name": "Ibrahima Ndiaye", "name_ar": "إبراهيما انجاي", "monogram": "إ", "sort_order": 30,
+      "honorific": { "fr": "Oustaz", "ar": "الأستاذ", "en": "Oustaz" },
+      "bio": { "fr": "Professeur de langue arabe, il intervient sur l'apprentissage de l'arabe à l'âge adulte.", "ar": "أستاذ اللغة العربية، يتحدّث عن تعلّم العربية في سنّ الرشد.", "en": "An Arabic teacher who speaks about learning Arabic as an adult." },
+      "topics": [{ "fr": "Langue arabe", "ar": "اللغة العربية", "en": "Arabic language" }]
+    },
+    {
+      "slug": "seynabou-mbaye", "teacher": "seynabou-mbaye", "name": "Seynabou Mbaye", "name_ar": "سينابو امباي", "monogram": "س", "sort_order": 40,
+      "honorific": { "fr": "Oustaza", "ar": "الأستاذة", "en": "Oustaza" },
+      "bio": { "fr": "Elle aborde la sīra et la famille sous l'angle de la transmission.", "ar": "تتناول السيرة والأسرة من زاوية نقل القيم.", "en": "She approaches the sīra and the family through the lens of transmission." },
+      "topics": [{ "fr": "Sīra", "ar": "السيرة", "en": "Sīra" }, { "fr": "Famille", "ar": "الأسرة", "en": "Family" }]
+    }
+  ],
+  "conferences": [
+    {
+      "slug": "le-savoir-une-lumiere", "speaker": "abdoulaye-kane", "theme": "sciences", "starts_at": "2027-01-09T19:00:00Z", "duration_min": 75,
+      "title": { "fr": "Le savoir, une lumière qui se transmet", "ar": "العلم نورٌ يُتوارَث", "en": "Knowledge, a light passed on" },
+      "summary": { "fr": "Pourquoi et comment transmettre ce que l'on apprend : la responsabilité de l'étudiant envers le savoir.", "ar": "لماذا وكيف ننقل ما نتعلّمه: مسؤولية طالب العلم تجاه العلم.", "en": "Why and how to pass on what we learn: the student's responsibility towards knowledge." }
+    },
+    {
+      "slug": "les-mots-du-coran", "speaker": "aicha-diop", "theme": "quran", "starts_at": "2027-02-13T19:00:00Z", "duration_min": 60,
+      "title": { "fr": "Les mots du Coran : comprendre ce que l'on récite", "ar": "كلمات القرآن: فهم ما نتلوه", "en": "The words of the Qur'an: understanding what we recite" },
+      "summary": { "fr": "Une méthode simple pour comprendre le vocabulaire le plus fréquent du Coran.", "ar": "منهج بسيط لفهم المفردات الأكثر تكرارًا في القرآن.", "en": "A simple method to understand the Qur'an's most frequent vocabulary." }
+    },
+    {
+      "slug": "la-sira-ecole-de-patience", "speaker": "seynabou-mbaye", "theme": "sciences", "starts_at": "2027-03-13T19:00:00Z", "duration_min": 60,
+      "title": { "fr": "La Sīra, école de patience", "ar": "السيرة مدرسة الصبر", "en": "The Sīra, a school of patience" },
+      "summary": { "fr": "Ce que la vie du Prophète ﷺ enseigne sur la patience face aux épreuves.", "ar": "ما تعلّمنا إياه سيرة النبي ﷺ عن الصبر على الابتلاء.", "en": "What the life of the Prophet ﷺ teaches about patience in hardship." }
+    },
+    {
+      "slug": "ethique-de-l-etudiant", "speaker": "abdoulaye-kane", "theme": "sciences", "starts_at": "2026-11-14T19:00:00Z", "duration_min": 72,
+      "title": { "fr": "L'éthique de l'étudiant en sciences", "ar": "آداب طالب العلم", "en": "The etiquette of the student" },
+      "summary": { "fr": "Les qualités à cultiver pour apprendre avec profit : intention, patience, humilité.", "ar": "الصفات التي ينبغي التحلّي بها للتعلّم النافع: النية والصبر والتواضع.", "en": "Qualities to cultivate to learn fruitfully: intention, patience, humility." },
+      "quiz": {
+        "prompt": { "fr": "Selon la conférence, par quoi commence la quête du savoir ?", "ar": "بحسب المحاضرة، بمَ يبدأ طلب العلم؟", "en": "According to the lecture, what does the pursuit of knowledge begin with?" },
+        "options": [
+          { "fr": "La sincérité de l'intention", "ar": "إخلاص النية", "en": "Sincerity of intention" },
+          { "fr": "L'achat de nombreux livres", "ar": "شراء الكثير من الكتب", "en": "Buying many books" },
+          { "fr": "La mémorisation intensive", "ar": "الحفظ المكثّف", "en": "Intensive memorisation" }
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "slug": "lire-le-coran-avec-comprehension", "speaker": "aicha-diop", "theme": "quran", "starts_at": "2026-10-10T18:00:00Z", "duration_min": 58,
+      "title": { "fr": "Lire le Coran avec compréhension", "ar": "تلاوة القرآن بتدبّر", "en": "Reading the Qur'an with reflection" },
+      "summary": { "fr": "Passer de la lecture correcte à la lecture comprise : méthodes et étapes.", "ar": "من التلاوة الصحيحة إلى التلاوة المتدبَّرة: مناهج ومراحل.", "en": "Moving from correct recitation to understood recitation: methods and steps." },
+      "quiz": {
+        "prompt": { "fr": "Quel premier pas la conférence propose-t-elle ?", "ar": "ما الخطوة الأولى التي اقترحتها المحاضرة؟", "en": "What first step does the lecture suggest?" },
+        "options": [
+          { "fr": "Apprendre le sens des mots les plus fréquents", "ar": "تعلّم معاني الكلمات الأكثر تكرارًا", "en": "Learn the meaning of the most frequent words" },
+          { "fr": "Lire le plus vite possible", "ar": "القراءة بأسرع ما يمكن", "en": "Read as fast as possible" },
+          { "fr": "Éviter toute traduction", "ar": "تجنّب كل ترجمة", "en": "Avoid any translation" }
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "slug": "arabe-cle-des-sciences", "speaker": "ibrahima-ndiaye", "theme": "language", "starts_at": "2026-09-12T18:00:00Z", "duration_min": 65,
+      "title": { "fr": "La langue arabe, clé des sciences", "ar": "اللغة العربية مفتاح العلوم", "en": "Arabic, the key to the sciences" },
+      "summary": { "fr": "Pourquoi l'étude de l'arabe ouvre l'accès direct aux textes de référence.", "ar": "لماذا تفتح دراسة العربية الطريق المباشر إلى النصوص المرجعية.", "en": "Why studying Arabic opens direct access to the reference texts." },
+      "quiz": {
+        "prompt": { "fr": "Pourquoi l'arabe est-il présenté comme la clé des sciences ?", "ar": "لماذا قُدِّمت العربية على أنها مفتاح العلوم؟", "en": "Why is Arabic presented as the key to the sciences?" },
+        "options": [
+          { "fr": "Les textes de référence sont en arabe", "ar": "لأن النصوص المرجعية بالعربية", "en": "The reference texts are in Arabic" },
+          { "fr": "C'est une langue facile", "ar": "لأنها لغة سهلة", "en": "It is an easy language" },
+          { "fr": "Pour voyager", "ar": "من أجل السفر", "en": "To travel" }
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "slug": "la-famille-premiere-ecole", "speaker": "seynabou-mbaye", "theme": "society", "starts_at": "2026-06-13T18:00:00Z", "duration_min": 70,
+      "title": { "fr": "La famille, première école", "ar": "الأسرة، المدرسة الأولى", "en": "The family, the first school" },
+      "summary": { "fr": "Le rôle des parents dans la transmission des valeurs et du savoir.", "ar": "دور الوالدين في نقل القيم والعلم.", "en": "The role of parents in passing on values and knowledge." }
+    },
+    {
+      "slug": "apprendre-l-arabe-adulte", "speaker": "ibrahima-ndiaye", "theme": "language", "starts_at": "2026-02-07T19:00:00Z", "duration_min": 55,
+      "title": { "fr": "Apprendre l'arabe à l'âge adulte", "ar": "تعلّم العربية في سنّ الرشد", "en": "Learning Arabic as an adult" },
+      "summary": { "fr": "Obstacles fréquents et conseils pratiques pour progresser durablement.", "ar": "العقبات الشائعة ونصائح عملية للتقدّم بثبات.", "en": "Common obstacles and practical tips for lasting progress." }
+    },
+    {
+      "slug": "se-preparer-au-ramadan", "speaker": "abdoulaye-kane", "theme": "sciences", "starts_at": "2026-01-10T19:00:00Z", "duration_min": 60,
+      "title": { "fr": "Se préparer au Ramadan", "ar": "الاستعداد لرمضان", "en": "Preparing for Ramadan" },
+      "summary": { "fr": "Comment se préparer spirituellement et pratiquement au mois de Ramadan.", "ar": "كيف نستعدّ روحيًّا وعمليًّا لشهر رمضان.", "en": "How to prepare spiritually and practically for the month of Ramadan." }
+    }
+  ],
+  "defaultQuestions": [
+    { "kind": "rating", "prompt": { "fr": "Comment évaluez-vous cette conférence ?", "ar": "كيف تقيّم هذه المحاضرة؟", "en": "How would you rate this lecture?" } },
+    { "kind": "choice", "prompt": { "fr": "La conférence était-elle claire ?", "ar": "هل كانت المحاضرة واضحة؟", "en": "Was the lecture clear?" },
+      "options": [{ "fr": "Très claire", "ar": "واضحة جدًّا", "en": "Very clear" }, { "fr": "Claire", "ar": "واضحة", "en": "Clear" }, { "fr": "Difficile à suivre", "ar": "صعبة المتابعة", "en": "Hard to follow" }] },
+    { "kind": "text", "prompt": { "fr": "Quel thème aimeriez-vous voir abordé lors d'une prochaine conférence ?", "ar": "ما الموضوع الذي تودّ أن يُتناول في محاضرة قادمة؟", "en": "Which topic would you like a future lecture to cover?" } }
+  ]
+}

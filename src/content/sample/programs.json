@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "arabe-parcours-complet", "discipline_id": "arabic", "sort_order": 10,
+    "title": { "fr": "Langue arabe — parcours complet", "ar": "اللغة العربية — المسار الكامل", "en": "Arabic — complete path" },
+    "summary": { "fr": "De l'alphabet à la lecture autonome de textes classiques, en quatre niveaux.", "ar": "من الحروف إلى القراءة المستقلّة للنصوص التراثية، في أربعة مستويات.", "en": "From the alphabet to independent reading of classical texts, across four levels." },
+    "objectives": [
+      { "fr": "Lire et écrire avec aisance", "ar": "القراءة والكتابة بسهولة", "en": "Read and write with ease" },
+      { "fr": "Maîtriser la grammaire et la morphologie", "ar": "إتقان النحو والصرف", "en": "Master grammar and morphology" },
+      { "fr": "Comprendre et s'exprimer à l'écrit comme à l'oral", "ar": "الفهم والتعبير كتابةً وشفهيًا", "en": "Understand and express yourself in writing and speech" }
+    ],
+    "rhythm": { "fr": "2 séances par semaine", "ar": "حصّتان في الأسبوع", "en": "2 sessions a week" },
+    "levels": [1, 2, 3, 4], "formats": ["individual", "pair", "group"], "teachers": ["ibrahima-ndiaye", "seynabou-mbaye"]
+  },
+  {
+    "slug": "arabe-enfants", "discipline_id": "arabic", "sort_order": 20,
+    "title": { "fr": "Arabe pour enfants", "ar": "العربية للأطفال", "en": "Arabic for children" },
+    "summary": { "fr": "Un éveil ludique à la langue arabe pour les 6–12 ans, avec suivi des parents.", "ar": "تعلّم ممتع للّغة العربية للأطفال من 6 إلى 12 سنة، مع متابعة الأولياء.", "en": "A playful introduction to Arabic for ages 6–12, with parent follow-up." },
+    "objectives": [
+      { "fr": "Reconnaître les lettres et les sons", "ar": "التعرّف على الحروف والأصوات", "en": "Recognise letters and sounds" },
+      { "fr": "Lire des mots et de courtes phrases", "ar": "قراءة كلمات وجمل قصيرة", "en": "Read words and short sentences" },
+      { "fr": "Acquérir un vocabulaire du quotidien", "ar": "اكتساب مفردات الحياة اليومية", "en": "Build everyday vocabulary" }
+    ],
+    "rhythm": { "fr": "1 séance par semaine", "ar": "حصّة واحدة في الأسبوع", "en": "1 session a week" },
+    "levels": [1, 2], "formats": ["pair", "group"], "teachers": ["khadija-fall"]
+  },
+  {
+    "slug": "tajwid-lecture", "discipline_id": "quran", "sort_order": 30,
+    "title": { "fr": "Tajwid & lecture du Coran", "ar": "التجويد وتلاوة القرآن", "en": "Tajwid & Qur'an recitation" },
+    "summary": { "fr": "Apprendre à lire le Coran correctement, règle après règle, avec correction en direct.", "ar": "تعلّم تلاوة القرآن تلاوةً صحيحة، حكمًا بعد حكم، مع تصحيح مباشر.", "en": "Learn to recite the Qur'an correctly, rule by rule, with live correction." },
+    "objectives": [
+      { "fr": "Prononcer chaque lettre depuis son point d'articulation", "ar": "نطق كل حرف من مخرجه", "en": "Pronounce each letter from its point of articulation" },
+      { "fr": "Appliquer les règles du tajwid", "ar": "تطبيق أحكام التجويد", "en": "Apply the rules of tajwid" },
+      { "fr": "Lire de façon fluide et posée", "ar": "القراءة بانسياب وتأنٍّ", "en": "Read fluently and calmly" }
+    ],
+    "rhythm": { "fr": "2 séances par semaine", "ar": "حصّتان في الأسبوع", "en": "2 sessions a week" },
+    "levels": [1, 2, 3, 4], "formats": ["individual", "pair"], "teachers": ["aicha-diop"]
+  },
+  {
+    "slug": "memorisation-hifz", "discipline_id": "quran", "sort_order": 40,
+    "title": { "fr": "Mémorisation du Coran (hifz)", "ar": "حفظ القرآن الكريم", "en": "Qur'an memorisation (hifz)" },
+    "summary": { "fr": "Un programme de mémorisation personnalisé, avec plan de révision et récitation régulière.", "ar": "برنامج حفظ مخصّص، مع خطة مراجعة وتسميع منتظم.", "en": "A personalised memorisation programme with a revision plan and regular recitation." },
+    "objectives": [
+      { "fr": "Fixer un objectif réaliste", "ar": "تحديد هدف واقعي", "en": "Set a realistic goal" },
+      { "fr": "Mémoriser avec méthode", "ar": "الحفظ بمنهجية", "en": "Memorise methodically" },
+      { "fr": "Consolider par la révision", "ar": "التثبيت بالمراجعة", "en": "Consolidate through revision" }
+    ],
+    "rhythm": { "fr": "3 séances par semaine", "ar": "ثلاث حصص في الأسبوع", "en": "3 sessions a week" },
+    "levels": [1, 2, 3, 4], "formats": ["individual"], "teachers": ["aicha-diop", "khadija-fall"]
+  },
+  {
+    "slug": "fondamentaux-sciences-islamiques", "discipline_id": "islamic_sciences", "sort_order": 50,
+    "title": { "fr": "Fondamentaux des sciences islamiques", "ar": "أساسيات العلوم الإسلامية", "en": "Foundations of the Islamic sciences" },
+    "summary": { "fr": "Fiqh, ʿaqīda et sīra : les bases essentielles, étudiées à partir des textes.", "ar": "الفقه والعقيدة والسيرة: الأسس الضرورية، تُدرَس انطلاقًا من النصوص.", "en": "Fiqh, ʿaqīda and sīra: the essential foundations, studied from the texts." },
+    "objectives": [
+      { "fr": "Connaître les règles de la pratique quotidienne", "ar": "معرفة أحكام العبادات اليومية", "en": "Know the rules of daily practice" },
+      { "fr": "Comprendre les fondements de la croyance", "ar": "فهم أصول العقيدة", "en": "Understand the foundations of belief" },
+      { "fr": "Découvrir la vie du Prophète ﷺ", "ar": "التعرّف على سيرة النبي ﷺ", "en": "Discover the life of the Prophet ﷺ" }
+    ],
+    "rhythm": { "fr": "1 séance par semaine", "ar": "حصّة واحدة في الأسبوع", "en": "1 session a week" },
+    "levels": [1, 2, 3], "formats": ["group"], "teachers": ["moustapha-sall"]
+  },
+  {
+    "slug": "hadith-ethique", "discipline_id": "islamic_sciences", "sort_order": 60,
+    "title": { "fr": "Hadith & éthique de l'étudiant", "ar": "الحديث وآداب طالب العلم", "en": "Hadith & the student's ethics" },
+    "summary": { "fr": "Pour les niveaux avancés : étude commentée de recueils de hadiths et de l'éthique du savoir.", "ar": "للمستويات المتقدّمة: دراسة مشروحة لمجموعات من الأحاديث ولآداب العلم.", "en": "For advanced levels: annotated study of hadith collections and the ethics of knowledge." },
+    "objectives": [
+      { "fr": "Étudier des hadiths commentés", "ar": "دراسة أحاديث مشروحة", "en": "Study annotated hadiths" },
+      { "fr": "Acquérir les règles de base de la science du hadith", "ar": "اكتساب القواعد الأساسية لعلم الحديث", "en": "Learn the basic rules of hadith science" },
+      { "fr": "Cultiver l'éthique de l'étudiant", "ar": "التحلّي بآداب طالب العلم", "en": "Cultivate the student's ethics" }
+    ],
+    "rhythm": { "fr": "1 séance par semaine", "ar": "حصّة واحدة في الأسبوع", "en": "1 session a week" },
+    "levels": [3, 4], "formats": ["group"], "teachers": ["abdoulaye-kane"]
+  }
+]
