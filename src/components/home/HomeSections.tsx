@@ -151,7 +151,7 @@ export function HomeAbout({ locale, t }: Base) {
         </Reveal>
         <div>
           <Reveal as="p" className={`text-[1.12rem] leading-[1.8] text-ink-600 ${locale === "ar" ? "" : "first-letter:float-start first-letter:me-3 first-letter:font-display first-letter:text-[4.2rem] first-letter:leading-[.85] first-letter:text-gold-600"}`}>{a.body}</Reveal>
-          <div className="mt-12 grid gap-px overflow-hidden rounded-2xl bg-gold/25 sm:grid-cols-3">
+          <div className="mt-12 grid gap-px overflow-hidden rounded-2xl bg-gold/25 sm:grid-cols-2">
             {a.pillars.map(([title, alt, d], i) => (
               <Reveal key={title} delay={i * 120} className="group bg-parchment p-6 transition-colors duration-500 hover:bg-emerald">
                 <span className="font-display text-[.85rem] text-gold-600 group-hover:text-gold-300" dir="ltr">{String(i + 1).padStart(2, "0")}</span>
