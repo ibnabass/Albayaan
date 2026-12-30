@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 
-/** Académie Al-Bayan — design tokens « Manuscrit Contemporain » */
+/** Academy Al Qalam — design tokens « Manuscrit Contemporain » */
 const config: Config = {
   content: ["./src/**/*.{ts,tsx,js,jsx}"],
   theme: {

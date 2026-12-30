@@ -1,5 +1,5 @@
 -- ============================================================================
--- Académie Al-Bayan — Phase 4 : espace enseignant
+-- Academy Al Qalam — Phase 4 : espace enseignant
 -- Supports de cours, devoirs & copies, suivi pédagogique, suivi de récitation, annonces de groupe.
 -- Fichiers : bucket privé "course" (chemins groups/<group_id>/...), téléversement direct par URL signée
 -- préparée côté serveur, lecture par URL signée courte après contrôle des droits.

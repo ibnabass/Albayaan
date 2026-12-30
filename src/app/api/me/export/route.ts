@@ -9,7 +9,7 @@ export async function GET() {
   const supabase = await createClient();
   if (!supabase) {
     return new NextResponse(JSON.stringify({ demo: true, note: "Exemple : en production, ce fichier contient toutes vos données personnelles." }, null, 2), {
-      headers: { "content-type": "application/json; charset=utf-8", "content-disposition": 'attachment; filename="albayan-mes-donnees.json"', "cache-control": "no-store" },
+      headers: { "content-type": "application/json; charset=utf-8", "content-disposition": 'attachment; filename="alqalam-mes-donnees.json"', "cache-control": "no-store" },
     });
   }
   const { data: { user } } = await supabase.auth.getUser();
@@ -19,6 +19,6 @@ export async function GET() {
   if (error) return NextResponse.json({ error: "export failed" }, { status: 500 });
   const day = new Date().toISOString().slice(0, 10);
   return new NextResponse(JSON.stringify(data, null, 2), {
-    headers: { "content-type": "application/json; charset=utf-8", "content-disposition": `attachment; filename="albayan-mes-donnees-${day}.json"`, "cache-control": "no-store" },
+    headers: { "content-type": "application/json; charset=utf-8", "content-disposition": `attachment; filename="alqalam-mes-donnees-${day}.json"`, "cache-control": "no-store" },
   });
 }

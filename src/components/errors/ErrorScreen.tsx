@@ -36,7 +36,7 @@ export function ErrorScreen({ locale, kind, digest, onRetry }: { locale: Locale;
         </div>
         {digest && <p className="mt-10 text-[.78rem] text-ink-400">{t.ref} <span dir="ltr" className="font-mono">{digest}</span></p>}
       </div>
-      <p aria-hidden="true" className="pointer-events-none absolute -bottom-[.3em] left-0 right-0 select-none text-center font-amiri text-[clamp(6rem,22vw,16rem)] leading-none text-emerald/[.05]">البيان</p>
+      <p aria-hidden="true" className="pointer-events-none absolute -bottom-[.3em] left-0 right-0 select-none text-center font-amiri text-[clamp(6rem,22vw,16rem)] leading-none text-emerald/[.05]">القلم</p>
     </main>
   );
 }

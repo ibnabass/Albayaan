@@ -1,4 +1,4 @@
-/* Service worker — Académie Al-Bayan (application installable)
+/* Service worker — Academy Al Qalam (application installable)
  *
  *  · Fichiers statiques de Next.js (/_next/static, nommés par empreinte) et icônes : cache d'abord.
  *  · Pages : réseau d'abord ; en cas de coupure, dernière version consultée, sinon page « hors ligne ».
@@ -98,8 +98,8 @@ self.addEventListener("fetch", (event) => {
 // ── Notifications push ────────────────────────────────────────────
 self.addEventListener("push", (event) => {
   let p = {};
-  try { p = event.data ? event.data.json() : {}; } catch { p = { title: "Académie Al-Bayan", body: event.data ? event.data.text() : "" }; }
-  event.waitUntil(self.registration.showNotification(p.title || "Académie Al-Bayan", {
+  try { p = event.data ? event.data.json() : {}; } catch { p = { title: "Academy Al Qalam", body: event.data ? event.data.text() : "" }; }
+  event.waitUntil(self.registration.showNotification(p.title || "Academy Al Qalam", {
     body: p.body || "",
     icon: "/icons/icon-192.png",
     badge: "/icons/badge-96.png",

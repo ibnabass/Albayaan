@@ -1,7 +1,7 @@
 "use client";
 /* Prototype du tableau de bord apprenant (étape 2) — données d'exemple. À brancher sur Supabase en phase 5 ; non routé pour l'instant. */
 /**
- * ACADÉMIE AL-BAYAN — أكاديمية البيان
+ * ACADEMY AL QALAM — أكاديمية القلم
  * Étape 2 : Espace Apprenant — Tableau de bord
  * Stack : React 18 · Tailwind CSS 3 · lucide-react  (même charte que la page d'accueil)
  */
@@ -52,7 +52,7 @@ const EXAM_DATE = new Date("2026-12-22T18:00:00Z");
 
 const D = {
   fr: {
-    dir: "ltr", locale: "fr-FR", brand: "Académie Al-Bayan",
+    dir: "ltr", locale: "fr-FR", brand: "Academy Al Qalam",
     nav: { dashboard: "Tableau de bord", courses: "Mes cours", schedule: "Emploi du temps", materials: "Supports", exams: "Évaluations", certs: "Attestations", library: "Bibliothèque", minbar: "Al-Minbar", messages: "Messagerie", payments: "Paiements", profile: "Profil", logout: "Déconnexion", space: "Espace apprenant", learn: "Apprendre", resources: "Ressources", account: "Compte" },
     user: "Fatou Sow", greet: "As-salāmu ʿalaykum,", first: "Fatou", sub: "Voici où vous en êtes aujourd'hui.", sample: "Données d'exemple", search: "Rechercher un cours, un support…",
     courses: { ar: ["Langue arabe", "Fondamental"], qu: ["Coran — Tajwid", "Niveau 2"], sc: ["Sciences islamiques", "Initiation"] },
@@ -67,7 +67,7 @@ const D = {
     mat: { title: "Supports récents", filters: ["Tous", "PDF", "Audios", "Vidéos"], isNew: "Nouveau", open: "Ouvrir", all: "Tous les supports", items: ["Fiche — la phrase nominale", "Récitation modèle — sourate Al-Mulk", "Replay — Fiqh de la prière (1)", "Tableau des règles du tajwid", "Manuel du niveau Fondamental — ch. 7"] },
     exams: { title: "Évaluations", upcoming: "Prochain examen", exam: "Examen de fin de niveau — Langue arabe", results: "Derniers résultats", items: [["Quiz — nūn sākin et tanwīn", "17/20"], ["Contrôle — la phrase nominale", "15,5/20"], ["Questionnaire Al-Minbar — novembre", "9/10"]] },
     certs: { title: "Mes attestations", obtained: "Obtenue le", progress: "En cours", preview: "Voir l'attestation", remaining: "à terminer", lvls: ["Initiation", "Niveau 1", "Initiation"] },
-    cert: { heading: "Attestation de réussite", certifies: "L'Académie Al-Bayan atteste que", done: "a suivi avec succès le niveau", in: "en", on: "Fait le", dir: "La direction pédagogique", ref: "L'enseignant référent", download: "Télécharger le PDF", close: "Fermer", notice: "Le téléchargement sera disponible après l'intégration back-end.", no: "N°" },
+    cert: { heading: "Attestation de réussite", certifies: "L'Academy Al Qalam atteste que", done: "a suivi avec succès le niveau", in: "en", on: "Fait le", dir: "La direction pédagogique", ref: "L'enseignant référent", download: "Télécharger le PDF", close: "Fermer", notice: "Le téléchargement sera disponible après l'intégration back-end.", no: "N°" },
     notif: { title: "Notifications", markAll: "Tout marquer comme lu", items: ["Rappel : cours de Tajwid aujourd'hui à 18:30", "Oustaza Aïcha Diop a déposé un nouvel audio", "Reçu disponible — abonnement de décembre", "Al-Minbar : conférence du 9 janvier, inscriptions ouvertes"], times: ["il y a 2 h", "hier", "3 déc.", "1 déc."] },
     subs: { title: "Mon abonnement", plan: "Formule trimestrielle", active: "Active jusqu'au", receipts: "Factures & reçus" },
     att: { title: "Présences", present: "Présent", absent: "Absence justifiée", last: "12 dernières séances" },
@@ -76,7 +76,7 @@ const D = {
     short: { dashboard: "Accueil", schedule: "Agenda", certs: "Attestations" },
   },
   ar: {
-    dir: "rtl", locale: "ar-u-nu-latn", brand: "أكاديمية البيان",
+    dir: "rtl", locale: "ar-u-nu-latn", brand: "أكاديمية القلم",
     nav: { dashboard: "لوحة القيادة", courses: "دروسي", schedule: "الجدول الزمني", materials: "الوسائل", exams: "التقييمات", certs: "الشهادات", library: "المكتبة", minbar: "المنبر", messages: "الرسائل", payments: "المدفوعات", profile: "الملف الشخصي", logout: "تسجيل الخروج", space: "فضاء المتعلّم", learn: "التعلّم", resources: "الموارد", account: "الحساب" },
     user: "فاتو سو", greet: "السلام عليكم،", first: "فاتو", sub: "هذا ما وصلتِ إليه اليوم.", sample: "بيانات توضيحية", search: "ابحث عن درس أو وسيلة…",
     courses: { ar: ["اللغة العربية", "أساسي"], qu: ["القرآن — التجويد", "المستوى الثاني"], sc: ["العلوم الإسلامية", "تمهيدي"] },
@@ -91,7 +91,7 @@ const D = {
     mat: { title: "أحدث الوسائل", filters: ["الكل", "PDF", "صوتيات", "فيديوهات"], isNew: "جديد", open: "فتح", all: "كل الوسائل", items: ["بطاقة — الجملة الاسمية", "تلاوة نموذجية — سورة الملك", "تسجيل — فقه الصلاة (1)", "جدول أحكام التجويد", "كتاب المستوى الأساسي — الفصل 7"] },
     exams: { title: "التقييمات", upcoming: "الامتحان القادم", exam: "امتحان نهاية المستوى — اللغة العربية", results: "آخر النتائج", items: [["اختبار قصير — النون الساكنة والتنوين", "17/20"], ["فرض — الجملة الاسمية", "15,5/20"], ["استبيان المنبر — نوفمبر", "9/10"]] },
     certs: { title: "شهاداتي", obtained: "بتاريخ", progress: "قيد الإنجاز", preview: "عرض الشهادة", remaining: "متبقٍّ", lvls: ["تمهيدي", "المستوى الأول", "تمهيدي"] },
-    cert: { heading: "شهادة نجاح", certifies: "تشهد أكاديمية البيان أنّ", done: "قد أتمّت بنجاح مستوى", in: "في", on: "حُرّرت بتاريخ", dir: "الإدارة التربوية", ref: "الأستاذ المرجعي", download: "تحميل PDF", close: "إغلاق", notice: "سيُتاح التحميل بعد ربط الواجهة الخلفية.", no: "رقم" },
+    cert: { heading: "شهادة نجاح", certifies: "تشهد أكاديمية القلم أنّ", done: "قد أتمّت بنجاح مستوى", in: "في", on: "حُرّرت بتاريخ", dir: "الإدارة التربوية", ref: "الأستاذ المرجعي", download: "تحميل PDF", close: "إغلاق", notice: "سيُتاح التحميل بعد ربط الواجهة الخلفية.", no: "رقم" },
     notif: { title: "الإشعارات", markAll: "تعليم الكل كمقروء", items: ["تذكير: درس التجويد اليوم على الساعة 18:30", "أودعت الأستاذة عائشة جوب تسجيلًا صوتيًا جديدًا", "إيصال متاح — اشتراك ديسمبر", "المنبر: محاضرة 9 يناير، التسجيل مفتوح"], times: ["منذ ساعتين", "أمس", "3 ديسمبر", "1 ديسمبر"] },
     subs: { title: "اشتراكي", plan: "الاشتراك الفصلي", active: "ساري حتى", receipts: "الفواتير والإيصالات" },
     att: { title: "الحضور", present: "حاضر", absent: "غياب مبرَّر", last: "آخر 12 حصّة" },
@@ -100,7 +100,7 @@ const D = {
     short: { dashboard: "الرئيسية", schedule: "الجدول", profile: "ملفي" },
   },
   en: {
-    dir: "ltr", locale: "en-GB", brand: "Al-Bayan Academy",
+    dir: "ltr", locale: "en-GB", brand: "Academy Al Qalam",
     nav: { dashboard: "Dashboard", courses: "My courses", schedule: "Timetable", materials: "Materials", exams: "Assessments", certs: "Certificates", library: "Library", minbar: "Al-Minbar", messages: "Messages", payments: "Payments", profile: "Profile", logout: "Sign out", space: "Learner space", learn: "Learn", resources: "Resources", account: "Account" },
     user: "Fatou Sow", greet: "As-salāmu ʿalaykum,", first: "Fatou", sub: "Here is where you stand today.", sample: "Sample data", search: "Search a course or material…",
     courses: { ar: ["Arabic language", "Foundation"], qu: ["Qur'an — Tajwid", "Level 2"], sc: ["Islamic sciences", "Starter"] },
@@ -115,7 +115,7 @@ const D = {
     mat: { title: "Recent materials", filters: ["All", "PDF", "Audio", "Video"], isNew: "New", open: "Open", all: "All materials", items: ["Sheet — the nominal sentence", "Model recitation — Surat al-Mulk", "Replay — Fiqh of prayer (1)", "Tajwid rules chart", "Foundation level textbook — ch. 7"] },
     exams: { title: "Assessments", upcoming: "Next exam", exam: "End-of-level exam — Arabic language", results: "Latest results", items: [["Quiz — nūn sākin and tanwīn", "17/20"], ["Test — the nominal sentence", "15.5/20"], ["Al-Minbar questionnaire — November", "9/10"]] },
     certs: { title: "My certificates", obtained: "Earned on", progress: "In progress", preview: "View certificate", remaining: "to go", lvls: ["Starter", "Level 1", "Starter"] },
-    cert: { heading: "Certificate of achievement", certifies: "Al-Bayan Academy certifies that", done: "has successfully completed the level", in: "in", on: "Issued on", dir: "Academic direction", ref: "Lead teacher", download: "Download PDF", close: "Close", notice: "Download will be available after back-end integration.", no: "No." },
+    cert: { heading: "Certificate of achievement", certifies: "Academy Al Qalam certifies that", done: "has successfully completed the level", in: "in", on: "Issued on", dir: "Academic direction", ref: "Lead teacher", download: "Download PDF", close: "Close", notice: "Download will be available after back-end integration.", no: "No." },
     notif: { title: "Notifications", markAll: "Mark all as read", items: ["Reminder: Tajwid lesson today at 18:30", "Oustaza Aïcha Diop uploaded a new audio", "Receipt available — December subscription", "Al-Minbar: 9 January lecture, registration open"], times: ["2 h ago", "yesterday", "3 Dec", "1 Dec"] },
     subs: { title: "My subscription", plan: "Quarterly plan", active: "Active until", receipts: "Invoices & receipts" },
     att: { title: "Attendance", present: "Present", absent: "Excused absence", last: "Last 12 sessions" },
@@ -236,7 +236,7 @@ function Sidebar({ t, active, go }) {
       <div className="relative flex items-center gap-3 px-6 pb-6 pt-7">
         <span className="arch-sm grid h-11 w-10 place-items-center bg-parchment/10"><Khatam className="h-6 w-6 text-gold" sw={1.4} /></span>
         <span className="leading-none">
-          <span className="block whitespace-nowrap font-amiri text-[1.3rem] text-gold-300">أكاديمية البيان</span>
+          <span className="block whitespace-nowrap font-amiri text-[1.3rem] text-gold-300">أكاديمية القلم</span>
           <span className="mt-1 block text-[.78rem] text-parchment/55">{t.nav.space}</span>
         </span>
       </div>
@@ -757,7 +757,7 @@ function CertificateModal({ t, idx, onClose, toast }) {
                 <ArchLine className="text-gold/70" inset={5} />
                 <Khatam className="h-9 w-9 text-gold" sw={1.3} />
               </div>
-              <p className="relative mt-3 font-amiri text-[1.35rem] text-emerald">أكاديمية البيان</p>
+              <p className="relative mt-3 font-amiri text-[1.35rem] text-emerald">أكاديمية القلم</p>
               <h3 className="relative mt-3 font-display text-[clamp(1.6rem,4vw,2.3rem)] text-ink">{t.cert.heading}</h3>
               {t.dir === "ltr" && <p className="relative font-amiri text-[1.15rem] text-gold-600">شهادة نجاح</p>}
               <p className="relative mt-5 text-[.92rem] text-ink-600">{t.cert.certifies}</p>
@@ -767,7 +767,7 @@ function CertificateModal({ t, idx, onClose, toast }) {
               <div className="relative mt-8 grid grid-cols-[1fr_auto_1fr] items-end gap-4 text-[.78rem] text-ink-400">
                 <div><div className="mx-auto mb-1.5 h-px w-full max-w-[150px] bg-ink/25" />{t.cert.dir}</div>
                 <div className="relative grid h-[74px] w-[74px] place-items-center rounded-full bg-gold/90 text-ink shadow-leaf">
-                  <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full animate-spinSlow"><defs><path id="seal" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0" /></defs><text fontSize="9" fill="#1E201D" letterSpacing="2"><textPath href="#seal">AL-BAYAN · البيان · AL-BAYAN · البيان ·</textPath></text></svg>
+                  <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full animate-spinSlow"><defs><path id="seal" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0" /></defs><text fontSize="9" fill="#1E201D" letterSpacing="2"><textPath href="#seal">AL QALAM · القلم · AL QALAM · القلم ·</textPath></text></svg>
                   <Khatam className="h-7 w-7" sw={1.6} />
                 </div>
                 <div><div className="mx-auto mb-1.5 h-px w-full max-w-[150px] bg-ink/25" />{t.cert.ref}</div>

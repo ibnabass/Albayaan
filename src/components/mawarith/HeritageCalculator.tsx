@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { AlertTriangle, BookOpen, Info, Minus, Plus, Printer, RotateCcw, Scale } from "lucide-react";
+import { BookOpen, Info, Minus, Plus, Printer, RotateCcw, Scale } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
 import { amounts, calculate, HEIR_DEFS, MADHHABS, netEstate, type HeirKey, type Input, type Madhhab, type Result } from "@/lib/mawarith/engine";
@@ -45,7 +45,7 @@ function Fraction({ f, className = "" }: { f: Frac; className?: string }) {
   );
 }
 
-export function HeritageCalculator({ locale, t, programHref }: { locale: Locale; t: T; programHref: string }) {
+export function HeritageCalculator({ locale, t }: { locale: Locale; t: T }) {
   const [madhhab, setMadhhab] = useState<Madhhab>("maliki");
   const [deceased, setDeceased] = useState<Input["deceased"]>("male");
   const [heirs, setHeirs] = useState<Heirs>({});
@@ -225,12 +225,6 @@ export function HeritageCalculator({ locale, t, programHref }: { locale: Locale;
         {result && !result.errors.length && <Explanations t={t} r={result} heirName={heirName} />}
         {compare && !compare[0].errors.length && <Comparison t={t} rs={compare} current={madhhab} heirName={heirName} />}
 
-        <aside className="rounded-[22px] border border-[rgba(155,59,46,.2)] bg-[#FBF3EF] p-5 text-[.86rem] leading-relaxed text-ink-600">
-          <p className="mb-1.5 flex items-center gap-2 font-semibold text-[#8A3428]"><AlertTriangle className="h-4 w-4" />{t.disclaimerTitle}</p>
-          <p>{t.disclaimer}</p>
-          <p className="mt-2 text-[.8rem] text-ink-400">{t.notCovered}</p>
-          <a href={programHref} className="mt-3 inline-flex items-center gap-2 font-medium text-emerald underline-offset-4 hover:underline print:hidden"><BookOpen className="h-4 w-4" />{t.learnMore}</a>
-        </aside>
       </section>
     </div>
   );

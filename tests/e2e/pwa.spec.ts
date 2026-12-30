@@ -53,7 +53,7 @@ test("barre d'onglets de l'application sur téléphone @mobile", async ({ page }
 
 test("page Application et code QR @mobile", async ({ page }) => {
   await page.goto("/fr/application");
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Al-Bayan, dans votre poche");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Al Qalam, dans votre poche");
   await expect(page.getByRole("heading", { name: "Installer en quelques secondes" })).toBeVisible();
   await expect(page.locator("details")).toHaveCount(5);
 });

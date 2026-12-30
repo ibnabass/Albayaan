@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════════════════════════════════
--- Académie Al-Bayan — schéma initial (étape 0)
+-- Academy Al Qalam — schéma initial (étape 0)
 -- Rôles, profils, disciplines/niveaux, tarifs dynamiques, groupes & séances
 -- (formats 1/1, 1/2, 5–10), présences, abonnements, paiements, factures.
 -- ════════════════════════════════════════════════════════════════════

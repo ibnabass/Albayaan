@@ -5,7 +5,7 @@ import { env } from "@/lib/env";
 let client: Stripe | null = null;
 export function stripe() {
   if (!env.stripeSecretKey) throw new Error("STRIPE_SECRET_KEY manquant");
-  client ??= new Stripe(env.stripeSecretKey, { appInfo: { name: "Académie Al-Bayan" } });
+  client ??= new Stripe(env.stripeSecretKey, { appInfo: { name: "Academy Al Qalam" } });
   return client;
 }
 

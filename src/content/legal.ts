@@ -23,7 +23,7 @@ const FR: Record<LegalPage, LegalDoc> = {
         "Base de données, comptes et fichiers : Supabase Inc. — supabase.com. Les données sont hébergées dans un centre de données situé dans l'Union européenne.",
       ] },
       { h: "Propriété intellectuelle", p: [
-        "Les textes, supports de cours, enregistrements, éléments graphiques et la marque « Académie Al-Bayan » sont protégés. Toute reproduction ou diffusion sans autorisation écrite de l'académie est interdite, sauf usage personnel dans le cadre de la formation.",
+        "Les textes, supports de cours, enregistrements, éléments graphiques et la marque « Academy Al Qalam » sont protégés. Toute reproduction ou diffusion sans autorisation écrite de l'académie est interdite, sauf usage personnel dans le cadre de la formation.",
         "Polices de caractères sous licence libre (SIL Open Font License) : Playfair Display, Plus Jakarta Sans, Amiri, IBM Plex Sans Arabic. Icônes : Lucide (licence ISC).",
       ] },
       { h: "Signaler un contenu", p: ["Pour signaler un contenu ou une erreur, écrivez à {email}."] },
@@ -111,7 +111,7 @@ const EN: Record<LegalPage, LegalDoc> = {
         "Database, accounts and files: Supabase Inc. — supabase.com. Data is hosted in a data centre located in the European Union.",
       ] },
       { h: "Intellectual property", p: [
-        "Texts, course materials, recordings, graphic elements and the “Al-Bayan Academy” name are protected. Any reproduction or distribution without the academy's written permission is prohibited, except for personal use within a course.",
+        "Texts, course materials, recordings, graphic elements and the “Academy Al Qalam” name are protected. Any reproduction or distribution without the academy's written permission is prohibited, except for personal use within a course.",
         "Open-licence typefaces (SIL Open Font License): Playfair Display, Plus Jakarta Sans, Amiri, IBM Plex Sans Arabic. Icons: Lucide (ISC licence).",
       ] },
       { h: "Reporting content", p: ["To report content or an error, write to {email}."] },
@@ -199,7 +199,7 @@ const AR: Record<LegalPage, LegalDoc> = {
         "قاعدة البيانات والحسابات والملفات: Supabase Inc. — supabase.com. تُستضاف البيانات في مركز بيانات داخل الاتحاد الأوروبي.",
       ] },
       { h: "الملكية الفكرية", p: [
-        "النصوص والمواد الدراسية والتسجيلات والعناصر الرسومية واسم «أكاديمية البيان» محمية. يُمنع نسخها أو نشرها دون إذن كتابي من الأكاديمية، إلا للاستعمال الشخصي في إطار الدراسة.",
+        "النصوص والمواد الدراسية والتسجيلات والعناصر الرسومية واسم «أكاديمية القلم» محمية. يُمنع نسخها أو نشرها دون إذن كتابي من الأكاديمية، إلا للاستعمال الشخصي في إطار الدراسة.",
         "خطوط برخصة حرة (SIL Open Font License): Playfair Display وPlus Jakarta Sans وAmiri وIBM Plex Sans Arabic. الأيقونات: Lucide (رخصة ISC).",
       ] },
       { h: "الإبلاغ عن محتوى", p: ["للإبلاغ عن محتوى أو خطأ، راسلونا على {email}."] },

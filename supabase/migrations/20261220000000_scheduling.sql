@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════════════════════════════════
--- Académie Al-Bayan — Phase 3 : organisation des cours
+-- Academy Al Qalam — Phase 3 : organisation des cours
 -- Groupes (1/1, 1/2, 5–10) rattachés à une formation et à un enseignant, créneaux hebdomadaires,
 -- fermetures de l'académie, séances générées, classes virtuelles, présences et absences signalées.
 -- ════════════════════════════════════════════════════════════════════

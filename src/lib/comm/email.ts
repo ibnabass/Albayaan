@@ -27,8 +27,8 @@ export function renderEmail(kind: NotificationKind, data: Record<string, unknown
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9F0EB;padding:32px 12px;"><tr><td align="center">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#F7FAF8;border:1px solid rgba(120,138,132,.45);border-radius:20px;overflow:hidden;">
 <tr><td style="background:#0D4A3E;padding:22px 28px;text-align:center;">
-  <div style="font-family:'Amiri',Georgia,serif;font-size:24px;color:#E6CF9C;line-height:1.2;">أكاديمية البيان</div>
-  <div style="font-family:Georgia,serif;font-style:italic;font-size:13px;color:#FBF8F3;opacity:.85;letter-spacing:.5px;">Académie Al-Bayan</div>
+  <div style="font-family:'Amiri',Georgia,serif;font-size:24px;color:#E6CF9C;line-height:1.2;">أكاديمية القلم</div>
+  <div style="font-family:Georgia,serif;font-style:italic;font-size:13px;color:#FBF8F3;opacity:.85;letter-spacing:.5px;">Academy Al Qalam</div>
 </td></tr>
 <tr><td style="padding:30px 30px 8px;font-family:${font};color:#1E201D;text-align:${rtl ? "right" : "left"};">
   <p style="margin:0 0 14px;font-size:15px;color:#6B6B63;">${esc(e.greeting)}</p>

@@ -25,7 +25,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       {/* Données structurées (moteurs de recherche) */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "EducationalOrganization",
-        name: t.site.brand, alternateName: ["Académie Al-Bayan", "أكاديمية البيان", "Al-Bayan Academy"],
+        name: t.site.brand, legalName: t.site.fullName, alternateName: ["Academy Al Qalam", "أكاديمية القلم", "أكاديمية القلم للتربية والتعليم والتكوين"],
         slogan: t.site.slogan, url: `${env.siteUrl}/${locale}`, logo: `${env.siteUrl}/icon.svg`,
         ...(env.contact.email ? { email: env.contact.email } : {}), ...(env.contact.phone ? { telephone: env.contact.phone } : {}),
         knowsLanguage: ["ar", "fr", "en"],

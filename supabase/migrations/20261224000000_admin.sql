@@ -1,5 +1,5 @@
 -- ============================================================================
--- Académie Al-Bayan — Phase 7 : administration complète et statistiques
+-- Academy Al Qalam — Phase 7 : administration complète et statistiques
 -- Comptes et rôles (journalisés), liens parents-enfants, statistiques agrégées,
 -- journal d'administration, espaces de stockage des contenus publics.
 -- ============================================================================

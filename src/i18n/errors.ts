@@ -6,21 +6,21 @@ export const ERRORS: Record<Locale, {
   errKicker: string; errTitle: string; errLead: string; retry: string; ref: string;
 }> = {
   fr: {
-    brand: "Académie Al-Bayan",
+    brand: "Academy Al Qalam",
     nfKicker: "Erreur 404", nfTitle: "Cette page est introuvable", nfLead: "Le lien est peut-être ancien, ou la page a été déplacée. Reprenons depuis un chemin connu.",
     home: "Retour à l'accueil", programs: "Voir les formations", contact: "Nous écrire",
     errKicker: "Incident", errTitle: "Un incident est survenu", errLead: "L'équipe a été prévenue automatiquement. Vous pouvez réessayer dans un instant.",
     retry: "Réessayer", ref: "Référence",
   },
   ar: {
-    brand: "أكاديمية البيان",
+    brand: "أكاديمية القلم",
     nfKicker: "خطأ 404", nfTitle: "هذه الصفحة غير موجودة", nfLead: "ربما الرابط قديم أو نُقلت الصفحة. لنعد من طريق معروف.",
     home: "العودة إلى الرئيسية", programs: "تصفّح البرامج", contact: "راسلنا",
     errKicker: "عطل", errTitle: "حدث عطل غير متوقع", errLead: "أُبلغ الفريق تلقائيًا. يمكنك إعادة المحاولة بعد قليل.",
     retry: "إعادة المحاولة", ref: "المرجع",
   },
   en: {
-    brand: "Al-Bayan Academy",
+    brand: "Academy Al Qalam",
     nfKicker: "Error 404", nfTitle: "This page cannot be found", nfLead: "The link may be outdated, or the page has moved. Let's start again from a known path.",
     home: "Back to home", programs: "Browse programmes", contact: "Contact us",
     errKicker: "Incident", errTitle: "Something went wrong", errLead: "The team has been notified automatically. Please try again in a moment.",

@@ -138,7 +138,7 @@ export type CertificatePdfInput = {
 export async function renderCertificatePdf(d: CertificatePdfInput) {
   const doc = await PDFDocument.create();
   doc.registerFontkit(fontkit);
-  doc.setTitle(d.title); doc.setAuthor("Académie Al-Bayan"); doc.setSubject(`${d.learner} — ${d.subject}`); doc.setCreator("Académie Al-Bayan");
+  doc.setTitle(d.title); doc.setAuthor("Academy Al Qalam"); doc.setSubject(`${d.learner} — ${d.subject}`); doc.setCreator("Academy Al Qalam");
   doc.setKeywords([d.serialLine, d.codeLine]);
   const W = 842, H = 595;
   const page = doc.addPage([W, H]);

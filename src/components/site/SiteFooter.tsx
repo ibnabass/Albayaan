@@ -17,8 +17,9 @@ export function SiteFooter({ locale, t }: { locale: Locale; t: Messages["site"] 
       <div className="relative mx-auto max-w-[1240px] px-5 pt-16">
         <div className="grid gap-12 lg:grid-cols-[1.2fr_2fr]">
           <div>
-            <Logo brand={t.brand} showLatin={locale !== "ar"} light />
+            <Logo brand={t.brand} sub={t.subtitle} showLatin={locale !== "ar"} light />
             <p className="mt-6 max-w-xs font-display text-[1.3rem] italic leading-snug text-parchment/85">« {t.slogan} »</p>
+            <p className="mt-3 max-w-xs text-[.82rem] text-parchment/60">{t.fullName}</p>
           </div>
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
             {cols.map(([h, links]) => (
@@ -41,7 +42,7 @@ export function SiteFooter({ locale, t }: { locale: Locale; t: Messages["site"] 
           <span className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-gold" />{t.secure}</span>
         </div>
       </div>
-      <p aria-hidden="true" className="pointer-events-none relative -mb-[.28em] select-none text-center font-amiri text-[clamp(5rem,20vw,15rem)] leading-none text-gold/[.08]">البيان</p>
+      <p aria-hidden="true" className="pointer-events-none relative -mb-[.28em] select-none text-center font-amiri text-[clamp(5rem,20vw,15rem)] leading-none text-gold/[.08]">القلم</p>
     </footer>
   );
 }

@@ -1,5 +1,5 @@
 -- ============================================================================
--- Académie Al-Bayan — Phase 6 : communication
+-- Academy Al Qalam — Phase 6 : communication
 -- Messagerie interne (qui peut écrire à qui est décidé en base), centre de notifications
 -- alimenté par déclencheurs, préférences d'envoi, file d'e-mails, rappels automatiques,
 -- communiqués ciblés. Les noms des autres utilisateurs ne sont exposés qu'au travers

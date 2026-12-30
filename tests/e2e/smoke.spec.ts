@@ -98,5 +98,5 @@ test("administration › système (démo)", async ({ page }) => {
 test("profil : export des données (démo)", async ({ page }) => {
   await page.goto("/fr/espace/profil");
   const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("link", { name: "Télécharger mes données" }).click()]);
-  expect(download.suggestedFilename()).toMatch(/albayan-mes-donnees.*\.json/);
+  expect(download.suggestedFilename()).toMatch(/alqalam-mes-donnees.*\.json/);
 });

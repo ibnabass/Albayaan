@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════════════════════════════════
--- Académie Al-Bayan — Phase 2 : inscription, test de positionnement, validation
+-- Academy Al Qalam — Phase 2 : inscription, test de positionnement, validation
 -- Parcours : compte → formation → test → format & disponibilités → formule → paiement
 --            → validation par l'administration (niveau confirmé, groupe éventuel) → inscription active
 -- ════════════════════════════════════════════════════════════════════

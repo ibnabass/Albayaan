@@ -24,7 +24,7 @@ export const env = {
   /** E-mails transactionnels (Resend) et tâche planifiée */
   email: {
     resendKey: process.env.RESEND_API_KEY ?? "",
-    from: process.env.EMAIL_FROM ?? "",               // ex. "Académie Al-Bayan <notifications@academie-albayan.com>"
+    from: process.env.EMAIL_FROM ?? "",               // ex. "Academy Al Qalam <notifications@academie-albayan.com>"
     replyTo: process.env.EMAIL_REPLY_TO ?? "",
   },
   cronSecret: process.env.CRON_SECRET ?? "",
@@ -44,7 +44,7 @@ export const env = {
   },
   /** Informations légales (mentions légales, confidentialité, conditions) */
   legal: {
-    entity: process.env.LEGAL_ENTITY_NAME ?? "",          // ex. « Association Académie Al-Bayan »
+    entity: process.env.LEGAL_ENTITY_NAME ?? "",          // ex. « Association Academy Al Qalam »
     status: process.env.LEGAL_STATUS ?? "",               // ex. « Association loi 1901 »
     registration: process.env.LEGAL_REGISTRATION ?? "",   // ex. « RNA W751234567 · SIRET 123 456 789 00012 »
     address: process.env.LEGAL_ADDRESS ?? process.env.NEXT_PUBLIC_CONTACT_ADDRESS ?? "",
@@ -54,7 +54,7 @@ export const env = {
     mediator: process.env.LEGAL_MEDIATOR ?? "",           // médiateur de la consommation (nom + site)
   },
   bank: {
-    holder: process.env.BANK_ACCOUNT_HOLDER ?? "Académie Al-Bayan",
+    holder: process.env.BANK_ACCOUNT_HOLDER ?? "Academy Al Qalam",
     iban: process.env.BANK_IBAN ?? "",
     bic: process.env.BANK_BIC ?? "",
   },

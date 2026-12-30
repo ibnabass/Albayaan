@@ -1,4 +1,4 @@
-# Mise en ligne — Académie Al-Bayan
+# Mise en ligne — Academy Al Qalam
 
 Guide pas à pas pour publier la plateforme sur **academie-albayan.com**. Comptez une demi-journée, plus le délai de propagation DNS (quelques minutes à 24 h).
 
@@ -30,7 +30,7 @@ Guide pas à pas pour publier la plateforme sur **academie-albayan.com**. Compte
 ```powershell
 git init
 git add .
-git commit -m "Académie Al-Bayan : première version"
+git commit -m "Academy Al Qalam : première version"
 git branch -M main
 git remote add origin https://github.com/<votre-compte>/academie-albayan.git
 git push -u origin main
@@ -97,7 +97,7 @@ Chez votre bureau d'enregistrement, laissez la zone DNS ouverte : vous y ajouter
 1. **Domains › Add domain** : `academie-albayan.com` (ou un sous-domaine d'envoi, par ex. `mail.academie-albayan.com`).
 2. Ajoutez dans votre DNS les enregistrements indiqués (SPF, DKIM, et un DMARC `v=DMARC1; p=none;` pour commencer). Attendez le statut **Verified**.
 3. **API Keys › Create** (accès « Sending ») → `RESEND_API_KEY`.
-4. `EMAIL_FROM="Académie Al-Bayan <notifications@academie-albayan.com>"`, `EMAIL_REPLY_TO=contact@academie-albayan.com`.
+4. `EMAIL_FROM="Academy Al Qalam <notifications@academie-albayan.com>"`, `EMAIL_REPLY_TO=contact@academie-albayan.com`.
 5. Dans Supabase (§ 2.6) : hôte `smtp.resend.com`, port `465`, utilisateur `resend`, mot de passe = la clé API, expéditeur = la même adresse.
 
 ---

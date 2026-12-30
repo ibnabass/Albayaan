@@ -25,7 +25,7 @@ export default async function Verify({ params }: { params: Promise<{ locale: str
   const v = getMessages(locale).certs.verify;
   return (
     <PublicShell locale={locale}>
-      <PageHero kicker="Al-Bayan" title={v.title} lead={v.lead} />
+      <PageHero kicker="Al Qalam" title={v.title} lead={v.lead} />
       <section className="mx-auto max-w-[560px] px-5 pb-24">
         <form action={go} className="flex gap-2 rounded-[22px] bg-parchment p-3 hairline">
           <input type="hidden" name="locale" value={locale} />

@@ -1,7 +1,9 @@
 {
   "site": {
-    "brand": "Académie Al-Bayan",
-    "slogan": "Apprendre, comprendre et transmettre le savoir.",
+    "brand": "Academy Al Qalam",
+    "slogan": "Lis, apprends, éduque-toi et progresse.",
+    "fullName": "Academy Al Qalam — éducation, enseignement et formation",
+    "subtitle": "Éducation · Enseignement · Formation",
     "nav": {
       "home": "Accueil",
       "programs": "Formations",
@@ -32,7 +34,7 @@
       "zakat": "Calculateur de zakat",
       "fiqh": "Questions de fiqh"
     },
-    "rights": "© 2026 Académie Al-Bayan. Tous droits réservés.",
+    "rights": "© 2026 Academy Al Qalam. Tous droits réservés.",
     "secure": "Plateforme sécurisée · données protégées",
     "demo": "Mode démo : Supabase n'est pas encore configuré, les tarifs affichés sont ceux de départ.",
     "denied": "Accès refusé : cette page est réservée à un autre rôle.",
@@ -83,9 +85,9 @@
     "hero": {
       "kicker": "Langue arabe · Coran · Sciences islamiques",
       "t": [
-        "Apprendre,",
-        "comprendre",
-        "et transmettre le savoir."
+        "Lis, apprends,",
+        "éduque-toi",
+        "et progresse."
       ],
       "lead": "Une académie en ligne qui allie la rigueur de la méthode à la clarté de l'exposé : cours individuels ou en groupe, enseignants spécialisés et suivi attentif de votre progression, de la première lettre aux niveaux avancés.",
       "cta1": "Passer le test de positionnement",
@@ -113,8 +115,8 @@
     },
     "about": {
       "k": "L'Académie",
-      "title": "Al-Bayan : l'art de rendre le savoir clair",
-      "body": "En arabe, al-bayān désigne la clarté de l'expression — ce qui rend un sens évident. C'est notre méthode : expliquer avant de faire mémoriser, faire comprendre avant d'évaluer, et former des apprenants capables, à leur tour, de transmettre.",
+      "title": "Al Qalam : la plume qui transmet le savoir",
+      "body": "Al-qalam, c'est la plume par laquelle Allah a enseigné à l'homme ce qu'il ne savait pas (sourate al-ʿAlaq, 96 : 4-5). C'est notre méthode : expliquer avant de faire mémoriser, faire comprendre avant d'évaluer, et former des apprenants capables, à leur tour, de transmettre.",
       "pillars": [
         [
           "Apprendre",
@@ -1236,7 +1238,7 @@
     "note": "Précision (facultatif)",
     "pdf": {
       "heading": "Attestation",
-      "certify": "L'Académie Al-Bayan atteste que",
+      "certify": "L'Academy Al Qalam atteste que",
       "completed": {
         "level": "a validé avec succès le niveau",
         "course": "a suivi avec assiduité la formation",
@@ -1376,7 +1378,7 @@
       },
       "enrolment_active": {
         "title": "Inscription validée",
-        "body": "L'inscription de {learner} est confirmée. Bienvenue à l'Académie Al-Bayan !"
+        "body": "L'inscription de {learner} est confirmée. Bienvenue à l'Academy Al Qalam !"
       },
       "enrolment_rejected": {
         "title": "Inscription non retenue",
@@ -1504,9 +1506,9 @@
     "email": {
       "greeting": "Bonjour,",
       "open": "Ouvrir sur la plateforme",
-      "footer": "Vous recevez cet e-mail car vous êtes inscrit à l'Académie Al-Bayan.",
+      "footer": "Vous recevez cet e-mail car vous êtes inscrit à l'Academy Al Qalam.",
       "prefs": "Gérer mes préférences de notification",
-      "signature": "L'équipe de l'Académie Al-Bayan"
+      "signature": "L'équipe de l'Academy Al Qalam"
     }
   },
   "adm": {
@@ -1890,7 +1892,7 @@
   },
   "app": {
     "manifest": {
-      "shortName": "Al-Bayan",
+      "shortName": "Al Qalam",
       "schedule": "Emploi du temps",
       "courses": "Mes cours",
       "messages": "Messages",
@@ -1921,7 +1923,7 @@
     },
     "install": {
       "title": "Installer l'application",
-      "lead": "Ajoutez Al-Bayan à votre écran d'accueil : elle s'ouvre en plein écran, comme une application, et peut vous envoyer des notifications.",
+      "lead": "Ajoutez Al Qalam à votre écran d'accueil : elle s'ouvre en plein écran, comme une application, et peut vous envoyer des notifications.",
       "install": "Installer",
       "installed": "L'application est installée sur cet appareil.",
       "done": "Installée",
@@ -1951,7 +1953,7 @@
         ]
       },
       "scan": "Scannez pour ouvrir sur votre téléphone",
-      "bannerTitle": "Al-Bayan sur votre téléphone",
+      "bannerTitle": "Al Qalam sur votre téléphone",
       "bannerLead": "Installez l'application en deux gestes."
     },
     "push": {
@@ -1970,13 +1972,13 @@
       "notConfigured": "Les notifications sur téléphone seront bientôt disponibles.",
       "colEmail": "E-mail",
       "colPhone": "Téléphone",
-      "testTitle": "Académie Al-Bayan",
+      "testTitle": "Academy Al Qalam",
       "testBody": "Les notifications fonctionnent sur cet appareil."
     },
     "page": {
       "metaTitle": "L'application",
       "kicker": "Application",
-      "title": "Al-Bayan, dans votre poche",
+      "title": "Al Qalam, dans votre poche",
       "lead": "Vos cours, votre emploi du temps, vos messages et les conférences Al-Minbar, toujours à portée de main. L'application s'installe en quelques secondes depuis le site, sans passer par un magasin d'applications.",
       "cta": "Installer l'application",
       "open": "Ouvrir mon espace",
@@ -2040,11 +2042,11 @@
           "a": "Comme toute application : appui long sur l'icône, puis « Supprimer ». Votre compte et vos données restent intacts."
         }
       ],
-      "closing": "Apprendre, comprendre et transmettre — partout."
+      "closing": "Lis, apprends, éduque-toi et progresse — partout."
     }
   },
   "mawarith": {
-    "metaTitle": "Calculateur d'héritage islamique (4 écoles) — Académie Al-Bayan",
+    "metaTitle": "Calculateur d'héritage islamique (4 écoles) — Academy Al Qalam",
     "metaDescription": "Calculez les parts d'héritage selon les écoles hanafite, malikite, chafiite et hanbalite : parts fixes, résiduaires, exclusions, ʿawl et radd, avec les preuves.",
     "kicker": "Science des successions · ʿIlm al-farāʾiḍ",
     "title": "Calculateur d'héritage",
@@ -2227,7 +2229,7 @@
     }
   },
   "zakat": {
-    "metaTitle": "Calculateur de zakat (4 écoles) — Académie Al-Bayan",
+    "metaTitle": "Calculateur de zakat (4 écoles) — Academy Al Qalam",
     "metaDescription": "Calculez votre zakat selon les écoles hanafite, malikite, chafiite et hanbalite : argent, or, bijoux, marchandises, dettes, récoltes, bétail et zakat al-fitr, avec les preuves.",
     "kicker": "Le troisième pilier · Az-zakāt",
     "title": "Calculateur de zakat",
@@ -2397,7 +2399,7 @@
     }
   },
   "fiqh": {
-    "metaTitle": "Fiqh malikite : questions et réponses — Académie Al-Bayan",
+    "metaTitle": "Fiqh malikite : questions et réponses — Academy Al Qalam",
     "metaDescription": "Posez votre question sur la prière, le jeûne, la zakat, le pèlerinage, le mariage ou le divorce : réponse selon l'école malikite, tirée de la Mudawwana, du Tahdhīb, des Nawādir, du Bayān et d'autres grands livres, avec les sources.",
     "kicker": "Fiqh malikite · الفقه المالكي",
     "title": "Questions de fiqh",

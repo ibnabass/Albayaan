@@ -29,15 +29,16 @@ export function Kicker({ children, light }: { children: React.ReactNode; light?:
   );
 }
 
-export function Logo({ brand, showLatin = true, light = false }: { brand: string; showLatin?: boolean; light?: boolean }) {
+export function Logo({ brand, sub, showLatin = true, light = false }: { brand: string; sub?: string; showLatin?: boolean; light?: boolean }) {
   return (
     <span className="group flex items-center gap-3">
       <span className={`arch-sm grid h-11 w-10 place-items-center ${light ? "bg-parchment/10" : "bg-emerald"} transition-transform duration-500 group-hover:-translate-y-0.5`}>
         <Khatam className="h-6 w-6 text-gold transition-transform duration-[1.2s] group-hover:rotate-45" sw={1.4} />
       </span>
       <span className="leading-none">
-        <span className={`block whitespace-nowrap font-amiri text-[1.15rem] sm:text-[1.35rem] ${light ? "text-gold-300" : "text-emerald"}`}>أكاديمية البيان</span>
+        <span className={`block whitespace-nowrap font-amiri text-[1.15rem] sm:text-[1.35rem] ${light ? "text-gold-300" : "text-emerald"}`}>أكاديمية القلم</span>
         {showLatin && <span className={`mt-1 hidden font-display text-[.82rem] italic sm:block ${light ? "text-parchment/70" : "text-ink-600"}`}>{brand}</span>}
+        {!showLatin && sub && <span className={`mt-1 hidden whitespace-nowrap font-amiri text-[.82rem] sm:block ${light ? "text-parchment/70" : "text-ink-600"}`}>{sub}</span>}
       </span>
     </span>
   );

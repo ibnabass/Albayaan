@@ -48,7 +48,7 @@ export default async function ContactPage({ params, searchParams }: { params: Pr
           </ul>
           <div className="arch relative mt-8 hidden h-64 w-52 bg-emerald lg:block" aria-hidden="true">
             <div className="zellige-light absolute inset-0 opacity-[.1]" />
-            <span className="absolute inset-0 grid place-items-center font-amiri text-[3rem] text-gold/80">البيان</span>
+            <span className="absolute inset-0 grid place-items-center font-amiri text-[3rem] text-gold/80">القلم</span>
           </div>
         </div>
         <ContactForm locale={locale} t={c} defaultSubject={sujet ? c.subjects.find((s) => s === sujet) : undefined} />

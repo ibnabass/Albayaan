@@ -57,7 +57,7 @@ export function SiteHeader({ locale, t, isAdmin = false, isAuthed = false, isTea
   return (
     <header className={`sticky top-0 z-40 transition-all duration-500 ${scrolled ? "bg-page/85 backdrop-blur-md hairline-b" : "bg-page"}`}>
       <nav className={`mx-auto flex max-w-[1240px] items-center gap-4 px-4 transition-[height] duration-500 sm:px-5 lg:gap-6 ${scrolled ? "h-[68px]" : "h-[82px]"}`}>
-        <Link href={href("home")} aria-label={t.brand} className="shrink-0 whitespace-nowrap"><Logo brand={t.brand} showLatin={locale !== "ar"} /></Link>
+        <Link href={href("home")} aria-label={t.brand} className="shrink-0 whitespace-nowrap"><Logo brand={t.brand} sub={t.subtitle} showLatin={locale !== "ar"} /></Link>
         <ul className="ms-auto hidden items-center gap-4 whitespace-nowrap xl:flex 2xl:gap-5">
           {MAIN.map((k) => (
             <li key={k}>
@@ -85,7 +85,7 @@ export function SiteHeader({ locale, t, isAdmin = false, isAuthed = false, isTea
         <aside className={`absolute inset-y-0 end-0 flex w-[min(380px,88vw)] flex-col overflow-y-auto bg-parchment transition-transform duration-500 ease-[cubic-bezier(.2,.8,.2,1)] ${open ? "translate-x-0" : "ltr:translate-x-full rtl:-translate-x-full"}`}>
           <div className="zellige pointer-events-none absolute inset-0 opacity-[.07]" />
           <div className="relative flex items-center justify-between p-5 hairline-b">
-            <Logo brand={t.brand} showLatin={locale !== "ar"} />
+            <Logo brand={t.brand} sub={t.subtitle} showLatin={locale !== "ar"} />
             <button onClick={() => setOpen(false)} className="grid h-10 w-10 place-items-center rounded-full hairline" aria-label={t.nav.close}><X className="h-5 w-5" /></button>
           </div>
           <ul className="relative flex flex-col p-5">

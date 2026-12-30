@@ -23,7 +23,7 @@ type Base = { locale: Locale; t: Messages };
 
 function HeroArch({ verse }: { verse: string }) {
   return (
-    <svg viewBox="0 0 440 560" className="relative w-full drop-shadow-[0_40px_60px_rgba(13,74,62,.28)]" role="img" aria-label="أكاديمية البيان">
+    <svg viewBox="0 0 440 560" className="relative w-full drop-shadow-[0_40px_60px_rgba(13,74,62,.28)]" role="img" aria-label="أكاديمية القلم">
       <defs>
         <pattern id="hz" width="44" height="44" patternUnits="userSpaceOnUse">
           <g fill="none" stroke="#A7B4AF" strokeWidth=".55" opacity=".5">
@@ -52,7 +52,7 @@ function HeroArch({ verse }: { verse: string }) {
           <rect x="-84" y="-84" width="168" height="168" transform="rotate(45)" />
         </g>
         <circle r="76" fill="none" stroke="#A7B4AF" strokeWidth=".5" strokeDasharray="1 4" />
-        <text y="18" textAnchor="middle" style={{ fontFamily: "var(--font-amiri), Amiri, serif" }} fontSize="66" fill="url(#gl)" fontWeight="700">البيان</text>
+        <text y="18" textAnchor="middle" style={{ fontFamily: "var(--font-amiri), Amiri, serif" }} fontSize="66" fill="url(#gl)" fontWeight="700">القلم</text>
         <text y="56" textAnchor="middle" style={{ fontFamily: "var(--font-amiri), Amiri, serif" }} fontSize="15" fill="#CBD5D1" opacity=".85">أكاديمية</text>
       </g>
       <g transform="translate(220 448)">
@@ -74,11 +74,11 @@ export function HomeHero({ locale, t, nextConference }: Base & { nextConference?
       <div className="relative mx-auto grid max-w-[1240px] items-center gap-14 px-5 pb-20 pt-10 lg:grid-cols-[1.08fr_.92fr] lg:gap-10 lg:pb-28 lg:pt-16">
         <div className="animate-fadeUp">
           <Kicker>{h.kicker}</Kicker>
-          <h1 className="font-display text-[clamp(2.7rem,6vw,5rem)] font-medium leading-[1.02] tracking-[-.02em] text-ink">
+          <h1 className="font-display text-[clamp(2.7rem,6vw,5rem)] font-medium leading-[1.02] tracking-[-.02em] text-ink rtl:leading-[1.4] rtl:tracking-normal">
             <span className="block">{h.t[0]}</span>
             <span className="relative inline-block italic text-emerald">
               {h.t[1]}
-              <svg viewBox="0 0 300 20" preserveAspectRatio="none" className="absolute -bottom-2 start-0 h-3 w-full text-gold" aria-hidden="true">
+              <svg viewBox="0 0 300 20" preserveAspectRatio="none" className="absolute -bottom-2 start-0 h-3 w-full text-gold rtl:hidden" aria-hidden="true">
                 <path d="M2 14C60 4 140 2 298 9" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" className="[stroke-dasharray:320] [stroke-dashoffset:320] animate-[draw_1.6s_.6s_ease-out_forwards]" />
               </svg>
             </span>
@@ -147,7 +147,7 @@ export function HomeAbout({ locale, t }: Base) {
         <Reveal>
           <Kicker>{a.k}</Kicker>
           <h2 className="font-display text-[clamp(2rem,3.6vw,3rem)] leading-[1.08] text-ink">{a.title}</h2>
-          <span aria-hidden="true" className="mt-10 hidden font-amiri text-[9rem] leading-none text-emerald/10 lg:block">البيان</span>
+          <span aria-hidden="true" className="mt-10 hidden font-amiri text-[9rem] leading-none text-emerald/10 lg:block">القلم</span>
         </Reveal>
         <div>
           <Reveal as="p" className={`text-[1.12rem] leading-[1.8] text-ink-600 ${locale === "ar" ? "" : "first-letter:float-start first-letter:me-3 first-letter:font-display first-letter:text-[4.2rem] first-letter:leading-[.85] first-letter:text-gold-600"}`}>{a.body}</Reveal>

@@ -15,7 +15,7 @@
     "title": { "fr": "Riyāḍ aṣ-Ṣāliḥīn", "ar": "رياض الصالحين", "en": "Riyāḍ aṣ-Ṣāliḥīn" }, "author": { "fr": "an-Nawawī", "ar": "النووي", "en": "an-Nawawī" },
     "description": { "fr": "Hadiths classés par thèmes sur l'éthique et la spiritualité.", "ar": "أحاديث مرتّبة حسب الموضوعات في الأخلاق والتزكية.", "en": "Hadiths arranged by theme on ethics and spirituality." } },
   { "slug": "manuel-niveau-fondamental", "kind": "book", "discipline_id": "arabic", "level_rank": 2, "language": "fr", "access": "members", "pages": 84, "published_at": "2026-10-01",
-    "title": { "fr": "Manuel Al-Bayan — niveau Fondamental", "ar": "كتاب البيان — المستوى الأساسي", "en": "Al-Bayan textbook — Foundation level" }, "author": { "fr": "Académie Al-Bayan", "ar": "أكاديمية البيان", "en": "Al-Bayan Academy" },
+    "title": { "fr": "Manuel Al Qalam — niveau Fondamental", "ar": "كتاب القلم — المستوى الأساسي", "en": "Al Qalam textbook — Foundation level" }, "author": { "fr": "Academy Al Qalam", "ar": "أكاديمية القلم", "en": "Academy Al Qalam" },
     "description": { "fr": "Le manuel du niveau Fondamental : leçons, exercices et corrigés.", "ar": "كتاب المستوى الأساسي: دروس وتمارين وحلول.", "en": "The Foundation level textbook: lessons, exercises and answers." } },
 
   { "slug": "fiche-phrase-nominale", "kind": "pdf", "discipline_id": "arabic", "level_rank": 2, "language": "fr", "access": "members", "pages": 4, "published_at": "2026-12-10",

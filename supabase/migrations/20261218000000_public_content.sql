@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════════════════════════════════
--- Académie Al-Bayan — Phase 1 : contenus publics
+-- Academy Al Qalam — Phase 1 : contenus publics
 -- Formations, enseignants, actualités & tableau d'affichage, contact,
 -- Al-Minbar (conférenciers, conférences, inscriptions, questionnaires), bibliothèque.
 -- Les textes affichés sont en jsonb {"fr","ar","en"}.

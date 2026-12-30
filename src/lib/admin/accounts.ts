@@ -7,7 +7,7 @@ export type AuditEntry = { id: number; actor_id: string | null; action: string; 
 
 const ago = (d: number) => new Date(Date.now() - d * 864e5).toISOString();
 const SAMPLE: Account[] = [
-  { id: "u1", full_name: "Secrétariat Al-Bayan", email: "secretariat@academie-albayan.com", role: "admin", locale: "fr", created_at: ago(120), last_sign_in_at: ago(0.1), banned: false, groups: 0, enrolments: 0, teacher_slug: null, children: null },
+  { id: "u1", full_name: "Secrétariat Al Qalam", email: "secretariat@academie-albayan.com", role: "admin", locale: "fr", created_at: ago(120), last_sign_in_at: ago(0.1), banned: false, groups: 0, enrolments: 0, teacher_slug: null, children: null },
   { id: "u2", full_name: "Aïcha Diop", email: "aicha.diop@academie-albayan.com", role: "teacher", locale: "fr", created_at: ago(110), last_sign_in_at: ago(0.4), banned: false, groups: 5, enrolments: 0, teacher_slug: "aicha-diop", children: null },
   { id: "u3", full_name: "Ibrahima Ndiaye", email: "ibrahima.ndiaye@academie-albayan.com", role: "teacher", locale: "fr", created_at: ago(110), last_sign_in_at: ago(1), banned: false, groups: 6, enrolments: 0, teacher_slug: "ibrahima-ndiaye", children: null },
   { id: "u4", full_name: "Fatou Sow", email: "fatou.sow@exemple.org", role: "learner", locale: "fr", created_at: ago(90), last_sign_in_at: ago(0.2), banned: false, groups: 3, enrolments: 3, teacher_slug: null, children: null },

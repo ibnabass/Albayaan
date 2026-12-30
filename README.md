@@ -1,6 +1,6 @@
-# Académie Al-Bayan — أكاديمية البيان
+# Academy Al Qalam — أكاديمية القلم
 
-> « Apprendre, comprendre et transmettre le savoir. »
+> **أكاديمية القلم للتربية والتعليم والتكوين** — « اِقْرَأْ، تَعَلَّمْ، تَرَبَّ، وَارْتَقِ » · « Lis, apprends, éduque-toi et progresse. »
 
 Plateforme d'enseignement en ligne (langue arabe, Coran, sciences islamiques) — **Next.js 15 (App Router) · Supabase · Stripe · Tailwind CSS**, trilingue FR / AR (RTL) / EN, charte « Manuscrit Contemporain ».
 

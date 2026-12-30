@@ -28,9 +28,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     metadataBase: new URL(env.siteUrl),
     title: { default: t.brand, template: `%s · ${t.brand}` },
-    description: t.slogan,
+    description: `${t.fullName}. ${t.slogan}`,
     alternates: { languages: Object.fromEntries(locales.map((l) => [l, `/${l}`])) },
-    openGraph: { type: "website", siteName: t.brand, locale: { fr: "fr_FR", ar: "ar_AR", en: "en_GB" }[isLocale(locale) ? locale : "fr"], description: t.slogan },
+    openGraph: { type: "website", siteName: t.brand, locale: { fr: "fr_FR", ar: "ar_AR", en: "en_GB" }[isLocale(locale) ? locale : "fr"], description: `${t.fullName}. ${t.slogan}` },
     twitter: { card: "summary_large_image" },
     formatDetection: { telephone: false },
     // Application installable (PWA) : manifeste par langue, icônes, mode plein écran sur iPhone

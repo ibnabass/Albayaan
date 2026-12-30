@@ -34,7 +34,7 @@ export default async function HeritagePage({ params }: { params: Promise<{ local
       </section>
       <div className="mx-auto max-w-[1240px] px-5 pb-24">
         <h1 className="mb-4 hidden font-display text-2xl print:block">{t.title}</h1>
-        <HeritageCalculator locale={locale} t={t} programHref={`/${locale}/formations`} />
+        <HeritageCalculator locale={locale} t={t} />
 
         {/* Référence malikite : Seydi El Hadji Malick Sy */}
         <section id="reference" aria-labelledby="reference-title" className="mt-16 scroll-mt-28 overflow-hidden rounded-[28px] bg-emerald-900 text-parchment">

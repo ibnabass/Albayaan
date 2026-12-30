@@ -1,5 +1,5 @@
 -- ============================================================================
--- Académie Al-Bayan — Phase 5 : examens & attestations
+-- Academy Al Qalam — Phase 5 : examens & attestations
 -- Les bonnes réponses ne quittent jamais la base : l'apprenant passe par des fonctions
 -- (start_exam, exam_paper, save_answers, submit_attempt) qui corrigent côté serveur.
 -- Un examen de niveau réussi délivre automatiquement une attestation numérotée et vérifiable.

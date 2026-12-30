@@ -21,7 +21,7 @@ export function certificatePdfInput(c: Certificate, locale: Locale, t: Messages)
   const percent = c.percent === null ? "" : ` · ${new Intl.NumberFormat(locale === "ar" ? "en" : locale, { maximumFractionDigits: 1 }).format(c.percent)} %`;
   return {
     rtl: locale === "ar",
-    academyFr: "Académie Al-Bayan", academyAr: "أكاديمية البيان",
+    academyFr: "Academy Al Qalam", academyAr: "أكاديمية القلم",
     heading, subheading: p.sub[c.kind],
     certify: p.certify, learner: c.learner_name, completed: p.completed[c.kind],
     subject: certificateSubject(c, locale, t) + (c.kind !== "level" && c.note && c.program_title ? ` · ${c.note}` : ""),
